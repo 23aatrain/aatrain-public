@@ -40,6 +40,10 @@ EDITS = {
 SL_COLS = re.compile(r"\n[ \t]*\{k:'sl(?:_s)?',h:'SportsLine',[^\n]*\},[ \t]*(?=\n)")   # SportsLine's own lines: paid data, not shown here
 for f in ('cfb-week.html', 'cfb-history.html', 'cfb-grades.html'):
     EDITS.setdefault(f, []).append((SL_COLS, ''))
+EDITS['nfl.html'] = [   # the NFL bet card prices only at the visitor's books (Line Shop "My books")
+    ("const MKT_BOOKS = { 69: 'FanDuel', 75: 'BetMGM', 49: 'Caesars', 2988: 'Fanatics', 4620: 'theScore Bet' }", "const MKT_BOOKS = window.publicBooksNFL()"),
+    ("const MYB = { 69: 'FanDuel', 75: 'BetMGM', 49: 'Caesars', 2988: 'Fanatics', 4620: 'theScore Bet' }", "const MYB = window.publicBooksNFL()"),
+]
 EDITS['cfb-week.html'] += [
     (", <b>SportsLine</b> theirs (green when they agree)", ''),
     (" SportsLine is green when it agrees.", ''),

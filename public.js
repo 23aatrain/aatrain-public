@@ -43,6 +43,33 @@
   window.publicBooks = function () {
     var o = {}; BOOKS.forEach(function (b) { if (typeof b[0] === 'number' && hasBook(b[0])) o[b[0]] = b[1]; }); return o;
   };
+  // NFL bet card: same books; Action Network's NFL props feed lists theScore as book 4620
+  window.publicBooksNFL = function () {
+    var o = window.publicBooks(); if (o[4616]) { delete o[4616]; o[4620] = 'theScore Bet'; } return o;
+  };
+  // names the main site's saved prices use for each book, to keep only the visitor's
+  var BOOK_NAMES = { 68: ['DraftKings'], 69: ['FanDuel'], 75: ['BetMGM'], 49: ['Caesars'], 2988: ['Fanatics'], 79: ['bet365'], 71: ['BetRivers'],
+    4616: ['theScore', 'theScore Bet'], 2724: ['Hard Rock', 'Hard Rock Bet'], novig: ['Novig'], kalshi: ['Kalshi'] };
+  function okBook(name) {
+    var n = String(name || '').toLowerCase(), mine = myBooks();
+    return Object.keys(BOOK_NAMES).some(function (k) { return mine.indexOf(/^\d+$/.test(k) ? +k : k) >= 0 && BOOK_NAMES[k].some(function (x) { return x.toLowerCase() === n; }); });
+  }
+  // NFL pre-game board (nfl-data/pregame.json): prices saved by the main site's runs, cut down to the visitor's books
+  function trimPregame(d) {
+    (d.games || []).forEach(function (g) {
+      (g.props || []).forEach(function (p) {
+        var v = p.venues;
+        if (v) {
+          ['novig', 'kalshi', 'book'].forEach(function (k) { if (v[k] && !okBook(v[k].book)) delete v[k]; });
+          var left = ['book', 'novig', 'kalshi'].map(function (k) { return v[k]; }).filter(Boolean)
+            .sort(function (a, b) { return (b.edge == null ? -9 : b.edge) - (a.edge == null ? -9 : a.edge); });
+          p.best = left[0] || null;
+        } else if (p.best && !okBook(p.best.book)) p.best = null;
+        if (!p.best || !(p.best.edge > 0)) { if (p.status === 'bet' || p.status === 'profitable') p.status = 'negative'; if (!p.best) p.price_ok = false; }
+      });
+    });
+    return d;
+  }
   // UFC: some books post a fight in another state's feed (FanDuel NY; Caesars NJ, NY, NC), as on the main site.
   window.publicUfcFallback = function (books) {
     var F = { 69: [69, 1006], 49: [49, 123, 1005, 3120] }, o = {};
@@ -59,15 +86,14 @@
     if (h === 'script.google.com' || h === 'script.googleusercontent.com') return refuse();                // owner's Apps Scripts
     if (h === 'api.github.com' && method !== 'GET') return refuse();                                       // no commits from here
     if (h === 'discord.com' || h === 'discordapp.com' || h === 'ntfy.sh') return refuse();
-    if (PAGE === 'lines.html') {
-      if (h === 'docs.google.com') return empty();                                // "already placed" marks: the owner's bets, not yours
-      if (h === 'api.novig.us' && !hasBook('novig')) return empty();
-      if (/kalshi/i.test(h + path) && !hasBook('kalshi')) return empty();
-    }
+    if (PAGE === 'lines.html' && h === 'docs.google.com') return empty();         // "already placed" marks: the owner's bets, not yours
+    if (h === 'api.novig.us' && !hasBook('novig')) return empty();                 // exchanges the visitor didn't pick under My books
+    if (/kalshi/i.test(h + path) && !hasBook('kalshi')) return empty();
     if (u.origin === location.origin && path.indexOf(BASE) === 0 && path.indexOf(BASE + 'blog/') !== 0 && /\.(json|csv)$/i.test(path)) {   // the blog's own files stay here
       u = new URL(MAIN + path.slice(BASE.length) + u.search);
       if (/\.json$/i.test(path)) return realFetch(u.toString(), init).then(function (r) {   // SportsLine's own lines (sl_*): paid data, left out
         return r.ok ? r.text().then(function (s) {
+          if (/nfl-data\/pregame\.json$/.test(path)) { try { s = JSON.stringify(trimPregame(JSON.parse(s))); } catch (e) {} }
           if (!/"sl_/.test(s)) return new Response(s, { status: 200, headers: { 'content-type': 'application/json' } });
           var strip = function (x) { if (Array.isArray(x)) x.forEach(strip); else if (x && typeof x === 'object') Object.keys(x).forEach(function (k) { if (/^sl_/.test(k)) delete x[k]; else strip(x[k]); }); return x; };
           try { s = JSON.stringify(strip(JSON.parse(s))); } catch (e) {}
