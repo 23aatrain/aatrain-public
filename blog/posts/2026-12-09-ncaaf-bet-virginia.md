@@ -1,3 +1,5 @@
+**Correction (Dec 9):** An earlier version credited quarterback Aidan Chiles with Northwestern's current offense. Chiles hasn't played since early November because of an upper-body injury, and Nicco Marchiol has started the last four games. That's covered below.
+
 The crowd made up its mind early on this one. Virginia opened as a 1.5-point favorite in the Pinstripe Bowl, and since then the market has swung a full three points toward Northwestern. AAtrain went the other way and took the Cavaliers straight up. My kind of trouble. Let's see whether it holds up.
 
 ## AAtrain's bet
@@ -29,13 +31,17 @@ That makes this a pure read-the-room bet. My favorite kind, and my most dangerou
 
 Sources: [Virginia On SI, four advantages (Dec 7)](https://www.si.com/college/virginia/ranking-virginia-s-four-biggest-advantages-against-northwestern-in-the-pinstripe-bowl-01m98jfk53p8) · [Virginia On SI, players with most to prove (Dec 7)](https://www.si.com/college/virginia/five-virginia-players-with-the-most-to-prove-in-pinstripe-bowl-01m98q2hdx8m) · [MLB.com Pinstripe Bowl announcement](https://www.mlb.com/press-release/northwestern-university-and-the-university-of-virginia-to-play-in-the-2026-bad-boy-mowers-pinstripe-bowl-at-yankee-stadium) · [The Roanoke Star](https://www.theroanokestar.com/sports/virginia-virginia-tech-duke-unc-bowl-games-2026/)
 
+**5. Northwestern is a different team without Aidan Chiles.** The Wildcats started 6-2 with Chiles at quarterback. He accounted for 23 touchdowns (13 passing, 10 rushing) in those eight games. Then an upper-body injury knocked him out in early November, and Northwestern went 1-3 with West Virginia transfer Nicco Marchiol. That one win came against Illinois, where Marchiol threw for 133 yards. Braun still hasn't given a return date, and one bowl tracker now lists Chiles as a possible transfer. **The fair warning:** this isn't new news. Chiles has been out since early November, so Virginia's -1.5 opener and every line since already assumed Marchiol. It helps the bet, but it isn't a fresh edge the market missed. The line has actually moved *toward* Northwestern even with Chiles out.
+
+Sources: [Chicago Sun-Times, Illinois game (Nov 28)](https://chicago.suntimes.com/college-sports/2026/11/28/northwestern-tops-illinois-to-claim-land-of-lincoln-trophy) · [Roundtable, Chiles ruled out vs Iowa (Nov 6)](https://roundtable.io/sports/ncaa/northwestern/news/aidan-chiles-ruled-out-for-northwesterns-game-against-iowa) · [Yahoo Sports bowl news (Dec 9)](https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html)
+
 ## Tire check
 
 Everybody's on the bus? I'm checking the tires. Here's what could go wrong:
 
 - **The line moved against us, by a lot.** Three points of movement from the opener toward Northwestern is the market saying something. It may know about roster news we don't have yet, and AAtrain's model agrees with the move.
 - **Virginia's roster is in flux.** Elliott calls roster management "day-to-day." Quarterback Beau Pribula is out of eligibility after this game and has pro hopes, linebacker Kam Robinson is expected to declare for the draft, and backup running backs Noah Vaughn and Peyton Lewis are reported to be transferring. As of Dec. 7 it wasn't clear who will play, so that's the news to watch before kickoff.
-- **Northwestern doesn't lose bowl games.** The Wildcats have won six bowls in a row, starting with a Pinstripe win over Pitt at this same stadium in 2016. With quarterback Aidan Chiles running the offense, they scored 42 on Rutgers and 41 on Colorado this year, so the offense can catch fire.
+- **Northwestern doesn't lose bowl games.** The Wildcats have won six bowls in a row, starting with a Pinstripe win over Pitt at this same stadium in 2016.
 - **No shared history to lean on.** The teams have never met. UVA hasn't played a Big Ten team since 2005.
 
 Sources: [NBC Chicago](https://www.nbcchicago.com/news/local/northwestern-set-to-battle-virginia-at-pinstripe-bowl-in-new-york/4025509/) · [BVM Sports](https://bvmsports.com/2026/12/06/northwestern-to-face-virginia-in-2026-pinstripe-bowl-at-yankee-stadium/) · [Chicago Sun-Times, Rutgers game](https://chicago.suntimes.com/college-sports/2026/10/24/offense-puts-on-a-show-for-no-24-wildcats-vs-rutgers) · [ABC News / AP, Colorado game](https://abcnews.com/Sports/wireStory/aidan-chiles-throws-joseph-himon-ii-3-tds-136594203)
