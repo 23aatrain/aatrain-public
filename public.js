@@ -110,16 +110,18 @@
     t = t.replace(/[^.]*\b(SportsLine|write-ups?)\b[^.]*\.\s*/g, '');
     return t === o ? null : t;
   }
+  // matching elements inside root, and root itself
+  function all(root, sel) { if (!root.querySelectorAll) return []; var a = [].slice.call(root.querySelectorAll(sel)); if (root.matches && root.matches(sel)) a.unshift(root); return a; }
   var SKIP = { SCRIPT: 1, STYLE: 1, TEXTAREA: 1, INPUT: 1, NOSCRIPT: 1 };
   function scrub(root) {
     if (!root || (root.nodeType !== 1 && root.nodeType !== 3)) return;
     if (root.nodeType === 3) { var p = root.parentElement; if (p && !SKIP[p.tagName]) { var v = fixText(root.nodeValue); if (v != null) root.nodeValue = v; } return; }
     if (SKIP[root.tagName]) return;
     // analyst profile links -> plain label
-    var links = root.querySelectorAll ? root.querySelectorAll('a[href*="actionnetwork.com/picks/profile"],a[href*="sportsline.com/experts"]') : [];
+    var links = all(root, 'a[href*="actionnetwork.com/picks/profile"],a[href*="sportsline.com/experts"]');
     for (var i = 0; i < links.length; i++) { var b = document.createElement('b'); b.textContent = 'Analyst'; links[i].replaceWith(b); }
     // write-ups: removed
-    var ws = root.querySelectorAll ? root.querySelectorAll('.why,.nt,details,div,span') : [];
+    var ws = all(root, '.why,.nt,details,div,span');
     for (var j = 0; j < ws.length; j++) {
       var w = ws[j]; if (!w.isConnected) continue;
       var head = (w.tagName === 'DETAILS' ? (w.querySelector('summary') || w) : w).textContent.trim();
@@ -130,16 +132,16 @@
     while (tw.nextNode()) list.push(tw.currentNode);
     list.forEach(scrub);
     // sections built on SportsLine's own picks (UFC Edge Sheet "Full card vs SportsLine"): hidden
-    if (PAGE === 'ufc-edge.html' && root.querySelectorAll) [].forEach.call(root.querySelectorAll('section'), function (s) {
+    if (PAGE === 'ufc-edge.html') all(root, 'section').concat(root.closest && root.closest('section') ? [root.closest('section')] : []).forEach(function (s) {
       var h2 = s.querySelector('h2'); if (h2 && /SportsLine/.test(h2.textContent)) s.classList.add('pub-hide'); });
     // "Experts: Analyst, Analyst" rows -> a count
-    var rows = root.querySelectorAll ? root.querySelectorAll('.exl') : [];
+    var rows = all(root, '.exl');
     for (var k = 0; k < rows.length; k++) {
       var n = rows[k].querySelectorAll('b').length || 1;
       if (!rows[k].dataset.pub) { rows[k].dataset.pub = '1'; rows[k].textContent = n + ' profitable analyst' + (n > 1 ? 's' : '') + ' on it'; }
     }
     // "Expert: ..." chips on bet cards
-    var chips = root.querySelectorAll ? root.querySelectorAll('.chip') : [];
+    var chips = all(root, '.chip');
     for (var c = 0; c < chips.length; c++) {
       var m = /^Experts?:\s*(.*)$/.exec(chips[c].textContent.trim());
       if (m) { var cnt = m[1].split(/,\s*/).filter(Boolean).length; var mm = /^(\d+) analysts$/.exec(m[1]); if (mm) cnt = +mm[1]; chips[c].textContent = cnt + ' analyst' + (cnt > 1 ? 's' : '') + ' agree'; }
