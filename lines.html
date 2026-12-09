@@ -198,11 +198,11 @@ details.grp>summary{color:inherit;font-size:15px;padding:2px 0} details.grp[open
 <script src="https://23aatrain.github.io/prop-card/experts.js"></script>
 <script>
 'use strict';
-const AN_BOOKS = window.publicBooks();   // public edition: the visitor's own books (public.js)
+const AN_BOOKS = window.publicBooks ? window.publicBooks() : {69:'FanDuel', 75:'BetMGM', 49:'Caesars', 2988:'Fanatics'};   // public edition: the visitor's own books (public.js)
 // first half / first quarter lines also include theScore Bet (Massachusetts feed, 4616); Caesars has no first quarter lines on Action Network
 const PER_BOOKS = Object.assign({}, AN_BOOKS);
 // there takes that book's other state feed (FanDuel NY; Caesars NJ, NY, NC). theScore (MA) posts UFC total rounds only; Fanatics posts no UFC odds there.
-const UFC_FALLBACK = window.publicUfcFallback(AN_BOOKS);
+const UFC_FALLBACK = window.publicUfcFallback ? window.publicUfcFallback(AN_BOOKS) : { 69: [69, 1006], 75: [75], 49: [49, 123, 1005, 3120], 2988: [2988] };
 const UFC_BOOK_IDS = [...new Set(Object.values(UFC_FALLBACK).flat())].join(',');
 const NOVIG_LEAGUE = {ncaaf:'NCAAF', nfl:'NFL', ncaab:'NCAAB', nba:'NBA', nhl:'NHL', ufc:'UFC'};
 const LEAGUE_NAME = {ncaaf:'CFB', nfl:'NFL', ncaab:'CBB', nba:'NBA', nhl:'NHL', ufc:'UFC'};

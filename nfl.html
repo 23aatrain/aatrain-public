@@ -636,7 +636,7 @@ async function loadFeed() {
 const GAMELINE = /^(spread|total|team total|moneyline)$/i;
 // books, read in the browser: the pre-game price before kickoff, the in-game (live) price once the game starts, when his books offer one.
 // Same line as his bet if it's still up, otherwise the nearest line. Refreshed every minute during games, every 5 minutes otherwise.
-const MKT_BOOKS = window.publicBooksNFL(), MKT = { props: {}, players: [], games: [], at: 0 };
+const MKT_BOOKS = window.publicBooksNFL ? window.publicBooksNFL() : { 69: 'FanDuel', 75: 'BetMGM', 49: 'Caesars', 2988: 'Fanatics', 4620: 'theScore Bet' }, MKT = { props: {}, players: [], games: [], at: 0 };
 function mktType(stat) {
   const s = String(stat).toLowerCase();
   if (/tackle/.test(s)) return 'core_bet_type_70_tackles_assists';
@@ -1132,7 +1132,7 @@ start();
   }
   // Read in the browser from Action Network's public odds for his books (FanDuel, BetMGM, Caesars, Fanatics, theScore Bet), pre-game only,
   // (novigLines below), for the game lines the experts picked. The yardage props already include Novig from the scheduled run.
-  const MYB = window.publicBooksNFL(), BIDS = Object.keys(MYB).join(',');
+  const MYB = window.publicBooksNFL ? window.publicBooksNFL() : { 69: 'FanDuel', 75: 'BetMGM', 49: 'Caesars', 2988: 'Fanatics', 4620: 'theScore Bet' }, BIDS = Object.keys(MYB).join(',');
   const LIVE = {};
   const brk = o => o < 0 ? -o / (100 - o) : 100 / (o + 100);
   async function liveFor(g) {

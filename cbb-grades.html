@@ -275,7 +275,7 @@ const _lc=loadCard;
 // that same number (or their nearest one); prices are only compared at the same number. Add posts the bet to the CBB Bet Card feed sheet
 // through his Apps Script (devices where the Line Shop / card connection is saved), sized to win 1 or 2 units ("risk X u to win Y u").
 const PX={books:{},kalshi:null,novig:null,nvEv:{},busy:false};
-const BOOKN=window.publicBooksCBB();
+const BOOKN=window.publicBooksCBB?window.publicBooksCBB():{69:'FanDuel',75:'BetMGM',49:'Caesars',2988:'Fanatics',4616:'theScore Bet',4620:'theScore Bet'};
 const ekey=x=>x.away+'|'+x.home;
 const uOf=x=>(D.u||[]).find(u=>u.h===x.home&&u.a===x.away)||(D.u||[]).find(u=>u.h===x.away&&u.a===x.home);
 const centsAm=p=>p>=0.5?-100*p/(1-p):100*(1-p)/p;

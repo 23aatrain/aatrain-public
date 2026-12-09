@@ -188,7 +188,7 @@ function drawGrades(){
 // Action Network's public odds; the market line is the most common one at FanDuel, BetMGM, Caesars and Fanatics (as in the Line Shop).
 // Gap and grade are worked out again from it with the model's own cutoffs (spreads A 7+, B 5+, C 3+; totals A 10+, B 7+, C 4+).
 // A game that has started keeps the last line seen before kickoff (saved in this browser, else the gameday job's), else the model run's.
-const AN_BOOKS = Object.keys(window.publicBooks()).map(Number);   // the visitor's books
+const AN_BOOKS = window.publicBooks ? Object.keys(window.publicBooks()).map(Number) : [69, 75, 49, 2988];   // the visitor's books
 const norm = s => String(s || '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g,'').replace(/&/g,' and ').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
 const nn = s => norm(String(s||'').replace(/['’.]/g,''));
 const ALIAS = {'app state':'appalachian state','ul monroe':'louisiana monroe','florida international':'fiu','uconn':'connecticut','umass':'massachusetts','sam houston':'sam houston state'};
