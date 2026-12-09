@@ -2,6 +2,25 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-09-ncaaf-bet-oklahoma-state",
+   "title": "Oklahoma State -2: right side, a point too many for the model",
+   "writer": "penny",
+   "sport": "ncaaf",
+   "kind": "bet",
+   "date": "2026-12-09",
+   "published": "2026-12-09T22:08:03Z",
+   "summary": "AAtrain laid 2 with Oklahoma State in the Pop-Tarts Bowl; the model and the market like the Cowboys but the model's number is only -1, and bowl gaps are information only.",
+   "games": [
+    "Oklahoma State @ Clemson"
+   ],
+   "aatrain_bets": [
+    "Oklahoma State -2 -110"
+   ],
+   "requests": [
+    "ncaaf-g31q9h"
+   ]
+  },
+  {
    "slug": "2026-12-09-ncaab-bet-new-haven",
    "title": "New Haven +1.5: the model says 5.5, the market ran the other way",
    "writer": "tess",
