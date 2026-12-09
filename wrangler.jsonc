@@ -1,4 +1,4 @@
-// Cloudflare Workers hosting for the public site (https://aatrainsports.aatrainpoker.workers.dev), deployed by Cloudflare on every push.
+// Cloudflare Workers hosting for the public site (https://aatrainsports.aatrain.workers.dev), deployed by Cloudflare on every push.
 // Pages keep their .html names (the site's scripts read them), so html_handling is "none"; worker/index.js serves index.html at "/".
 {
   "name": "aatrainsports",

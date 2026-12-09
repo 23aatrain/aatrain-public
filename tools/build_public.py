@@ -14,7 +14,7 @@ SKIP_TOP = {'.git', '.github', 'tools', 'README.md', 'index.html', 'tracker.html
             'experts.json', 'experts.js'}
 OWN = {'public.js', 'public-names.js', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'tools', '.github', '.git', 'README.md', '.nojekyll'}   # this repo's own files
 SKIP_FILES = ['nfl-data/expert_props_log.csv']
-SITE = 'https://aatrainsports.aatrainpoker.workers.dev/'
+SITE = 'https://aatrainsports.aatrain.workers.dev/'
 
 EDITS = {
     'site-nav.js': [
