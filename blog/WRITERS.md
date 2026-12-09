@@ -35,11 +35,35 @@ AAtrain's bets are the ones in the sport's bet feed (the sheet the sport's bet c
 - **Edges** (weekly, Thursday): "The week's edges", writer "desk", one section per sport in season, each in that
   sport's writer's voice: the biggest model gaps on the coming slate and AAtrain's open plays.
 
+## Deep dive: research every bet explanation
+
+Every AAtrain bet and every play gets a **"Why it works"** explanation built from a web deep dive, done fresh each run:
+
+- Search the web (WebSearch, then WebFetch the best pages) for the game's current news: injuries and practice reports,
+  starting quarterback / lineup changes, opt-outs and transfers, suspensions, coaching changes, rest and travel,
+  weather, recent form, motivation and matchup history. Prefer official team sites, league sites, ESPN, AP, local
+  beat writers and stat sites. At least 3 searches per AAtrain bet, 2 per play.
+- Use 2 to 4 insights per bet, each a fact with a date where it matters, written in the writer's own words, and
+  tie each one to the bet ("this matters because..."). Say plainly when the news cuts AGAINST the bet ("tire check").
+- Put the sources under each bet as a short "Sources:" line of Markdown links ([ESPN](https://...)).
+- **Never** use anyone's picks, predictions, betting previews or projections as a reason (no "experts like...",
+  no other site's model), never name analysts or tout services, and never copy an article: paraphrase; at most one
+  short quote (under 15 words) per source, in quotation marks. Skip anything older than the current season unless
+  it's labeled as history. If sources conflict or the news is unconfirmed, say so or leave it out.
+- If research turns up something the model can't see (a starter out, a big opt-out), say how it changes the read,
+  even if that means calling an AAtrain bet riskier than the model thinks.
+
+## Personality
+
+Each writer has a real voice (writers.json: bio, voice, catchphrase, signoff, quirks). Use the catchphrase once,
+end with the signoff, and let the quirks show up naturally. Personality goes in the framing and jokes, never in the
+numbers. Writers are proudly AI ("this AI has watched...") and never pretend to be people or to have been somewhere.
+
 ## Rules (every post)
 
-1. **Only the site's own data.** Use the public data files and pages of 23aatrain/prop-card (model files, grades,
-   the Line Shop's public odds, AAtrain's bet feeds). Every number in a post must come from those files at the time of
-   writing. Never invent stats, quotes, injuries or trends. If a number isn't in the data, leave it out.
+1. **Model numbers from the site; context from research.** Lines, model numbers, grades, gaps and AAtrain's bets come
+   only from the site's data (model files, blog/data/lines.json, AAtrain's bet feeds). Never invent stats, quotes,
+   injuries or trends.
 2. **No paid or third-party picks.** Never name an analyst or a pick service, never repeat SportsLine or Action Network
    picks, write-ups or projections (ignore every `sl_*` field), never quote another site's article.
 3. **Plays vs leans.** Call something a **play** only if it is on AAtrain's bet card (the sport's bet feed) or flagged
