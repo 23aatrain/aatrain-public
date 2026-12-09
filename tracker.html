@@ -87,7 +87,7 @@ details>summary{cursor:pointer;font-weight:700}
 
   <section class="card" id="addCard">
     <h2>Add a bet</h2>
-    <div class="form" id="form">
+    <form class="form" id="form" autocomplete="off" onsubmit="return false">
       <div><label for="fLeague">Sport</label><select id="fLeague">
         <option value="nfl">NFL</option><option value="ncaaf">College football</option><option value="nba">NBA</option>
         <option value="ncaab">College basketball</option><option value="nhl">NHL</option><option value="ufc">UFC</option><option value="other">Other</option></select></div>
@@ -104,7 +104,7 @@ details>summary{cursor:pointer;font-weight:700}
       <datalist id="books"><option>DraftKings</option><option>FanDuel</option><option>BetMGM</option><option>Caesars</option><option>Fanatics</option><option>bet365</option><option>BetRivers</option><option>theScore</option><option>Hard Rock</option><option>Novig</option><option>Kalshi</option></datalist>
       <div class="wide"><label for="fNote">Note (optional)</label><input id="fNote" placeholder="Why you bet it"></div>
       <div class="wide row"><button class="primary" id="addBtn" type="button">Add bet</button><span class="msg" id="addMsg"></span></div>
-    </div>
+    </form>
   </section>
 
   <section class="card aa" id="aaCard">
