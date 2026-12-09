@@ -273,7 +273,7 @@
         else m.addedNodes.forEach(function (n) { if (n.id !== 'pubFoot' && n.id !== 'pubBar') queued.push(n); });
       });
       if (!timer) timer = setTimeout(flush, 0);
-      if (!document.getElementById('pubFoot') || (PAGE === 'lines.html' && !document.getElementById('pubBooks'))) furniture();
+      if (!document.getElementById('pubFoot') || PAGE === 'lines.html') furniture();
     }).observe(document.body, { childList: true, subtree: true, characterData: true });
   }
   if (document.body) start(); else document.addEventListener('DOMContentLoaded', start);

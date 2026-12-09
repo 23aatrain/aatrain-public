@@ -126,7 +126,7 @@ details>summary{cursor:pointer;font-weight:700}
 
   <section class="card">
     <h2>Back up or move your bets</h2>
-    <p class="hint">Your bets are saved only in this browser. Clearing your browsing data erases them, so download a backup now and then. Open the backup file here on another phone or computer to move your bets there.</p>
+    <p class="hint"><b>Beat the close</b> counts full-game bets where your line or price was better than the consensus closing line, the best sign you're betting well over the long run. Your bets are saved only in this browser. Clearing your browsing data erases them, so download a backup now and then. Open the backup file here on another phone or computer to move your bets there.</p>
     <div class="row">
       <button id="expJson" type="button">Download backup</button>
       <button id="expCsv" type="button">Download spreadsheet (CSV)</button>
@@ -486,7 +486,7 @@ function renderList(){
     return `<div class="bet"><div><div class="what">${esc(label(b))} ${esc(fmtA(b.odds))}${clv}</div>
       <div class="meta">${esc(LEAGUES[b.league] || '')}${matchup(b) ? ' · ' + esc(matchup(b)) : ''}${b.book ? ' · ' + esc(b.book) : ''} · risk ${esc(fmtU(+b.risk))} to win ${esc(fmtU(+b.risk * (toDec(+b.odds) - 1)))}${b.final ? ' · final ' + esc(b.final) : ''}${b.note ? ' · ' + esc(b.note) : ''}</div></div>
       <div class="res ${cls}">${esc(res)}${b.result !== 'pending' && b.result !== 'void' ? '<br>' + esc(fmtU(p, true)) : ''}</div>
-      <div class="acts">${acts}<button class="sm" data-del="${b.id}" aria-label="Delete bet">Delete</button>${b.result === 'pending' && b.gameId ? '<span class="hint">Grades itself after the game.</span>' : ''}</div></div>`;
+      <div class="acts">${acts}<button class="sm" data-del="${b.id}" aria-label="Delete bet">Delete</button>${b.result === 'pending' && b.gameId && b.market !== 'other' ? '<span class="hint">Grades itself after the game.</span>' : ''}</div></div>`;
   }).join('');
 }
 $('#tabs').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if (b){ tab = b.dataset.tab; renderAll(); } });
@@ -512,14 +512,14 @@ function renderStats(){
   const t = (k, v, c) => `<div class="tile"><span>${k}</span><b class="${c || ''}">${v}</b></div>`;
   $('#tiles').innerHTML = t('Record', rec(s)) + t('Units', fmtU(s.units, true), s.units > 0 ? 'up' : s.units < 0 ? 'down' : '')
     + t('ROI', s.roi == null ? '–' : (s.roi > 0 ? '+' : '') + s.roi.toFixed(1) + '%', s.roi > 0 ? 'up' : s.roi < 0 ? 'down' : '')
-    + t('Beat the close', s.clvN ? Math.round(s.clvBeat / s.clvN * 100) + '%' : '–') + t('Open', open.length + (open.length ? ' · ' + fmtU(open.reduce((a, b) => a + (+b.risk || 0), 0)) : ''));
+    + t('Beat the close', s.clvN ? s.clvBeat + ' of ' + s.clvN : '–') + t('Open', open.length + (open.length ? ' · ' + fmtU(open.reduce((a, b) => a + (+b.risk || 0), 0)) : ''));
   const rows = [];
   const by = (title, keyFn, nameFn) => {
     const g = {}; bets.forEach(b => { const k = keyFn(b); (g[k] = g[k] || []).push(b); });
     const ks = Object.keys(g); if (!ks.length) return;
     rows.push(`<tr><th colspan="6">${title}</th></tr>`);
     ks.sort((a, b) => g[b].length - g[a].length).forEach(k => { const x = stats(g[k]); if (!x.w && !x.l && !x.p) return;
-      rows.push(`<tr><td>${esc(nameFn(k))}</td><td class="n">${rec(x)}</td><td class="n ${x.units > 0 ? 'up' : x.units < 0 ? 'down' : ''}">${fmtU(x.units, true)}</td><td class="n">${x.roi == null ? '–' : (x.roi > 0 ? '+' : '') + x.roi.toFixed(1) + '%'}</td><td class="n">${x.clvN ? Math.round(x.clvBeat / x.clvN * 100) + '%' : '–'}</td></tr>`); });
+      rows.push(`<tr><td>${esc(nameFn(k))}</td><td class="n">${rec(x)}</td><td class="n ${x.units > 0 ? 'up' : x.units < 0 ? 'down' : ''}">${fmtU(x.units, true)}</td><td class="n">${x.roi == null ? '–' : (x.roi > 0 ? '+' : '') + x.roi.toFixed(1) + '%'}</td><td class="n">${x.clvN ? x.clvBeat + ' of ' + x.clvN : '–'}</td></tr>`); });
   };
   by('By sport', b => b.league, k => LEAGUES[k] || k);
   by('By bet type', b => (b.period ? PERIOD[b.period] + ' ' : '') + (MARKETS[b.market] || 'Other').replace(/ \(.*/, ''), k => k);
