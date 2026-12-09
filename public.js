@@ -10,7 +10,7 @@
 (function () {
   'use strict';
   var BASE = location.pathname.replace(/[^/]*$/, '');      // /aatrain-public/
-  var MAIN = '/prop-card/';
+  var MAIN = 'https://23aatrain.github.io/prop-card/';   // the main site, by full address so a custom domain works too
   var PAGE = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
   var framed = false; try { framed = window.self !== window.top; } catch (e) { framed = true; }
 
@@ -64,8 +64,8 @@
       if (h === 'api.novig.us' && !hasBook('novig')) return empty();
       if (/kalshi/i.test(h + path) && !hasBook('kalshi')) return empty();
     }
-    if (u.origin === location.origin && BASE !== MAIN && path.indexOf(BASE) === 0 && path.indexOf(BASE + 'blog/') !== 0 && /\.(json|csv)$/i.test(path)) {   // the blog's own files stay here
-      u.pathname = MAIN + path.slice(BASE.length);
+    if (u.origin === location.origin && path.indexOf(BASE) === 0 && path.indexOf(BASE + 'blog/') !== 0 && /\.(json|csv)$/i.test(path)) {   // the blog's own files stay here
+      u = new URL(MAIN + path.slice(BASE.length) + u.search);
       if (/\.json$/i.test(path)) return realFetch(u.toString(), init).then(function (r) {   // SportsLine's own lines (sl_*): paid data, left out
         return r.ok ? r.text().then(function (s) {
           if (!/"sl_/.test(s)) return new Response(s, { status: 200, headers: { 'content-type': 'application/json' } });
@@ -82,8 +82,8 @@
   document.addEventListener('error', function (e) {
     var el = e.target; if (!el || el.tagName !== 'IMG' || el.dataset.pubRetry) return;
     var u; try { u = new URL(el.getAttribute('src'), location.href); } catch (x) { return; }
-    if (u.origin !== location.origin || u.pathname.indexOf(BASE) !== 0 || BASE === MAIN) return;
-    el.dataset.pubRetry = '1'; u.pathname = MAIN + u.pathname.slice(BASE.length); el.src = u.toString();
+    if (u.origin !== location.origin || u.pathname.indexOf(BASE) !== 0) return;
+    el.dataset.pubRetry = '1'; el.src = MAIN + u.pathname.slice(BASE.length);
   }, true);
 
   // ---------- hide anything that writes to the owner's sheets or alerts ----------

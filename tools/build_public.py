@@ -140,7 +140,7 @@ def main():
             t, n = re.subn(r'(<head[^>]*>)', lambda m: m.group(1) + '\n' + og, t, count=1, flags=re.I)
             if not n: warn.append(f'{f}: no <head>')
             # analyst lists change weekly: always the main site's copy
-            t = t.replace('<script src="experts.js"></script>', '<script src="/prop-card/experts.js"></script>')
+            t = t.replace('<script src="experts.js"></script>', '<script src="https://23aatrain.github.io/prop-card/experts.js"></script>')
         open(p, 'w', encoding='utf-8').write(t)
     print('\n'.join(['WARN ' + w for w in warn]) or 'all edits applied')
 
