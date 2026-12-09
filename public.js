@@ -81,7 +81,8 @@
   // ---------- hide anything that writes to the owner's sheets or alerts ----------
   var css = document.createElement('style');
   css.textContent = '#cfbSet,#cfbOn,#alertsBox,.alertbox,.addcfb,.addbet,.addform,button.addcard,button.cancelcard,button.savecard,' +
-    '#syncBox,#ghBox,[data-owner-only]{display:none!important}' +
+    '#syncBox,#ghBox,[data-owner-only],section#analysts{display:none!important}' +
+    (PAGE === 'ufc-edge.html' ? 'p.sl,.pub-hide{display:none!important}' : '') +
     '.pub-bar{background:#14152b;color:#c9cde0;border-bottom:1px solid #2c2e52;font:500 13px/1.4 "Barlow",system-ui,sans-serif;padding:7px 14px;text-align:center}' +
     '.pub-bar b{color:#ff8a3d}' +
     '.pub-foot{max-width:1100px;margin:28px auto 0;padding:14px 16px 28px;color:#9aa3b8;font:13px/1.5 "Barlow",system-ui,sans-serif;border-top:1px solid #2c2e52}' +
@@ -95,11 +96,14 @@
   var EXACT = {}; N.exact.concat(N.multi).forEach(function (n) { var k = norm(n); if (k.length > 1) EXACT[k] = 1; });
   var esc = function (s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); };
   var RX = N.multi.length ? new RegExp('(^|[^A-Za-z0-9])(' + N.multi.slice().sort(function (a, b) { return b.length - a.length; }).map(esc).join('|') + ')(?![A-Za-z0-9])', 'g') : null;
+  // UFC Edge Sheet: analysts appear by surname and as "AN-Name" record keys
+  var SUR = PAGE === 'ufc-edge.html' && (N.surnames || []).length ? new RegExp('(^|[^A-Za-z])(' + N.surnames.map(esc).join('|') + ')(?![A-Za-z])', 'g') : null;
   var SRC = /\s*\((?:Action Network|SportsLine|AN|expert)(?:,[^)]*)?\)/g;
   function fixText(t) {
     var o = t;
     if (EXACT[norm(t)] && t.trim().length < 40) return t.replace(/\S.*\S|\S/, 'Analyst');
     if (RX) t = t.replace(RX, function (m, pre) { return pre + 'Analyst'; });
+    if (SUR) t = t.replace(SUR, function (m, pre) { return pre + 'Analyst'; }).replace(/\b(AN|SL|BM)-(?!analyst\b)[A-Za-z][A-Za-z0-9_]*/g, '$1-analyst');
     t = t.replace(SRC, '');
     t = t.replace(/\bAnalyst(?:(?:,|,? and)\s+Analyst)+\b/g, function (m) { return (m.match(/Analyst/g).length) + ' analysts'; });
     t = t.replace(/\s*·\s*no write-up/g, '');
@@ -125,6 +129,9 @@
     var tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), list = [];
     while (tw.nextNode()) list.push(tw.currentNode);
     list.forEach(scrub);
+    // sections built on SportsLine's own picks (UFC Edge Sheet "Full card vs SportsLine"): hidden
+    if (PAGE === 'ufc-edge.html' && root.querySelectorAll) [].forEach.call(root.querySelectorAll('section'), function (s) {
+      var h2 = s.querySelector('h2'); if (h2 && /SportsLine/.test(h2.textContent)) s.classList.add('pub-hide'); });
     // "Experts: Analyst, Analyst" rows -> a count
     var rows = root.querySelectorAll ? root.querySelectorAll('.exl') : [];
     for (var k = 0; k < rows.length; k++) {

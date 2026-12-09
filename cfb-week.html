@@ -106,11 +106,11 @@ details.wk>.wkb{padding:0 10px 10px}
 
   <section class="card" id="p-week">
     <h2>Spreads</h2>
-    <p class="hint" style="margin-bottom:8px">Model spread against the <b>live market line</b> (the most common line at FanDuel, BetMGM, Caesars and Fanatics, the same one the Line Shop shows), with the gap and grade worked out again from it every few minutes. Every line is shown from the bet's side: <b>Model</b> is the model's line for that team, <b>SportsLine</b> theirs (green when they agree). Gap = how far apart they are; A and B grades are the model's bets (A: 7+ points, B: 5 to 7, C: 3 to 5, D: under 3). <b>Win %</b> is the bet team's chance to win outright, from the model spread. Once a game starts its line stops updating.</p>
+    <p class="hint" style="margin-bottom:8px">Model spread against the <b>live market line</b> (the most common line at FanDuel, BetMGM, Caesars and Fanatics, the same one the Line Shop shows), with the gap and grade worked out again from it every few minutes. Every line is shown from the bet's side: <b>Model</b> is the model's line for that team. Gap = how far apart they are; A and B grades are the model's bets (A: 7+ points, B: 5 to 7, C: 3 to 5, D: under 3). <b>Win %</b> is the bet team's chance to win outright, from the model spread. Once a game starts its line stops updating.</p>
     <p class="hint" id="liveNote" style="margin-bottom:8px"></p>
     <div class="scroll"><table id="sTable"></table></div>
     <h2 style="margin-top:22px">Over/unders</h2>
-    <p class="hint" style="margin-bottom:8px">Totals model (adjusted for the kickoff weather forecast) against the <b>live market total</b>, the most common total at your books, with the gap and grade worked out again from it (A: 10+ points, B: 7 to 10, C: 4 to 7, D: under 4). SportsLine is green when it agrees. The totals model has leaned Over against this market. Once a game starts its total stops updating.</p>
+    <p class="hint" style="margin-bottom:8px">Totals model (adjusted for the kickoff weather forecast) against the <b>live market total</b>, the most common total at your books, with the gap and grade worked out again from it (A: 10+ points, B: 7 to 10, C: 4 to 7, D: under 4). The totals model has leaned Over against this market. Once a game starts its total stops updating.</p>
     <p class="hint" id="liveNoteT" style="margin-bottom:8px"></p>
     <div class="scroll"><table id="tTable"></table></div>
   </section>
@@ -279,7 +279,6 @@ function drawSpreads(){
     {k:'bet',h:'Bet (market)',f:r=>r.bet ? `<b>${esc(r.bet)}</b>` : '<span class="hint">no edge</span>'},
     {k:'gap',h:'Gap',n:1,f:r=>`<b>${r.gap}</b>`},
     {k:'model_s',h:'Model',n:1,f:r=>esc(sv(r1(r.model_s)))},
-    {k:'sl_s',h:'SportsLine',n:1,f:r=>r.sl == null ? '' : `<span class="${r.sl_agrees==='Yes'?'up':''}" title="${r.sl_agrees==='Yes'?'SportsLine agrees':'SportsLine doesn’t agree'}">${esc(sv(r.sl_s))}</span>`},
     {k:'side_win',h:'Win %',n:1,f:r=>Math.round(r.side_win) + '%'}, {k:'date',h:'Kickoff',f:dateCell},
     {k:'qb_note',h:'QB note',w:1,f:r=>r.qb_note ? `<span class="hint">${esc(r.qb_note)}</span>` : ''}
   ], W, 'gap', true);
@@ -290,7 +289,6 @@ function drawTotals(){
     {k:'matchup',h:'Game',t:1,f:r=>`<span class="gm">${game(r.matchup)}</span>`}, {k:'grade',h:'Grade',f:gradeCell},
     {k:'side',h:'Bet (market)',f:r=>r.side ? `<b>${esc(r.side)}</b>` : '<span class="hint">no edge</span>'},
     {k:'gap',h:'Gap',n:1,f:r=>`<b>${r.gap}</b>`}, {k:'model',h:'Model',n:1},
-    {k:'sl',h:'SportsLine',n:1,f:r=>r.sl == null ? '' : `<span class="${r.sl != r.mk && (r.sl > r.mk) === (r.model > r.mk) ? 'up' : ''}">${esc(r.sl)}</span>`},
     {k:'date',h:'Kickoff',f:dateCell}, {k:'proj',h:'Projected score',f:r=>r.proj ? `<span class="hint">${esc(r.proj)}</span>` : ''}, {k:'weather',h:'Weather',w:1,f:r=>r.weather ? `<span class="hint">${esc(r.weather)}</span>` : ''}
   ], TT, 'gap', true);
 }

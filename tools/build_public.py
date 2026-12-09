@@ -34,6 +34,13 @@ EDITS = {
         ("FanDuel, BetMGM, Caesars and Fanatics (from Action Network's public odds)", "the sportsbooks you pick under My books (from Action Network's public odds)"),
     ],
 }
+SL_COLS = re.compile(r"\n[ \t]*\{k:'sl(?:_s)?',h:'SportsLine',[^\n]*\},[ \t]*(?=\n)")   # SportsLine's own lines: paid data, not shown here
+for f in ('cfb-week.html', 'cfb-history.html', 'cfb-grades.html'):
+    EDITS.setdefault(f, []).append((SL_COLS, ''))
+EDITS['cfb-week.html'] += [
+    (", <b>SportsLine</b> theirs (green when they agree)", ''),
+    (" SportsLine is green when it agrees.", ''),
+]
 
 
 def names(src):
@@ -69,7 +76,16 @@ def names(src):
     exact = sorted(n for n in clean if ' ' not in n or n in people)
     clash = sorted(n for n in clean if n in people)
     if clash: print('names also used by players (whole-label only):', ', '.join(clash))
-    return {'multi': multi, 'exact': exact}
+    # surnames alone, for the UFC Edge Sheet only (it names analysts by surname); never a fighter's surname
+    fighters = set()
+    try: fighters = {w for n in re.findall(r'"([A-Z][^"]{2,40})"', open(os.path.join(src, 'ufc-fighters.json'), encoding='utf-8').read()) for w in n.split()}
+    except Exception: pass
+    generic = {'Analytics', 'Bets', 'Bomb', 'Cash', 'Community', 'Dream', 'Express', 'Five', 'Friend', 'Gear', 'Insider', 'Island',
+               'Labs', 'Lunch', 'Pack', 'Show', 'Podcast', 'Props', 'Picks', 'Office', 'Owner', 'Rankings', 'Trends', 'Weave', 'Science',
+               'Savant', 'Guy', 'Pro', 'Don', 'Propfessor', 'Degenerate', 'Degenerates', 'Refund', 'Wins', 'Live', 'Elite', 'Goodell', 'Network'}
+    person = re.compile(r"^[A-Z][a-z]+\.? (?:Mc|Mac|Di|De|La )?[A-Z][A-Za-z']+$")
+    sur = sorted({n.split()[-1] for n in multi if person.match(n) and len(n.split()[-1]) > 3} - fighters - generic)
+    return {'multi': multi, 'exact': exact, 'surnames': sur}
 
 
 def strip_owner_comments(t):
