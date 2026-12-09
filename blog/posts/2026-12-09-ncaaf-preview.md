@@ -6,13 +6,13 @@ Here's what the crowd believes this week: Navy is a short favorite over Army, an
 
 > **AAtrain's bet:** **Navy ML -122** (Novig) · Navy vs Army, Sat Dec 12, 3:00 PM ET
 
-> **AAtrain's bet:** **Navy/Army Over 36.5** · Navy vs Army, Sat Dec 12, 3:00 PM ET
+> **AAtrain's bet:** **Navy/Army Over 36.5 -117** (Novig) · Navy vs Army, Sat Dec 12, 3:00 PM ET
 
 ## Navy vs Army (Saturday, 3:00 PM ET)
 
 **Market:** Navy -2.5, total 37.5. **Model:** Navy by 0.6, total 53.9. **Projected score:** Navy 27.2, Army 26.6.
 
-AAtrain is on **Navy moneyline (-122)** and the **Over 36.5**. Two plays from one game. The model makes it close to a coin flip with Navy a hair better, and the moneyline lets you skip the hook.
+AAtrain is on **Navy moneyline (-122)** and the **Over 36.5 (-117)**. Two plays from one game. The model makes it close to a coin flip with Navy a hair better, and the moneyline lets you skip the hook.
 
 **Why it works:**
 
