@@ -209,6 +209,10 @@
     if (!framed && CARD_PAGES.test(PAGE) && !document.getElementById('pubBar')) {
       var b = document.createElement('div'); b.id = 'pubBar'; b.className = 'pub-bar';
       b.innerHTML = '<b>AAtrain’s tracked bets.</b> Every bet on this page is one AAtrain placed, sized in units. “Your” below means AAtrain’s card. Follow along, but bet your own way.';
+      if (PAGE === 'nfl.html') {
+        var nm = BOOKS.filter(function (x) { return myBooks().indexOf(x[0]) >= 0; }).map(function (x) { return x[1]; });
+        b.innerHTML += '<br>Prices on the pre-game board are from your books only: ' + nm.join(', ') + '. <a href="lines.html" style="color:#ff8a3d">Change them in the Line Shop</a>.';
+      }
       var nav = document.querySelector('.sn'); if (nav && nav.parentNode) nav.parentNode.insertBefore(b, nav.nextSibling); else document.body.insertBefore(b, document.body.firstChild);
     }
     if (!framed && SPORT_OF[PAGE] && !document.getElementById('pubBlog')) blogBox();
