@@ -83,6 +83,9 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const KIND = { preview: 'Preview', recap: 'Recap', edges: 'Weekly edges', bet: 'Bet breakdown' };
 const SPORT = { nfl: 'NFL', ncaaf: 'College football', ncaab: 'College basketball', ufc: 'UFC', all: 'All sports' };
 const DESK = { id: 'desk', name: 'The AAtrain AI desk', style: 'All four writers', icon: '🗞️' };
+// Dec 9 2026 (Aidan): AI writers draft, Aidan edits and publishes from prop-card's blog editor. writer "aatrain" = his own byline;
+// "edited_by": "aatrain" on an AI writer's post = his edit of that writer's draft. "drafted_by" = the AI writer whose draft he started from.
+const ME = { id: 'aatrain', name: 'AAtrain', style: 'The guy with the bet card', icon: '🎯' };
 const day = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' }) : '';
 
 // Markdown (the posts' subset): headings, paragraphs, bold/italic, lists, tables, quotes, links. No HTML passes through.
@@ -130,13 +133,15 @@ async function boot(){
     fetch('blog/writers.json', { cache: 'no-cache' }).then(r => r.json()).catch(() => ({ writers: [] })),
     fetch('blog/index.json', { cache: 'no-cache' }).then(r => r.json()).catch(() => ({ posts: [] }))
   ]);
-  (w.writers || []).forEach(x => { W[x.id] = x; }); W.desk = DESK;
+  (w.writers || []).forEach(x => { W[x.id] = x; }); W.desk = DESK; W.aatrain = ME;
   POSTS = (ix.posts || []).slice().sort((a, b) => String(b.published || b.date).localeCompare(String(a.published || a.date)));
   const p = new URLSearchParams(location.search).get('p');
   if (p) showPost(p); else showList();
 }
 const avatar = (w, s) => w.avatar ? `<img class="av" src="${esc(w.avatar)}" width="${s}" height="${s}" alt="">` : `<span style="font-size:${Math.round(s * .7)}px">${esc(w.icon || '')}</span>`;
-function byline(x, s){ const w = W[x.writer] || DESK; return `${avatar(w, s || 26)} ${esc(w.name)} <span class="ai">AI writer</span>`; }
+function byline(x, s){ const w = W[x.writer] || DESK;
+  if (x.writer === 'aatrain') return `${avatar(w, s || 26)} ${esc(w.name)}${x.drafted_by ? ' <span class="ai">AI-assisted</span>' : ''}`;
+  return `${avatar(w, s || 26)} ${esc(w.name)} <span class="ai">AI writer</span>${x.edited_by === 'aatrain' ? ' · edited by AAtrain' : ''}`; }
 function showList(){
   const q = new URLSearchParams(location.search), wsel = q.get('w') || '', ssel = q.get('s') || '';
   document.title = 'AI Writers · AAtrain Sports';
@@ -153,6 +158,12 @@ function showList(){
     <div class="posts">${list.length ? list.map(x => `<a class="pc" href="blog.html?p=${encodeURIComponent(x.slug)}"><div class="k">${esc(KIND[x.kind] || x.kind)} · ${esc(SPORT[x.sport] || '')} · ${esc(day(x.date))}</div><h3>${esc(x.title)}</h3><p>${esc(x.summary || '')}</p>${(x.aatrain_bets || []).length ? `<div class="bets">\ud83c\udfaf AAtrain's bets: ${x.aatrain_bets.map(esc).join(' \u00b7 ')}</div>` : ''}<div class="k" style="margin-top:6px">${byline(x)}</div></a>`).join('') : '<p class="empty">No posts yet. The writers post previews when a slate’s lines are up and recaps the morning after.</p>'}</div>`;
   document.querySelectorAll('.filters [data-s]').forEach(b => b.addEventListener('click', () => { const u = new URL(location.href); b.dataset.s ? u.searchParams.set('s', b.dataset.s) : u.searchParams.delete('s'); history.replaceState(null, '', u); showList(); }));
 }
+function aiNote(x, w){
+  const d = W[x.drafted_by];
+  if (x.writer === 'aatrain') return d ? `<b>Written by AAtrain from an AI draft.</b> ${esc(d.name)}, an AI writer, drafted this post from AAtrain Sports' models, odds data and bet card; AAtrain edited it and published it.` : '<b>Written by AAtrain.</b>';
+  if (x.edited_by === 'aatrain') return `<b>Written by AI, edited by AAtrain.</b> ${esc(w.name)} is an AI writer, not a person; the portrait is an illustration. The draft came from AAtrain Sports' models, odds data and bet card, and AAtrain edited it before publishing.`;
+  return `<b>Written by AI.</b> ${esc(w.name)} is an AI writer, not a person; the portrait is an illustration. This post was generated from AAtrain Sports' models, odds data and bet card.`;
+}
 async function showPost(slug){
   const x = POSTS.find(p => p.slug === slug);
   if (!x || !/^[a-z0-9-]+$/.test(slug)){ $('#main').innerHTML = '<a class="back" href="blog.html">← All posts</a><p class="empty">That post wasn’t found.</p>'; return; }
@@ -167,7 +178,7 @@ async function showPost(slug){
       <h1>${esc(x.title)}</h1>
       <p class="by">${byline(x, 44)} · ${esc(w.style || '')} · ${esc(day(x.date))}</p>
       ${md(body)}
-      <div class="aibox"><b>Written by AI.</b> ${esc(w.name)} is an AI writer, not a person; the portrait is an illustration. This post was generated from AAtrain Sports' models, odds data and bet card${x.published ? ' on ' + esc(new Date(x.published).toLocaleString('en-US', { timeZone: 'America/New_York', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })) + ' ET' : ''}. Lines move: check the price before you bet. Only bet what you can afford to lose.</div>
+      <div class="aibox">${aiNote(x, w)}${x.published ? ' Published ' + esc(new Date(x.published).toLocaleString('en-US', { timeZone: 'America/New_York', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })) + ' ET.' : ''} Lines move: check the price before you bet. Only bet what you can afford to lose.</div>
     </article>
     ${others.length ? `<h2 class="sec">More posts</h2><div class="posts">${others.map(p => `<a class="pc" href="blog.html?p=${encodeURIComponent(p.slug)}"><div class="k">${esc(KIND[p.kind] || p.kind)} · ${esc(day(p.date))}</div><h3>${esc(p.title)}</h3><p>${esc(p.summary || '')}</p></a>`).join('')}</div>` : ''}`;
   window.scrollTo(0, 0);

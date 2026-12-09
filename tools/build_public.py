@@ -11,7 +11,7 @@ import glob, json, os, re, shutil, sys, unicodedata
 
 SRC, OUT = sys.argv[1], sys.argv[2]
 SKIP_TOP = {'.git', '.github', 'tools', 'README.md', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'maker.html', 'golf-live.html', 'golf-data', 'golfers',
-            'experts.json', 'experts.js', 'blog-requests', 'blog-it.js'}
+            'experts.json', 'experts.js', 'blog-requests', 'blog-it.js', 'blog-drafts', 'blog-editor.html'}
 OWN = {'public.js', 'public-names.js', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'tools', '.github', '.git', 'README.md', '.nojekyll'}   # this repo's own files
 SKIP_FILES = ['nfl-data/expert_props_log.csv']
 SITE = 'https://aatrainsports.aatrain.workers.dev/'
@@ -19,6 +19,7 @@ SITE = 'https://aatrainsports.aatrain.workers.dev/'
 EDITS = {
     'site-nav.js': [
         (re.compile(r"\n\s*\{ id: 'golf'.*?\] \},", re.S), ''),
+        (re.compile(r",?\s*\{ href: 'blog-editor\.html'[^}]*\}"), ''),   # private blog editor (Dec 9 2026)
         (re.compile(r",?\s*\{ href: 'maker\.html'[^}]*\}"), ''),
         ("desc: 'Best price across your books, Novig and Kalshi'", "desc: 'Best price across the books you pick, Novig and Kalshi'"),
         ("desc: 'Your graded NFL bets by week'", "desc: \"AAtrain's graded NFL bets by week\""),
