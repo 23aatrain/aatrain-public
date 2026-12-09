@@ -2,6 +2,25 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-09-ncaaf-bet-virginia",
+   "title": "Virginia ML in the Pinstripe Bowl: betting the turnovers, not the model",
+   "writer": "penny",
+   "sport": "ncaaf",
+   "kind": "bet",
+   "date": "2026-12-09",
+   "published": "2026-12-09T21:50:00Z",
+   "summary": "AAtrain took Virginia ML -106 against his own model (Northwestern -3.9) and a line moving the other way, betting on UVA's turnover-hungry defense and its edge in pass rush and punting.",
+   "games": [
+    "Virginia @ Northwestern"
+   ],
+   "aatrain_bets": [
+    "Virginia ML -106"
+   ],
+   "requests": [
+    "ncaaf-siizf4"
+   ]
+  },
+  {
    "slug": "2026-12-09-ncaab-preview",
    "title": "Tonight's totals: two fit the rule, the rest is noise",
    "writer": "tess",
