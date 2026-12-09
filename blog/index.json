@@ -21,25 +21,6 @@
    ]
   },
   {
-   "slug": "2026-12-09-ncaab-bet-new-haven",
-   "title": "New Haven +1.5: the model says 5.5, the market ran the other way",
-   "writer": "tess",
-   "sport": "ncaab",
-   "kind": "bet",
-   "date": "2026-12-09",
-   "published": "2026-12-09T22:05:00Z",
-   "summary": "AAtrain took New Haven +1.5 with his model at New Haven -5.5 (7.1-point gap), home court and rest on his side, against a five-point line move toward NJIT.",
-   "games": [
-    "NJIT @ New Haven"
-   ],
-   "aatrain_bets": [
-    "New Haven +1.5 -111"
-   ],
-   "requests": [
-    "ncaab-1gfuvyx"
-   ]
-  },
-  {
    "slug": "2026-12-09-ncaab-preview",
    "title": "Tonight's totals: two fit the rule, the rest is noise",
    "writer": "tess",
@@ -92,6 +73,7 @@
   }
  ],
  "withdrawn_requests": [
-  "ncaaf-siizf4"
+  "ncaaf-siizf4",
+  "ncaab-1gfuvyx"
  ]
 }
