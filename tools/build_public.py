@@ -44,6 +44,14 @@ EDITS['nfl.html'] = [   # the NFL bet card prices only at the visitor's books (L
     ("const MKT_BOOKS = { 69: 'FanDuel', 75: 'BetMGM', 49: 'Caesars', 2988: 'Fanatics', 4620: 'theScore Bet' }", "const MKT_BOOKS = window.publicBooksNFL()"),
     ("const MYB = { 69: 'FanDuel', 75: 'BetMGM', 49: 'Caesars', 2988: 'Fanatics', 4620: 'theScore Bet' }", "const MYB = window.publicBooksNFL()"),
 ]
+EDITS['cbb-grades.html'] = [   # Potential bets: prices only at the visitor's books
+    ("const BOOKN={69:'FanDuel',75:'BetMGM',49:'Caesars',2988:'Fanatics',4616:'theScore Bet',4620:'theScore Bet'};", "const BOOKN=window.publicBooksCBB();"),
+    ("bookIds=15,30,69,75,49,2988,4616,4620&", "bookIds=15,30,'+Object.keys(BOOKN).join(',')+'&"),
+]
+EDITS['cfb-week.html'] += [
+    ("const AN_BOOKS = [69, 75, 49, 2988];", "const AN_BOOKS = Object.keys(window.publicBooks()).map(Number);   // the visitor's books"),
+    ("the most common line at FanDuel, BetMGM, Caesars and Fanatics, the same one the Line Shop shows", "the most common line at the books you picked in the Line Shop"),
+]
 EDITS['cfb-week.html'] += [
     (", <b>SportsLine</b> theirs (green when they agree)", ''),
     (" SportsLine is green when it agrees.", ''),

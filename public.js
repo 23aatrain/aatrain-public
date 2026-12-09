@@ -47,6 +47,10 @@
   window.publicBooksNFL = function () {
     var o = window.publicBooks(); if (o[4616]) { delete o[4616]; o[4620] = 'theScore Bet'; } return o;
   };
+  // CBB Potential bets: theScore under both of its Action Network ids
+  window.publicBooksCBB = function () {
+    var o = window.publicBooks(); if (o[4616]) { o[4616] = 'theScore Bet'; o[4620] = 'theScore Bet'; } return o;
+  };
   // names the main site's saved prices use for each book, to keep only the visitor's
   var BOOK_NAMES = { 68: ['DraftKings'], 69: ['FanDuel'], 75: ['BetMGM'], 49: ['Caesars'], 2988: ['Fanatics'], 79: ['bet365'], 71: ['BetRivers'],
     4616: ['theScore', 'theScore Bet'], 2724: ['Hard Rock', 'Hard Rock Bet'], novig: ['Novig'], kalshi: ['Kalshi'] };

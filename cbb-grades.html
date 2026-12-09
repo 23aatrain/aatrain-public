@@ -275,7 +275,7 @@ const _lc=loadCard;
 // that same number (or their nearest one); prices are only compared at the same number. Add posts the bet to the CBB Bet Card feed sheet
 // through his Apps Script (devices where the Line Shop / card connection is saved), sized to win 1 or 2 units ("risk X u to win Y u").
 const PX={books:{},kalshi:null,novig:null,nvEv:{},busy:false};
-const BOOKN={69:'FanDuel',75:'BetMGM',49:'Caesars',2988:'Fanatics',4616:'theScore Bet',4620:'theScore Bet'};
+const BOOKN=window.publicBooksCBB();
 const ekey=x=>x.away+'|'+x.home;
 const uOf=x=>(D.u||[]).find(u=>u.h===x.home&&u.a===x.away)||(D.u||[]).find(u=>u.h===x.away&&u.a===x.home);
 const centsAm=p=>p>=0.5?-100*p/(1-p):100*(1-p)/p;
@@ -547,7 +547,7 @@ if(window.GH){
  const sm=(a,b)=>{a=Nn(a);b=Nn(b);return !!a&&!!b&&(a===b||a.startsWith(b)||b.startsWith(a));};
  const tmm=(t,x)=>{if(!t)return false;const fx=Nn(x);if(!fx)return false;const fn=String(t.full_name||''),dn=String(t.display_name||'');const school=dn&&fn.endsWith(dn)?fn.slice(0,fn.length-dn.length):'';return [t.location,t.display_name,t.full_name,t.abbr,t.short_name,school].some(v=>Nn(v)===fx)};  // exact names only: 'Texas' must not match 'Texas State'
  const dt=o=>{const p=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date(Date.now()+o*864e5));const g=k=>p.find(q=>q.type===k).value;return g('year')+g('month')+g('day')};
- const pull=async()=>{const gs=[];for(const d of [0,1,2]){try{const j=await (await fetch('https://api.actionnetwork.com/web/v2/scoreboard/ncaab?bookIds=15,30,69,75,49,2988,4616,4620&division=D1&periods=event&date='+dt(d))).json();gs.push(...(j.games||[]))}catch(e){}}
+ const pull=async()=>{const gs=[];for(const d of [0,1,2]){try{const j=await (await fetch('https://api.actionnetwork.com/web/v2/scoreboard/ncaab?bookIds=15,30,'+Object.keys(BOOKN).join(',')+'&division=D1&periods=event&date='+dt(d))).json();gs.push(...(j.games||[]))}catch(e){}}
   if(!gs.length)return;
   for(const x of U){const g=gs.find(g=>{const T=Object.fromEntries((g.teams||[]).map(t=>[t.id,t]));return tmm(T[g.home_team_id],x.h)&&tmm(T[g.away_team_id],x.a)||tmm(T[g.home_team_id],x.a)&&tmm(T[g.away_team_id],x.h)});if(!g)continue;
    const T=Object.fromEntries(g.teams.map(t=>[t.id,t])),flip=!tmm(T[g.home_team_id],x.h),M=g.markets||{};x._g=g;x._flip=flip;
