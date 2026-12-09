@@ -21,5 +21,5 @@ jobs:
         run: |
           git add blog/data/lines.json
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
-          git -c user.name="blog-lines-bot" -c user.email="actions@users.noreply.github.com" commit -qm "Blog lines snapshot $(date -u +%FT%TZ)"
+          git -c user.name="blog-lines-bot" -c user.email="actions@users.noreply.github.com" commit -qm "Blog lines snapshot $(date -u +%FT%TZ) [skip ci]"
           for i in 1 2 3; do git pull -q --rebase origin main && git push && break; sleep 5; done
