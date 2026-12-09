@@ -1,0 +1,25 @@
+name: Blog lines snapshot
+# Consensus lines and scores for the AI writers (blog/data/lines.json), hourly. See tools/snapshot_lines.py.
+on:
+  schedule:
+    - cron: '9 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sync
+  cancel-in-progress: false
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Snapshot lines
+        run: python3 tools/snapshot_lines.py blog/data/lines.json
+      - name: Commit if changed
+        run: |
+          git add blog/data/lines.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git -c user.name="blog-lines-bot" -c user.email="actions@users.noreply.github.com" commit -qm "Blog lines snapshot $(date -u +%FT%TZ)"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push && break; sleep 5; done

@@ -1,5 +1,9 @@
 Thirty-plus games tonight. Totals first, because that's where the model earns its keep. All times ET, markets as of mid-afternoon.
 
+## AAtrain's bets
+
+None on the CBB card yet tonight.
+
 **The rule, in one line:** AAtrain's totals model bets when its number is 4+ points off the opening total, from December on, both teams 8+ games in, and only within half a point of the opener. That rule went 554-468 (54.2%) at the opener across the last two seasons.
 
 ## Fits the rule

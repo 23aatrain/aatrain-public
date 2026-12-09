@@ -1,5 +1,11 @@
 Fifteen games. Three spreads clear the model's bar. Two teaser legs do too. Everything else is noise at these prices.
 
+## AAtrain's bets
+
+No NFL bets on AAtrain's card yet this week. When they go on, they show up on the NFL bet card and in the recap. The plays below are the ones the site's board flags as profitable.
+
+## How to read the board
+
 How to read the table: the market is the consensus spread as of Wednesday afternoon. The model is AAtrain's NFL team-grades spread for the same team. The gap is how far apart they are and which side it points to. The grade is the model's tier against Tuesday's line; in the backtest, B games covered 56.3% of the time and C and D games about 52%, which is break-even at -110.
 
 ## The board

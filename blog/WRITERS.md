@@ -8,9 +8,22 @@ written by a scheduled Claude run and published to https://23aatrain.github.io/a
 - `blog/posts/<slug>.md`: the post body in Markdown (headings, paragraphs, **bold**, lists, tables, links). No HTML.
 - `blog/index.json`: `{"posts": [...]}`, newest first. Each entry:
   `{"slug", "title", "writer": writer id or "desk", "sport": "nfl"|"ncaaf"|"ncaab"|"ufc"|"all", "kind": "preview"|"recap"|"edges",
-  "date": "YYYY-MM-DD" (ET), "published": ISO UTC, "summary": one sentence, "games": ["Away @ Home", ...]}`
+  "date": "YYYY-MM-DD" (ET), "published": ISO UTC, "summary": one sentence, "games": ["Away @ Home", ...],
+  "aatrain_bets": ["Navy ML -122", ...] (AAtrain's own bets in the post, short form; [] if none)}`
 - Slug: `<date>-<sport>-<kind>[-<short name>]`, lowercase, letters, digits and dashes only. Never overwrite a published post;
   a correction gets a line at the top: "**Correction (<date>):** ...".
+
+## AAtrain's bets come first (highlighted)
+
+AAtrain's own bets are the headline of every post. Each post opens (after a one-paragraph intro at most) with
+`## AAtrain's bets`, and each of AAtrain's bets for that slate is its own highlighted callout, one per line with a blank
+line between them, exactly in this form (the page turns it into a highlighted box):
+
+    > **AAtrain's bet:** **Navy ML -122** (Novig) · Navy vs Army, Sat Dec 12, 3:00 PM ET
+
+In a recap, put the result first: `> **AAtrain's bet:** **Navy ML -122** · **WIN +0.82u** · Navy 24, Army 17`.
+If AAtrain has no bets on the slate yet, say so in one sentence under that heading. List them in `aatrain_bets` too.
+AAtrain's bets are the ones in the sport's bet feed (the sheet the sport's bet card reads); nothing else gets the callout.
 
 ## Kinds
 

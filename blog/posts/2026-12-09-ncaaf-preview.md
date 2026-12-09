@@ -1,5 +1,11 @@
 Here's what the market believes about this week: Navy is a short favorite over Army, the total is one of the lowest on the board, and every big number in bowl season has already been argued over. Here's where the model pushes back, and where I'd push back on the model.
 
+## AAtrain's bets
+
+> **AAtrain's bet:** **Navy ML -122** (Novig) · Navy vs Army, Sat Dec 12, 3:00 PM ET
+
+> **AAtrain's bet:** **Kennesaw State +7 -108** (Caesars) · Kennesaw State at Tulsa, Tue Dec 15, 5:30 PM ET
+
 ## Navy vs Army (Saturday, 3:00 PM ET)
 
 **Market:** Navy -2.5, total 37.5. **Model:** Navy by 0.6, total 53.9. **Projected score:** Navy 27.2, Army 26.6.

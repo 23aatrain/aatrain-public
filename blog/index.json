@@ -13,7 +13,8 @@
    "games": [
     "Michigan State @ Maryland",
     "Coastal Carolina @ East Carolina"
-   ]
+   ],
+   "aatrain_bets": []
   },
   {
    "slug": "2026-12-09-ncaaf-preview",
@@ -27,6 +28,10 @@
    "games": [
     "Navy @ Army",
     "Kennesaw State @ Tulsa"
+   ],
+   "aatrain_bets": [
+    "Navy ML -122",
+    "Kennesaw State +7 -108"
    ]
   },
   {
@@ -44,7 +49,8 @@
     "IND @ PHI",
     "TB @ BAL",
     "BUF @ GB"
-   ]
+   ],
+   "aatrain_bets": []
   }
  ]
 }
