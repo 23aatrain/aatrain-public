@@ -31,6 +31,8 @@
     { id: 'ufc', label: 'UFC', icon: '\ud83e\udd4a', pages: [
       { href: 'ufc.html', label: 'Bet card', desc: 'Fight-night bets, live' },
       { href: 'ufc.html#edge', label: 'Edge sheet', desc: 'Octagon Edge: backtested angles' } ] },
+    { id: 'blog', label: 'Blog', icon: '\ud83d\udcf0', pages: [
+      { href: 'blog.html', label: 'AI writers', desc: 'Previews, recaps and weekly edges from the models' } ] },
     { id: 'tools', label: 'Tools', icon: '\ud83d\udee0\ufe0f', pages: [
       { href: 'lines.html', label: 'Line shop', desc: 'Best price across the books you pick, Novig and Kalshi' },
       { href: 'tracker.html', label: 'My tracker', desc: 'Track your own bets: record, units, ROI and CLV' } ] },

@@ -64,7 +64,7 @@
       if (h === 'api.novig.us' && !hasBook('novig')) return empty();
       if (/kalshi/i.test(h + path) && !hasBook('kalshi')) return empty();
     }
-    if (u.origin === location.origin && BASE !== MAIN && path.indexOf(BASE) === 0 && /\.(json|csv)$/i.test(path)) {
+    if (u.origin === location.origin && BASE !== MAIN && path.indexOf(BASE) === 0 && path.indexOf(BASE + 'blog/') !== 0 && /\.(json|csv)$/i.test(path)) {   // the blog's own files stay here
       u.pathname = MAIN + path.slice(BASE.length);
       if (/\.json$/i.test(path)) return realFetch(u.toString(), init).then(function (r) {   // SportsLine's own lines (sl_*): paid data, left out
         return r.ok ? r.text().then(function (s) {

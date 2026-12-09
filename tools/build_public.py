@@ -10,9 +10,9 @@ to the main site carry over. A change that no longer matches the main site's cod
 import glob, json, os, re, shutil, sys, unicodedata
 
 SRC, OUT = sys.argv[1], sys.argv[2]
-SKIP_TOP = {'.git', '.github', 'tools', 'README.md', 'index.html', 'tracker.html', 'maker.html', 'golf-live.html', 'golf-data', 'golfers',
+SKIP_TOP = {'.git', '.github', 'tools', 'README.md', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'blog', 'maker.html', 'golf-live.html', 'golf-data', 'golfers',
             'experts.json', 'experts.js'}
-OWN = {'public.js', 'public-names.js', 'index.html', 'tracker.html', 'tools', '.github', '.git', 'README.md', '.nojekyll'}   # this repo's own files
+OWN = {'public.js', 'public-names.js', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'blog', 'tools', '.github', '.git', 'README.md', '.nojekyll'}   # this repo's own files
 SKIP_FILES = ['nfl-data/expert_props_log.csv']
 SITE = 'https://23aatrain.github.io/aatrain-public/'
 
@@ -25,6 +25,7 @@ EDITS = {
         ("desc: 'Your graded CFB bets by week'", "desc: \"AAtrain's graded CFB bets by week\""),
         ("desc: 'Your graded CBB bets by day'", "desc: \"AAtrain's graded CBB bets by day\""),
         ("'propcard:last'", "'aapublic:last'"),
+        ("    { id: 'tools', label: 'Tools',", "    { id: 'blog', label: 'Blog', icon: '\\ud83d\\udcf0', pages: [\n      { href: 'blog.html', label: 'AI writers', desc: 'Previews, recaps and weekly edges from the models' } ] },\n    { id: 'tools', label: 'Tools',"),
         ("desc: 'Best price across the books you pick, Novig and Kalshi' }", "desc: 'Best price across the books you pick, Novig and Kalshi' },\n      { href: 'tracker.html', label: 'My tracker', desc: 'Track your own bets: record, units, ROI and CLV' }"),
     ],
     'lines.html': [
