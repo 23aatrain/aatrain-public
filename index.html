@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="public-names.js"></script><script src="public.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AAtrain Sports</title>
+<meta name="description" content="Free sports betting models, team grades, playoff sims and a line shop, plus every AAtrain bet tracked in units.">
+<meta property="og:title" content="AAtrain Sports"><meta property="og:site_name" content="AAtrain Sports">
+<meta property="og:description" content="Free betting models, team grades and a line shop, plus every AAtrain bet tracked in units.">
+<meta property="og:image" content="https://23aatrain.github.io/aatrain-public/aatrain-sports-logo.png"><meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap">
+<style>
+:root{
+  --bg:#0c0d1c; --bg2:#14152b; --surface:#1a1b33; --surface2:#222440; --fg:#f4f6fb; --muted:#9aa3b8; --line:#2c2e52;
+  --accent:#ff8a3d; --up:#3ddc97; --down:#ff6b6b;
+  --display:"Bebas Neue","Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  --cond:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  --body:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:dark;
+}
+@media (prefers-color-scheme:light){:root{
+  --bg:#f1f2f8; --bg2:#e7e9f4; --surface:#ffffff; --surface2:#f6f7fb; --fg:#12132a; --muted:#565d74; --line:#d9dcea; --accent:#c2410c; --up:#0f7a4d; --down:#c0262d; color-scheme:light}}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.5;
+  background:radial-gradient(120% 60% at 50% -10%,color-mix(in srgb,var(--accent) 16%,var(--bg2)) 0%,var(--bg) 55%) fixed,var(--bg);min-height:100vh}
+.wrap{max-width:1100px;margin:0 auto;padding:28px max(14px,env(safe-area-inset-left,0px)) 40px}
+.eyebrow{font-family:var(--cond);font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.logo img{display:block;height:clamp(84px,14vw,120px);width:auto;background:#000;border-radius:14px;margin:10px 0 14px;border:1px solid rgba(255,255,255,.14)}
+h1{margin:0}
+.sub{color:var(--muted);margin:0 0 22px;max-width:62ch;font-size:17px}
+h2.sec{font-family:var(--display);font-weight:400;font-size:34px;letter-spacing:.03em;margin:30px 0 10px;line-height:1}
+.resume{display:none;align-items:center;gap:12px;text-decoration:none;color:var(--fg);background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 22%,var(--surface)),var(--surface));border:1px solid color-mix(in srgb,var(--accent) 50%,var(--line));border-radius:14px;padding:12px 16px;margin-bottom:22px;max-width:520px}
+.resume.on{display:flex}
+.resume small{display:block;font-family:var(--cond);font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-size:12.5px}
+.resume b{font-family:var(--cond);font-size:20px;letter-spacing:.04em;text-transform:uppercase}
+.resume .go{margin-left:auto;font-size:22px;color:var(--accent)}
+.rec{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.rc{display:block;text-decoration:none;color:var(--fg);background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.rc:hover{border-color:var(--accent)}
+.rc .lg{font-family:var(--cond);font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-size:13px}
+.rc .u{font-family:var(--display);font-size:40px;line-height:1;margin:4px 0 2px}
+.rc .u.up{color:var(--up)} .rc .u.down{color:var(--down)}
+.rc .m{color:var(--muted);font-size:14px}
+.how{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.how div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.how b{display:block;font-family:var(--cond);font-size:18px;letter-spacing:.04em;text-transform:uppercase;margin-bottom:2px}
+.how p{margin:0;color:var(--muted);font-size:14.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.sport{background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+.sport::before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--accent);opacity:.8}
+.sport h3{margin:0;font-family:var(--display);font-weight:400;font-size:34px;line-height:1;letter-spacing:.03em;display:flex;align-items:center;gap:10px}
+.sport h3 .ic{font-size:24px}
+.links{display:flex;flex-direction:column;gap:6px}
+.links a{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:11px;padding:9px 12px;transition:border-color .15s,transform .15s}
+.links a:hover{border-color:var(--accent);transform:translateX(2px)}
+.links a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.links .t{font-family:var(--cond);font-weight:700;font-size:17px;letter-spacing:.05em;text-transform:uppercase;line-height:1.1}
+.links .d{display:block;color:var(--muted);font-size:13px;line-height:1.3;margin-top:2px}
+.links .arr{margin-left:auto;color:var(--muted);font-size:18px}
+iframe.probe{position:absolute;width:1px;height:1px;left:-9999px;border:0;visibility:hidden}
+</style>
+<!-- GoatCounter visit stats. Open any page with ?me once to stop counting your own visits on that browser (?notme to undo). -->
+<script>try{var q=location.search;if(/[?&]me(=|&|$)/.test(q))localStorage.setItem("skipgc","t");if(/[?&]notme(=|&|$)/.test(q))localStorage.removeItem("skipgc")}catch(e){}</script>
+<script data-goatcounter="https://23aatrain.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<script src="site-nav.js"></script>
+<main class="wrap">
+  <div class="eyebrow">Models · line shop · tracked bets</div>
+  <h1 class="logo"><img src="aatrain-sports-logo.svg" alt="AAtrain Sports" width="459" height="150"></h1>
+  <p class="sub">Free sports betting tools: team grades that turn into point spreads, playoff and bracket sims, and a Line Shop that finds the best price at your sportsbooks. Every bet AAtrain places is tracked here too, win or lose, in units.</p>
+  <a class="resume" id="resume" href="#"><div><small>Pick up where you left off</small><b id="resumeLabel"></b></div><span class="go" aria-hidden="true">→</span></a>
+
+  <h2 class="sec">Track record</h2>
+  <div class="rec" id="rec">
+    <a class="rc" href="nfl-history.html" data-src="nfl-history.html"><div class="lg">🏈 NFL</div><div class="u">…</div><div class="m">Loading…</div></a>
+    <a class="rc" href="cfb-history.html" data-src="cfb-history.html"><div class="lg">🏟️ College football</div><div class="u">…</div><div class="m">Loading…</div></a>
+    <a class="rc" href="cbb-history.html" data-src="cbb-history.html"><div class="lg">🏀 College basketball</div><div class="u">…</div><div class="m">Loading…</div></a>
+  </div>
+  <p class="sub" style="font-size:14px;margin:8px 0 0">Every graded bet, in units won or lost. Tap a sport for the full history.</p>
+
+  <h2 class="sec">Start here</h2>
+  <div class="how">
+    <div><b>Team grades</b><p>Every team gets a 1–100 grade. The gap between two teams, plus home field, is the model's point spread. When it differs a lot from the market, that's an edge.</p></div>
+    <div><b>Edge</b><p>How much better a bet's true chance is than the price implies. A bet only makes AAtrain's card when the model and backtests say it's profitable.</p></div>
+    <div><b>Units</b><p>Bets are shown in units, not dollars. 1 unit is whatever you choose to risk on a normal bet; many bettors use 1% of their bankroll.</p></div>
+    <div><b>Line Shop</b><p>Type the bets you're thinking about and see every line and price side by side at the books you pick. A half point or 10 cents adds up.</p></div>
+    <div><b>Analysts</b><p>Some cards note how many profitable analysts (by backtested record at that bet type) took the same side. They're counted, not named.</p></div>
+    <div><b>Bet card</b><p>Each sport's bet card shows AAtrain's live bets with scores, plus a pre-game board of other plays. Results land in Bet history.</p></div>
+  </div>
+
+  <h2 class="sec">Pick a sport</h2>
+  <div class="grid" id="grid"></div>
+</main>
+<script>
+(function () {
+  var grid = document.getElementById('grid');
+  (window.PROP_SITE || []).forEach(function (s) {
+    var card = document.createElement('section'); card.className = 'sport';
+    var h = document.createElement('h3'); h.innerHTML = '<span class="ic" aria-hidden="true"></span>'; h.firstChild.textContent = s.icon; h.appendChild(document.createTextNode(s.label));
+    card.appendChild(h);
+    var links = document.createElement('div'); links.className = 'links';
+    s.pages.forEach(function (p) {
+      var a = document.createElement('a'); a.href = p.href; if (p.ext) { a.target = '_blank'; a.rel = 'noopener'; }
+      var w = document.createElement('div'); var t = document.createElement('span'); t.className = 't'; t.textContent = p.label;
+      var d = document.createElement('span'); d.className = 'd'; d.textContent = p.desc || '';
+      w.appendChild(t); w.appendChild(d); a.appendChild(w);
+      var r = document.createElement('span'); r.className = 'arr'; r.setAttribute('aria-hidden', 'true'); r.textContent = p.ext ? '↗' : '→'; a.appendChild(r);
+      links.appendChild(a);
+    });
+    card.appendChild(links); grid.appendChild(card);
+  });
+  try {
+    var last = JSON.parse(localStorage.getItem('aapublic:last') || 'null');
+    if (last && last.href && Date.now() - last.t < 14 * 864e5) {
+      var r = document.getElementById('resume'); r.href = last.href;
+      document.getElementById('resumeLabel').textContent = last.label; r.classList.add('on');
+    }
+  } catch (e) {}
+
+  // Track record: each sport's Bet history page works out its own record; read its summary tiles from a hidden copy.
+  [].forEach.call(document.querySelectorAll('.rc[data-src]'), function (card) {
+    var f = document.createElement('iframe'); f.className = 'probe'; f.setAttribute('aria-hidden', 'true'); f.tabIndex = -1;
+    f.src = card.dataset.src; document.body.appendChild(f);
+    var tries = 0, done = false;
+    var show = function (u, m, cls) { card.querySelector('.u').textContent = u; card.querySelector('.u').className = 'u ' + (cls || ''); card.querySelector('.m').textContent = m; };
+    var poll = setInterval(function () {
+      tries++;
+      try {
+        var tiles = f.contentDocument && f.contentDocument.querySelectorAll('#yTiles .tile');
+        if (tiles && tiles.length >= 3) {
+          var get = function (re) { for (var i = 0; i < tiles.length; i++) { var s = tiles[i].querySelector('span'); if (s && re.test(s.textContent)) return tiles[i].querySelector('b').textContent.trim(); } return ''; };
+          var units = get(/^units$/i), rec = get(/^record$/i), roi = get(/^roi/i);
+          var n = parseFloat(String(units).replace(/[^\d.\-+]/g, ''));
+          show(units || '–', (rec ? rec + ' record' : '') + (roi ? ' · ' + roi + ' ROI' : ''), n > 0 ? 'up' : n < 0 ? 'down' : '');
+          done = true;
+        }
+      } catch (e) {}
+      if (done || tries > 60) { clearInterval(poll); if (!done) show('–', 'Open the history page for results'); setTimeout(function () { f.remove(); }, 0); }
+    }, 500);
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<script src="public-names.js"></script><script src="public.js"></script><meta property="og:title" content="CBB Potential Bets"><meta property="og:site_name" content="AAtrain Sports"><meta property="og:description" content="Free betting models, team grades and a line shop, plus every AAtrain bet tracked in units."><meta property="og:image" content="https://23aatrain.github.io/aatrain-public/aatrain-sports-logo.png"><meta name="twitter:card" content="summary"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CBB Potential Bets</title>
+<style>body{margin:0;background:#14110d;color:#f3ece0;font:16px/1.5 Inter,system-ui,sans-serif}p{padding:24px}a{color:#e8590c}</style>
+<!-- GoatCounter visit stats. Open any page with ?me once to stop counting your own visits on that browser (?notme to undo). -->
+<script>try{var q=location.search;if(/[?&]me(=|&|$)/.test(q))localStorage.setItem("skipgc","t");if(/[?&]notme(=|&|$)/.test(q))localStorage.removeItem("skipgc")}catch(e){}</script>
+<script data-goatcounter="https://23aatrain.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head><body><p id="ld">Loading potential bets…</p>
+<script>
+// CBB Potential bets (Dec 5 2026): Future edges, totals and tracked overs, moved off CBB Team Grades like CFB "This week".
+// This page loads cbb-grades.html (which the morning run updates) and shows only its bets section, so there is one copy of the data and code.
+(async()=>{try{
+  const t=await (await fetch('cbb-grades.html?t='+Math.floor(Date.now()/6e4),{cache:'no-store'})).text();
+  const h=t.replace('<html lang="en">','<html lang="en" data-view="bets">').replace(/<title>[^<]*<\/title>/,'<title>CBB Potential Bets</title>');
+  document.open();document.write(h);document.close();
+}catch(e){document.getElementById('ld').innerHTML='Couldn’t load the bets. <a href="cbb-bets.html">Try again</a>.'}})();
+</script>
+</body></html>

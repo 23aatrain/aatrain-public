@@ -1,0 +1,129 @@
+#!/usr/bin/env python3
+"""Build the public edition of AAtrain Sports from a prop-card checkout.
+
+    python3 tools/build_public.py <prop-card checkout> <this repo>
+
+Copies prop-card's pages (not its workflows, scripts, the Maker Lab or the golf tracker), puts public-names.js and public.js
+first on every page, and makes the per-page changes below. Run every 3 hours by .github/workflows/sync.yml, so changes made
+to the main site carry over. A change that no longer matches the main site's code is reported, not fatal.
+"""
+import glob, json, os, re, shutil, sys, unicodedata
+
+SRC, OUT = sys.argv[1], sys.argv[2]
+SKIP_TOP = {'.git', '.github', 'tools', 'README.md', 'index.html', 'maker.html', 'golf-live.html', 'golf-data', 'golfers',
+            'experts.json', 'experts.js'}
+OWN = {'public.js', 'public-names.js', 'index.html', 'tools', '.github', '.git', 'README.md', '.nojekyll'}   # this repo's own files
+SKIP_FILES = ['nfl-data/expert_props_log.csv']
+SITE = 'https://23aatrain.github.io/aatrain-public/'
+
+EDITS = {
+    'site-nav.js': [
+        (re.compile(r"\n\s*\{ id: 'golf'.*?\] \},", re.S), ''),
+        (re.compile(r",?\s*\{ href: 'maker\.html'[^}]*\}"), ''),
+        ("desc: 'Best price across your books, Novig and Kalshi'", "desc: 'Best price across the books you pick, Novig and Kalshi'"),
+        ("desc: 'Your graded NFL bets by week'", "desc: \"AAtrain's graded NFL bets by week\""),
+        ("desc: 'Your graded CFB bets by week'", "desc: \"AAtrain's graded CFB bets by week\""),
+        ("desc: 'Your graded CBB bets by day'", "desc: \"AAtrain's graded CBB bets by day\""),
+        ("'propcard:last'", "'aapublic:last'"),
+    ],
+    'lines.html': [
+        ("const AN_BOOKS = {69:'FanDuel', 75:'BetMGM', 49:'Caesars', 2988:'Fanatics'};", "const AN_BOOKS = window.publicBooks();   // public edition: the visitor's own books (public.js)"),
+        ("const PER_BOOKS = Object.assign({}, AN_BOOKS, {4616:'theScore'});", "const PER_BOOKS = Object.assign({}, AN_BOOKS);"),
+        ("const UFC_FALLBACK = { 69: [69, 1006], 75: [75], 49: [49, 123, 1005, 3120], 2988: [2988], 4616: [4616] };", "const UFC_FALLBACK = window.publicUfcFallback(AN_BOOKS);"),
+        ("'69,75,49,2988,4616'", "Object.keys(AN_BOOKS).join(',')"),
+        ("FanDuel, BetMGM, Caesars and Fanatics (from Action Network's public odds)", "the sportsbooks you pick under My books (from Action Network's public odds)"),
+    ],
+}
+
+
+def names(src):
+    """Analyst names the pages can show: from the main site's analyst lists and records."""
+    out = set()
+    try:
+        raw = json.load(open(os.path.join(src, 'tools', 'experts_raw.json'), encoding='utf-8'))
+        for n, u, *_ in raw.get('an', []): out.update([n, u])
+        out.update(raw.get('sl', {}).keys())
+    except Exception as e:
+        print('WARN experts_raw.json:', e)
+    def walk(x):
+        if isinstance(x, dict):
+            for k, v in x.items():
+                if k in ('an', 'sl') and isinstance(v, dict):
+                    out.update(n for n in v if isinstance(n, str) and not re.fullmatch(r'[\d.\-]+', n))
+                walk(v)
+        elif isinstance(x, list):
+            for v in x: walk(v)
+    for f in glob.glob(os.path.join(src, 'tools', '*records*.json')):
+        try: walk(json.load(open(f, encoding='utf-8')))
+        except Exception as e: print('WARN', f, e)
+    clean = set()
+    for n in out:
+        n = ''.join(c for c in n if unicodedata.category(c)[0] in 'LNZP' or c in "'.&-").strip(' .')
+        if len(n) > 1: clean.add(n)
+    # a name that is also a player or fighter on the site is only replaced when it is a whole label, never inside a sentence
+    people = set()
+    for f in glob.glob(os.path.join(src, 'headshots', '**', '*.json'), recursive=True) + [os.path.join(src, 'ufc-fighters.json')]:
+        try: people.update(re.findall(r'"([A-Z][A-Za-z.\'\-]+(?: [A-Z][A-Za-z.\'\-]+)+)"', open(f, encoding='utf-8').read()))
+        except Exception: pass
+    multi = sorted(n for n in clean if ' ' in n and n not in people)
+    exact = sorted(n for n in clean if ' ' not in n or n in people)
+    clash = sorted(n for n in clean if n in people)
+    if clash: print('names also used by players (whole-label only):', ', '.join(clash))
+    return {'multi': multi, 'exact': exact}
+
+
+def strip_owner_comments(t):
+    """Drop code / HTML comments that quote the main site's owner (they're notes for him, not visitors)."""
+    t = re.sub(r'<!--(?:(?!-->).)*?\bAidan\b.*?-->', '', t, flags=re.S)
+    t = re.sub(r'(?m)^[ \t]*/\*(?:(?!\*/).)*?\bAidan\b.*?\*/[ \t]*\n', '', t, flags=re.S)
+    t = re.sub(r'(?m)^[ \t]*//[^\n]*\bAidan\b[^\n]*\n', '', t)
+    t = re.sub(r'(?m)(?<=[;{},)\]])[ \t]+//[^\n\'"`]*\bAidan\b[^\n\'"`]*$', '', t)
+    return t
+
+
+def main():
+    os.makedirs(OUT, exist_ok=True)
+    for name in os.listdir(OUT):          # clear the last copy (keep this repo's own files)
+        if name in OWN: continue
+        p = os.path.join(OUT, name)
+        shutil.rmtree(p) if os.path.isdir(p) and not os.path.islink(p) else os.remove(p)
+    for name in os.listdir(SRC):
+        if name in SKIP_TOP: continue
+        s, d = os.path.join(SRC, name), os.path.join(OUT, name)
+        shutil.copytree(s, d, symlinks=True) if os.path.isdir(s) else shutil.copy2(s, d)
+    for f in SKIP_FILES:                  # data that names analysts: pages read it live from the main site anyway
+        if os.path.exists(os.path.join(OUT, f)): os.remove(os.path.join(OUT, f))
+    open(os.path.join(OUT, '.nojekyll'), 'w').close()
+    with open(os.path.join(OUT, 'public-names.js'), 'w', encoding='utf-8') as fh:
+        fh.write('// Generated by tools/build_public.py: analyst names the pages may show, so public.js can hide them.\n')
+        fh.write('window.PUBLIC_NAMES = ' + json.dumps(names(SRC), ensure_ascii=False) + ';\n')
+    warn = []
+    for f, edits in EDITS.items():
+        p = os.path.join(OUT, f)
+        if not os.path.exists(p): warn.append(f'{f}: missing'); continue
+        t = open(p, encoding='utf-8').read()
+        for old, new in edits:
+            if isinstance(old, re.Pattern): t, n = old.subn(new, t)
+            else: n = t.count(old); t = t.replace(old, new)
+            if not n: warn.append(f'{f}: no match for {str(getattr(old, "pattern", old))[:70]!r}')
+        open(p, 'w', encoding='utf-8').write(t)
+    for f in os.listdir(OUT):
+        if not (f.endswith('.html') or f.endswith('.js')) or f in OWN or f == 'public-names.js': continue
+        p = os.path.join(OUT, f); t = open(p, encoding='utf-8').read()
+        t = strip_owner_comments(t)
+        t = re.sub(r"\bAidan's\b", "AAtrain's", t)
+        if f.endswith('.html'):
+            title = (re.search(r'<title>(.*?)</title>', t, re.S) or [None, 'AAtrain Sports'])[1].strip()
+            og = ('<script src="public-names.js"></script><script src="public.js"></script>'
+                  f'<meta property="og:title" content="{title}"><meta property="og:site_name" content="AAtrain Sports">'
+                  '<meta property="og:description" content="Free betting models, team grades and a line shop, plus every AAtrain bet tracked in units.">'
+                  f'<meta property="og:image" content="{SITE}aatrain-sports-logo.png"><meta name="twitter:card" content="summary">')
+            t, n = re.subn(r'(<head[^>]*>)', lambda m: m.group(1) + '\n' + og, t, count=1, flags=re.I)
+            if not n: warn.append(f'{f}: no <head>')
+            # analyst lists change weekly: always the main site's copy
+            t = t.replace('<script src="experts.js"></script>', '<script src="/prop-card/experts.js"></script>')
+        open(p, 'w', encoding='utf-8').write(t)
+    print('\n'.join(['WARN ' + w for w in warn]) or 'all edits applied')
+
+
+main()
