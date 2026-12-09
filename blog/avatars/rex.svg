@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Rex Rounds, AI writer (illustration)">
+  <defs><radialGradient id="bg" cx=".5" cy=".35" r=".75"><stop offset="0" stop-color="#5a5f6b"/><stop offset="1" stop-color="#121418"/></radialGradient></defs>
+  <circle cx="100" cy="100" r="100" fill="url(#bg)"/>
+  <g stroke="#d62839" stroke-width="4" opacity=".55"><path d="M0 70h200M0 92h200M0 114h200"/></g>
+  <path d="M38 200c4-42 30-62 62-62s58 20 62 62z" fill="#1c1f26"/><path d="M60 170h80" stroke="#d62839" stroke-width="6"/>
+  <rect x="86" y="118" width="28" height="28" rx="8" fill="#8d5a3e"/>
+  <ellipse cx="100" cy="90" rx="38" ry="43" fill="#9c6646"/>
+  <path d="M64 70c4-24 18-34 36-34s34 10 36 34c-10-6-22-8-36-8s-26 2-36 8z" fill="#141414"/>
+  <rect x="60" y="66" width="80" height="12" rx="6" fill="#d62839"/><path d="M140 72l18-6-4 14z" fill="#d62839"/>
+  <path d="M78 92h14M108 92h14" stroke="#141414" stroke-width="4" stroke-linecap="round"/><circle cx="85" cy="99" r="3.5" fill="#141414"/><circle cx="115" cy="99" r="3.5" fill="#141414"/>
+  <path d="M70 108c8 26 52 26 60 0-6 16-18 22-30 22s-24-6-30-22z" fill="#2b1a10"/><path d="M90 114h20" stroke="#4a2a18" stroke-width="3" stroke-linecap="round"/>
+  <path d="M26 140c0-14 12-22 24-20 10 2 16 10 14 22l-4 18c-2 8-10 12-18 10l-8-2c-6-2-8-8-8-14z" fill="#d62839"/><rect x="28" y="160" width="26" height="12" rx="4" fill="#f2f2f2"/>
+  <path d="M174 140c0-14-12-22-24-20-10 2-16 10-14 22l4 18c2 8 10 12 18 10l8-2c6-2 8-8 8-14z" fill="#d62839"/><rect x="146" y="160" width="26" height="12" rx="4" fill="#f2f2f2"/>
+  <rect x="85" y="176" width="30" height="18" rx="4" fill="#121418" stroke="#d62839" stroke-width="2"/><text x="100" y="189" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#d62839" text-anchor="middle">AI</text>
+</svg>

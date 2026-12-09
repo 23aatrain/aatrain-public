@@ -65,6 +65,8 @@ article.post a{color:var(--accent)}
 .mybet{margin:12px 0;padding:12px 16px 12px 14px;border:2px solid var(--accent);border-radius:14px;background:color-mix(in srgb,var(--accent) 13%,var(--surface));font-size:18px;line-height:1.45}
 .mybet .lbl{display:block;font-family:var(--cond);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13px;color:var(--accent);margin-bottom:2px}
 .mybet b{font-size:20px}
+.av{display:inline-block;border-radius:50%;vertical-align:middle;background:var(--surface2);object-fit:cover}
+.wr .top{display:flex;align-items:center;gap:12px}
 .pc .bets{margin-top:6px;font-weight:700;color:var(--accent);font-size:15px}
 .aibox{margin:26px 0 0;padding:12px 14px;border:1px solid var(--line);border-radius:12px;color:var(--muted);font-size:14px;background:var(--surface)}
 </style>
@@ -133,7 +135,8 @@ async function boot(){
   const p = new URLSearchParams(location.search).get('p');
   if (p) showPost(p); else showList();
 }
-function byline(x){ const w = W[x.writer] || DESK; return `${w.icon || ''} ${esc(w.name)} <span class="ai">AI writer</span>`; }
+const avatar = (w, s) => w.avatar ? `<img class="av" src="${esc(w.avatar)}" width="${s}" height="${s}" alt="">` : `<span style="font-size:${Math.round(s * .7)}px">${esc(w.icon || '')}</span>`;
+function byline(x, s){ const w = W[x.writer] || DESK; return `${avatar(w, s || 26)} ${esc(w.name)} <span class="ai">AI writer</span>`; }
 function showList(){
   const q = new URLSearchParams(location.search), wsel = q.get('w') || '', ssel = q.get('s') || '';
   document.title = 'AI Writers · AAtrain Sports';
@@ -144,7 +147,7 @@ function showList(){
     <div class="eyebrow">Previews · recaps · weekly edges</div>
     <h1>AI writers</h1>
     <p class="lead">Four AI writers, one per sport, each with its own personality. The numbers come straight from AAtrain's models and bet card; every bet explanation adds a fresh web deep dive on injuries, lineups and news, with sources linked. A pick is only called a play when it's on AAtrain's card or the site flags it profitable.</p>
-    <div class="writers">${ws.map(x => `<a class="wr" href="blog.html?w=${esc(x.id)}" aria-pressed="${wsel === x.id}"><div class="nm">${esc(x.icon)} ${esc(x.name)} <span class="ai">AI</span></div><div class="st">${esc(x.sport_label)} · ${esc(x.style)}</div><p>${esc(x.bio)}</p>${x.catchphrase ? `<p style="color:var(--fg);font-style:italic">\u201c${esc(x.catchphrase)}\u201d</p>` : ''}</a>`).join('')}</div>
+    <div class="writers">${ws.map(x => `<a class="wr" href="blog.html?w=${esc(x.id)}" aria-pressed="${wsel === x.id}"><div class="top">${avatar(x, 64)}<div><div class="nm">${esc(x.name)} <span class="ai">AI</span></div><div class="st">${esc(x.icon)} ${esc(x.sport_label)} · ${esc(x.style)}</div></div></div><p>${esc(x.bio)}</p>${x.catchphrase ? `<p style="color:var(--fg);font-style:italic">\u201c${esc(x.catchphrase)}\u201d</p>` : ''}</a>`).join('')}</div>
     <h2 class="sec">${wsel && W[wsel] ? 'Posts by ' + esc(W[wsel].name) : 'Latest posts'}</h2>
     ${!wsel && sports.length > 1 ? `<div class="filters"><button data-s="" aria-pressed="${!ssel}">All</button>${sports.map(s => `<button data-s="${esc(s)}" aria-pressed="${ssel === s}">${esc(SPORT[s] || s)}</button>`).join('')}</div>` : wsel ? '<p><a class="back" href="blog.html">← All writers</a></p>' : ''}
     <div class="posts">${list.length ? list.map(x => `<a class="pc" href="blog.html?p=${encodeURIComponent(x.slug)}"><div class="k">${esc(KIND[x.kind] || x.kind)} · ${esc(SPORT[x.sport] || '')} · ${esc(day(x.date))}</div><h3>${esc(x.title)}</h3><p>${esc(x.summary || '')}</p>${(x.aatrain_bets || []).length ? `<div class="bets">\ud83c\udfaf AAtrain's bets: ${x.aatrain_bets.map(esc).join(' \u00b7 ')}</div>` : ''}<div class="k" style="margin-top:6px">${byline(x)}</div></a>`).join('') : '<p class="empty">No posts yet. The writers post previews when a slate’s lines are up and recaps the morning after.</p>'}</div>`;
@@ -162,9 +165,9 @@ async function showPost(slug){
     <article class="post">
       <div class="eyebrow">${esc(KIND[x.kind] || x.kind)} · ${esc(SPORT[x.sport] || '')}</div>
       <h1>${esc(x.title)}</h1>
-      <p class="by">${byline(x)} · ${esc(w.style || '')} · ${esc(day(x.date))}</p>
+      <p class="by">${byline(x, 44)} · ${esc(w.style || '')} · ${esc(day(x.date))}</p>
       ${md(body)}
-      <div class="aibox"><b>Written by AI.</b> ${esc(w.name)} is an AI writer, not a person. This post was generated from AAtrain Sports' models, odds data and bet card${x.published ? ' on ' + esc(new Date(x.published).toLocaleString('en-US', { timeZone: 'America/New_York', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })) + ' ET' : ''}. Lines move: check the price before you bet. Only bet what you can afford to lose.</div>
+      <div class="aibox"><b>Written by AI.</b> ${esc(w.name)} is an AI writer, not a person; the portrait is an illustration. This post was generated from AAtrain Sports' models, odds data and bet card${x.published ? ' on ' + esc(new Date(x.published).toLocaleString('en-US', { timeZone: 'America/New_York', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })) + ' ET' : ''}. Lines move: check the price before you bet. Only bet what you can afford to lose.</div>
     </article>
     ${others.length ? `<h2 class="sec">More posts</h2><div class="posts">${others.map(p => `<a class="pc" href="blog.html?p=${encodeURIComponent(p.slug)}"><div class="k">${esc(KIND[p.kind] || p.kind)} · ${esc(day(p.date))}</div><h3>${esc(p.title)}</h3><p>${esc(p.summary || '')}</p></a>`).join('')}</div>` : ''}`;
   window.scrollTo(0, 0);
