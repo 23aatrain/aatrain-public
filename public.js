@@ -173,7 +173,79 @@
       var nav = document.querySelector('.sn'); if (nav && nav.parentNode) nav.parentNode.insertBefore(b, nav.nextSibling); else document.body.insertBefore(b, document.body.firstChild);
     }
     if (PAGE === 'lines.html' && !document.getElementById('pubBooks')) booksPicker();
+    if (PAGE === 'lines.html') trackButtons();
   }
+  // ---------- Line Shop: "Track it" puts a bet in My tracker (tracker.html) at the price the visitor takes ----------
+  function trackButtons() {
+    [].forEach.call(document.querySelectorAll('#bets article.card.bet'), function (box) {
+      var del = box.querySelector('[data-del]'); if (!del || box.querySelector('.pub-trk')) return;
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'pub-trk'; b.dataset.i = del.dataset.del;
+      b.textContent = 'Track it'; b.title = 'Add this bet to My tracker';
+      b.style.cssText = 'margin:8px 0 0;font:inherit;font-weight:700;border-radius:10px;border:1px solid #ff8a3d;background:transparent;color:inherit;padding:6px 12px;cursor:pointer';
+      (box.querySelector('.more') || box).before(b);
+    });
+  }
+  function readBets() { try { return JSON.parse(localStorage.getItem('lineshop.bets') || '[]'); } catch (e) { return []; } }
+  var tname = function (t) { return t ? (t.display_name || t.full_name || '?') : '?'; };
+  function etYMD(d) { var p = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(d);
+    var g = function (x) { return p.find(function (y) { return y.type === x; }).value; }; return g('year') + g('month') + g('day'); }
+  document.addEventListener('click', function (e) {
+    var open = e.target.closest && e.target.closest('.pub-trk'); var go = e.target.closest && e.target.closest('.pub-trk-go'); var x = e.target.closest && e.target.closest('.pub-trk-x');
+    if (x) { x.closest('.pub-trk-f').remove(); return; }
+    if (open) {
+      if (open.nextElementSibling && open.nextElementSibling.classList.contains('pub-trk-f')) return;
+      var box = open.closest('article'), best = box.querySelector('tr.top1') || box.querySelector('tbody tr');
+      var cell = function (i) { return best && best.cells[i] ? best.cells[i] : null; };
+      var book = cell(0) ? (cell(0).firstChild && cell(0).firstChild.nodeType === 3 ? cell(0).firstChild.nodeValue : cell(0).textContent).trim() : '';
+      var odds = cell(2) ? parseFloat(cell(2).textContent.replace(/[^\d+\-.]/g, '')) : '';
+      var line = cell(1) ? parseFloat(cell(1).textContent.replace(/[^\d+\-.]/g, '')) : NaN;
+      var rk = /risk ([\d.]+)u/.exec(box.textContent || ''); var risk = rk ? rk[1] : '1';
+      var f = document.createElement('div'); f.className = 'pub-trk-f';
+      f.style.cssText = 'display:flex;flex-wrap:wrap;gap:8px;align-items:end;margin:8px 0';
+      var inp = 'style="width:110px;font:inherit;padding:6px 8px;border-radius:8px;border:1px solid #2c2e52;background:transparent;color:inherit"';
+      f.innerHTML = '<label style="font-size:13px">Book<br><input class="tb" ' + inp + '></label>' +
+        '<label style="font-size:13px">Line<br><input class="tl" type="number" step="0.5" ' + inp + '></label>' +
+        '<label style="font-size:13px">Odds<br><input class="to" type="number" ' + inp + '></label>' +
+        '<label style="font-size:13px">Units risked<br><input class="tr" type="number" step="0.1" min="0" ' + inp + '></label>' +
+        '<button type="button" class="pub-trk-go" style="font:inherit;font-weight:700;border-radius:8px;border:0;background:#ff8a3d;color:#1b0d03;padding:7px 12px;cursor:pointer">Add to My tracker</button>' +
+        '<button type="button" class="pub-trk-x" style="font:inherit;border-radius:8px;border:1px solid #2c2e52;background:transparent;color:inherit;padding:7px 12px;cursor:pointer">Cancel</button>' +
+        '<span class="hint pub-trk-m" style="flex-basis:100%"></span>';
+      f.querySelector('.tb').value = book; f.querySelector('.to').value = isNaN(odds) ? '' : odds; f.querySelector('.tr').value = risk;
+      if (isNaN(line)) f.querySelector('.tl').closest('label').style.display = 'none'; else f.querySelector('.tl').value = line;
+      f.dataset.i = open.dataset.i; open.after(f); return;
+    }
+    if (!go) return;
+    var fm = go.closest('.pub-trk-f'), bet = readBets()[+fm.dataset.i], m = fm.querySelector('.pub-trk-m');
+    var odds2 = parseFloat(fm.querySelector('.to').value), risk2 = parseFloat(fm.querySelector('.tr').value), line2 = parseFloat(fm.querySelector('.tl').value);
+    if (!odds2 || Math.abs(odds2) < 100 || !(risk2 > 0)) { m.textContent = 'Enter the odds (like -110) and the units you risked.'; return; }
+    var art = fm.closest('article'), pick = art.querySelector('.pick'), game = art.querySelector('.game');
+    var t = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 7), created: Date.now(), odds: odds2, risk: risk2,
+      book: fm.querySelector('.tb').value.trim(), note: '', result: 'pending', source: 'lineshop', market: 'other',
+      desc: (pick ? pick.textContent : '').replace(/\s+/g, ' ').trim() };
+    if (bet) {
+      t.league = bet.league;
+      var g = bet.snap && bet.snap.g;
+      if (g) {
+        var team = function (id) { return (g.teams || []).find(function (x) { return x.id === id; }); };
+        t.gameId = g.id; t.start = g.start_time; t.date = etYMD(new Date(g.start_time));
+        t.away = tname(team(g.away_team_id)); t.home = tname(team(g.home_team_id));
+        var mk = bet.market;
+        if (['spread', 'total', 'moneyline', 'teamtotal', 'method', 'finish', 'distance'].indexOf(mk) >= 0) {
+          t.market = mk; t.period = bet.period || '';
+          if (mk === 'spread' || mk === 'moneyline' || mk === 'teamtotal' || mk === 'method') { t.sideId = bet.side; t.sideName = tname(team(bet.side)); }
+          if (mk === 'total' || mk === 'distance') t.ou = bet.side;
+          if (mk === 'teamtotal') t.ou = bet.ou;
+          if (mk === 'method' || mk === 'finish') t.kind = bet.kind;
+          if (mk === 'spread' || mk === 'total' || mk === 'teamtotal') { t.line = isNaN(line2) ? bet.line : line2; if (t.line == null || isNaN(t.line)) t.market = 'other'; }
+          if (t.market !== 'other') delete t.desc;
+        }
+      }
+    } else { t.league = 'other'; if (game) t.desc += ' (' + game.textContent.replace(/\s+/g, ' ').trim() + ')'; }
+    try {
+      var all = JSON.parse(localStorage.getItem('tracker.bets') || '[]'); all.unshift(t); localStorage.setItem('tracker.bets', JSON.stringify(all));
+      fm.innerHTML = '<span class="hint">Added to <a href="tracker.html" style="color:inherit">My tracker</a> ✓</span>';
+    } catch (err) { m.textContent = 'Could not save: this browser is blocking storage.'; }
+  });
   function booksPicker() {
     var head = document.querySelector('.wrap header'); if (!head) return;
     var mine = myBooks(), d = document.createElement('details'); d.id = 'pubBooks'; d.className = 'card pub-books';

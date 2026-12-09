@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="public-names.js"></script><script src="public.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>My Bet Tracker · AAtrain Sports</title>
+<meta name="description" content="Track your own sports bets for free: record, units, ROI and closing line value, graded automatically from final scores.">
+<meta property="og:title" content="My Bet Tracker · AAtrain Sports"><meta property="og:site_name" content="AAtrain Sports">
+<meta property="og:description" content="Track your own bets for free: record, units, ROI and closing line value, graded from final scores.">
+<meta property="og:image" content="https://23aatrain.github.io/aatrain-public/aatrain-sports-logo.png"><meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap">
+<style>
+:root{
+  --bg:#0c0d1c; --bg2:#14152b; --surface:#1a1b33; --surface2:#222440; --fg:#f4f6fb; --muted:#9aa3b8; --line:#2c2e52;
+  --accent:#ff8a3d; --up:#3ddc97; --down:#ff6b6b; --warn:#f5c451;
+  --display:"Bebas Neue","Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  --cond:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  --body:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:dark;
+}
+@media (prefers-color-scheme:light){:root{
+  --bg:#f1f2f8; --bg2:#e7e9f4; --surface:#ffffff; --surface2:#f6f7fb; --fg:#12132a; --muted:#565d74; --line:#d9dcea; --accent:#c2410c; --up:#0f7a4d; --down:#c0262d; --warn:#8a6100; color-scheme:light}}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.5;
+  background:radial-gradient(120% 60% at 50% -10%,color-mix(in srgb,var(--accent) 14%,var(--bg2)) 0%,var(--bg) 55%) fixed,var(--bg);min-height:100vh}
+.wrap{max-width:1100px;margin:0 auto;padding:24px max(14px,env(safe-area-inset-left,0px)) 40px}
+.eyebrow{font-family:var(--cond);font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(40px,7vw,58px);line-height:1;margin:4px 0 6px;letter-spacing:.02em}
+h2{font-family:var(--display);font-weight:400;font-size:30px;letter-spacing:.03em;margin:0 0 10px;line-height:1}
+.sub{color:var(--muted);margin:0 0 18px;max-width:66ch}
+.card{background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--line);border-radius:16px;padding:16px;margin:0 0 16px}
+.hint{color:var(--muted);font-size:14px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:0 0 16px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.tile span{display:block;font-family:var(--cond);font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-size:12.5px}
+.tile b{display:block;font-family:var(--display);font-weight:400;font-size:34px;line-height:1.05}
+.up{color:var(--up)} .down{color:var(--down)} .warn{color:var(--warn)}
+label{display:block;font-size:13px;color:var(--muted);font-weight:600}
+input,select,textarea{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px;width:100%;min-height:42px}
+textarea{min-height:60px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.form{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px 12px;align-items:end}
+.form .wide{grid-column:1/-1}
+button{font:inherit;font-weight:700;cursor:pointer;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--fg);padding:8px 14px;min-height:40px}
+button:hover{border-color:var(--accent)}
+button.primary{background:var(--accent);border-color:var(--accent);color:#1b0d03}
+button.sm{min-height:32px;padding:4px 10px;font-size:14px}
+button.w{color:var(--up)} button.l{color:var(--down)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.tabs button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#1b0d03}
+.bet{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:12px 0;border-top:1px solid var(--line)}
+.bet:first-child{border-top:0}
+.bet .what{font-weight:700;font-size:17px}
+.bet .meta{color:var(--muted);font-size:14px}
+.bet .res{text-align:right;font-family:var(--cond);font-weight:700;font-size:18px;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+.bet .acts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px}
+.tag{display:inline-block;font-size:12px;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;color:var(--muted);vertical-align:2px}
+.tag.good{color:var(--up);border-color:color-mix(in srgb,var(--up) 50%,var(--line))}
+.tag.bad{color:var(--down);border-color:color-mix(in srgb,var(--down) 50%,var(--line))}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left}
+th{font-family:var(--cond);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-size:13px}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tbl{overflow-x:auto}
+details>summary{cursor:pointer;font-weight:700}
+.msg{min-height:1.4em;font-size:14px;color:var(--muted)}
+.aa .play{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.aa .play:first-child{border-top:0}
+.empty{color:var(--muted);padding:6px 0}
+</style>
+<script>try{var q=location.search;if(/[?&]me(=|&|$)/.test(q))localStorage.setItem("skipgc","t");if(/[?&]notme(=|&|$)/.test(q))localStorage.removeItem("skipgc")}catch(e){}</script>
+<script data-goatcounter="https://23aatrain.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<script src="site-nav.js"></script>
+<main class="wrap">
+  <div class="eyebrow">Free · no account · saved in this browser</div>
+  <h1>My bet tracker</h1>
+  <p class="sub">Log your bets and see how you're really doing: record, units, ROI and how often you beat the closing line. Spreads, totals, moneylines and team totals grade themselves from final scores; anything else gets Win / Loss / Push buttons.</p>
+
+  <div class="tiles" id="tiles"></div>
+
+  <section class="card" id="addCard">
+    <h2>Add a bet</h2>
+    <div class="form" id="form">
+      <div><label for="fLeague">Sport</label><select id="fLeague">
+        <option value="nfl">NFL</option><option value="ncaaf">College football</option><option value="nba">NBA</option>
+        <option value="ncaab">College basketball</option><option value="nhl">NHL</option><option value="ufc">UFC</option><option value="other">Other</option></select></div>
+      <div><label for="fDate">Game date</label><input id="fDate" type="date"></div>
+      <div class="wide" id="gameWrap"><label for="fGame">Game</label><select id="fGame"><option value="">Loading games…</option></select></div>
+      <div id="mktWrap"><label for="fMarket">Bet type</label><select id="fMarket"></select></div>
+      <div id="perWrap"><label for="fPeriod">Part of game</label><select id="fPeriod"><option value="">Full game</option><option value="firsthalf">1st half</option><option value="firstquarter">1st quarter / period</option></select></div>
+      <div id="sideWrap"><label for="fSide">Pick</label><select id="fSide"></select></div>
+      <div id="lineWrap"><label for="fLine">Line</label><input id="fLine" type="number" step="0.5" inputmode="decimal"></div>
+      <div class="wide" id="descWrap" hidden><label for="fDesc">The bet</label><input id="fDesc" placeholder="e.g. Josh Allen over 1.5 passing TDs, or a 3-leg parlay"></div>
+      <div><label for="fOdds">Odds (American)</label><input id="fOdds" type="number" inputmode="numeric" placeholder="-110"></div>
+      <div><label for="fRisk">Units risked</label><input id="fRisk" type="number" step="0.1" min="0" inputmode="decimal" value="1"></div>
+      <div><label for="fBook">Book</label><input id="fBook" list="books" placeholder="FanDuel"></div>
+      <datalist id="books"><option>DraftKings</option><option>FanDuel</option><option>BetMGM</option><option>Caesars</option><option>Fanatics</option><option>bet365</option><option>BetRivers</option><option>theScore</option><option>Hard Rock</option><option>Novig</option><option>Kalshi</option></datalist>
+      <div class="wide"><label for="fNote">Note (optional)</label><input id="fNote" placeholder="Why you bet it"></div>
+      <div class="wide row"><button class="primary" id="addBtn" type="button">Add bet</button><span class="msg" id="addMsg"></span></div>
+    </div>
+  </section>
+
+  <section class="card aa" id="aaCard">
+    <h2>Follow AAtrain's open plays</h2>
+    <p class="hint">AAtrain's bets that haven't started yet. Copy one into your tracker at the price you actually get.</p>
+    <div id="aaList"><p class="empty">Loading…</p></div>
+  </section>
+
+  <section class="card">
+    <div class="row" style="justify-content:space-between"><h2 style="margin:0">My bets</h2><button class="sm" id="gradeBtn" type="button">Check scores now</button></div>
+    <div class="tabs" id="tabs" style="margin-top:10px"></div>
+    <div id="list"></div>
+  </section>
+
+  <section class="card">
+    <h2>Breakdown</h2>
+    <div class="tbl" id="breakdown"></div>
+  </section>
+
+  <section class="card">
+    <h2>Back up or move your bets</h2>
+    <p class="hint">Your bets are saved only in this browser. Clearing your browsing data erases them, so download a backup now and then. Open the backup file here on another phone or computer to move your bets there.</p>
+    <div class="row">
+      <button id="expJson" type="button">Download backup</button>
+      <button id="expCsv" type="button">Download spreadsheet (CSV)</button>
+      <label class="row" style="margin:0"><span class="hint" style="font-weight:600">Restore a backup</span><input id="imp" type="file" accept=".json,application/json" style="width:auto;min-height:0;border:0;padding:0"></label>
+      <button id="wipe" type="button" class="l">Delete all bets</button>
+    </div>
+    <div class="msg" id="bkMsg"></div>
+  </section>
+</main>
+<script>
+'use strict';
+const LEAGUES = { nfl:'NFL', ncaaf:'CFB', nba:'NBA', ncaab:'CBB', nhl:'NHL', ufc:'UFC', other:'Other' };
+const MARKETS = { spread:'Spread', total:'Total', moneyline:'Moneyline', teamtotal:'Team total', method:'Method of victory', finish:'Fight ends by', distance:'Goes the distance', other:'Other (prop, parlay, future…)' };
+const KIND = { KO:'KO/TKO', SUB:'submission', DEC:'decision' };
+const PERIOD = { firsthalf:'1H', firstquarter:'1Q' };
+const KEY = 'tracker.bets';
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nrm = s => String(s || '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g,'').replace(/&/g,' and ').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+const toDec = a => a > 0 ? 1 + a/100 : 1 + 100/Math.abs(a);
+const fmtA = a => a == null || isNaN(a) ? '' : (a > 0 ? '+' : '') + Math.round(a);
+const fmtU = (u, sign) => (sign && u > 0 ? '+' : '') + (Math.round(u*100)/100).toFixed(2) + 'u';
+const fmtLine = (m, v) => v == null || v === '' ? '' : (m === 'total' || m === 'teamtotal') ? String(v) : (v > 0 ? '+' + v : String(v));
+const etYMD = d => { const p = new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(d); const g = t => p.find(x=>x.type===t).value; return g('year')+g('month')+g('day'); };
+const ymdToInput = s => s ? s.slice(0,4)+'-'+s.slice(4,6)+'-'+s.slice(6,8) : '';
+const whenET = t => t ? new Date(t).toLocaleString('en-US',{timeZone:'America/New_York',weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}) + ' ET' : '';
+
+// ---------- storage ----------
+let bets = load();
+function load(){ try{ const v = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(v) ? v : []; }catch(e){ return []; } }
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(bets)); }catch(e){ alert('Could not save: this browser is blocking storage.'); } }
+window.addEventListener('storage', e => { if (/tracker\.bets$/.test(e.key || '')) { bets = load(); renderAll(); } });   // added from the Line Shop in another tab
+const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+
+// ---------- Action Network scores and lines (public feed the Line Shop uses) ----------
+const AN = {};
+function anFetch(league, ymd){
+  const k = league + ymd;
+  if (!AN[k]) AN[k] = fetch(`https://api.actionnetwork.com/web/v2/scoreboard/${league}?bookIds=15&date=${ymd}${league === 'ufc' ? '' : '&periods=event'}`)
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(j => league === 'ufc' ? (j.competitions || []).map(fight) : (j.games || []))
+    .catch(e => { delete AN[k]; throw e; });
+  return AN[k];
+}
+function fight(c){   // a UFC bout as a "game"
+  const t = (c.competitors || []).map(k => ({ id: k.id, display_name: (k.player && k.player.full_name) || '?', side: k.side }));
+  const away = t.find(x => x.side === 'away') || t[0], home = t.find(x => x.side === 'home' && x !== away) || t.find(x => x !== away);
+  const ev = ((c.markets || {})['15'] || {}).event || {};
+  return { id: c.id, ufc: true, start_time: c.start_time, status: c.status, teams: t, away_team_id: away && away.id, home_team_id: home && home.id,
+    winner: c.winning_competitor_id, box: c.boxscore || {}, markets: { 15: { event: { moneyline: (ev.moneyline || []).map(x => Object.assign({}, x, { team_id: x.competitor_id })), total: ev.total || [] } } } };
+}
+const teamOf = (g, id) => (g.teams || []).find(t => t.id === id);
+const tname = t => t ? (t.display_name || t.full_name || '?') : '?';
+
+// ---------- labels ----------
+function label(b){
+  if (b.market === 'other' || !b.market) return b.desc || 'Bet';
+  const per = b.period ? PERIOD[b.period] + ' ' : '';
+  if (b.market === 'total') return per + (b.ou === 'over' ? 'Over ' : 'Under ') + b.line + (b.league === 'ufc' ? ' rounds' : '');
+  if (b.market === 'teamtotal') return per + `${b.sideName} team total ${b.ou === 'over' ? 'Over' : 'Under'} ${b.line}`;
+  if (b.market === 'moneyline') return per + b.sideName + ' ML';
+  if (b.market === 'spread') return per + b.sideName + ' ' + fmtLine('spread', b.line);
+  if (b.market === 'method') return `${b.sideName} by ${KIND[b.kind] || b.kind}`;
+  if (b.market === 'finish') return `Fight ends by ${KIND[b.kind] || b.kind}`;
+  if (b.market === 'distance') return b.ou === 'yes' ? 'Fight goes the distance' : 'Fight doesn’t go the distance';
+  return b.desc || 'Bet';
+}
+const matchup = b => b.away && b.home ? `${b.away} ${b.league === 'ufc' ? 'vs' : '@'} ${b.home}` : '';
+function profit(b){
+  const r = +b.risk || 0;
+  if (b.result === 'win') return r * (toDec(+b.odds) - 1);
+  if (b.result === 'loss') return -r;
+  return 0;
+}
+
+// ---------- grading ----------
+function points(g, per){
+  const x = g.boxscore || {};
+  if (!per) return [x.total_away_points, x.total_home_points];
+  if (per === 'firsthalf') return [x.total_away_firsthalf_points, x.total_home_firsthalf_points];
+  const q = (x.linescore || [])[0]; return q ? [q.away_points, q.home_points] : [null, null];
+}
+function outcome(b, g){
+  const cmp = (a, c) => a > c ? 'win' : a < c ? 'loss' : 'push';
+  if (g.ufc){
+    const box = g.box || {}, m = String(box.method || ''), draw = !!box.is_draw || (!g.winner && /draw|no contest|nc/i.test(m));
+    const kind = /dec/i.test(m) ? 'DEC' : /sub/i.test(m) ? 'SUB' : /ko|tko|stoppage/i.test(m) ? 'KO' : null;
+    if (b.market === 'moneyline') return draw ? 'push' : g.winner ? (g.winner === b.sideId ? 'win' : 'loss') : null;
+    if (!kind && !draw) return null;
+    if (b.market === 'method') return draw ? 'loss' : (g.winner === b.sideId && kind === b.kind ? 'win' : 'loss');
+    if (b.market === 'finish') return kind === b.kind ? 'win' : 'loss';
+    if (b.market === 'distance') return (kind === 'DEC' || draw) === (b.ou === 'yes') ? 'win' : 'loss';
+    if (b.market === 'total'){
+      const [mm, ss] = String(box.clock || '').split(':').map(Number); if (!box.period || isNaN(mm)) return null;
+      const mins = (box.period - 1) * 5 + mm + (ss || 0) / 60, over = mins > b.line * 5;
+      return (over === (b.ou === 'over')) ? 'win' : 'loss';
+    }
+    return null;
+  }
+  const [ap, hp] = points(g, b.period); if (ap == null || hp == null) return null;
+  const mine = b.sideId === g.away_team_id ? ap : hp, theirs = b.sideId === g.away_team_id ? hp : ap;
+  if (b.market === 'spread') return cmp(mine + (+b.line), theirs);
+  if (b.market === 'moneyline') return cmp(mine, theirs);
+  if (b.market === 'total') return b.ou === 'over' ? cmp(ap + hp, +b.line) : cmp(+b.line, ap + hp);
+  if (b.market === 'teamtotal') return b.ou === 'over' ? cmp(mine, +b.line) : cmp(+b.line, mine);
+  return null;
+}
+// closing line at the consensus price (full-game bets): did you beat it?
+function closing(b, g){
+  if (b.period) return null;
+  const ev = ((g.markets || {})['15'] || {}).event || {};
+  let c = null;
+  if (b.market === 'spread') c = (ev.spread || []).find(x => x.team_id === b.sideId);
+  else if (b.market === 'moneyline') c = (ev.moneyline || []).find(x => x.team_id === b.sideId);
+  else if (b.market === 'total') c = (ev.total || []).find(x => x.side === b.ou);
+  else if (b.market === 'teamtotal') c = (ev.core_bet_type_6_team_score || []).find(x => x.team_id === b.sideId && x.side === b.ou);
+  if (!c || c.odds == null) return null;
+  const close = { line: b.market === 'moneyline' ? null : c.value, odds: c.odds };
+  let beat;
+  const byOdds = () => Math.sign(toDec(+b.odds) - toDec(c.odds));
+  if (b.market === 'moneyline') beat = byOdds();
+  else {
+    const d = (+b.line) - c.value;   // positive = you have more points
+    const better = b.market === 'spread' ? d : b.ou === 'over' ? -d : d;
+    beat = better ? Math.sign(better) : byOdds();
+  }
+  return { close, beat };
+}
+let grading = false;
+async function gradeAll(manual){
+  if (grading) return; grading = true;
+  const now = Date.now(); let changed = 0, failed = 0;
+  const due = bets.filter(b => b.result === 'pending' && b.gameId && b.league in LEAGUES && b.league !== 'other' && (!b.start || Date.parse(b.start) < now));
+  const groups = {}; due.forEach(b => { const k = b.league + '|' + b.date; (groups[k] = groups[k] || []).push(b); });
+  for (const k of Object.keys(groups)){
+    const [lg, ymd] = k.split('|');
+    let games; try{ games = await anFetch(lg, ymd); }catch(e){ failed++; continue; }
+    for (const b of groups[k]){
+      const g = games.find(x => x.id === b.gameId); if (!g) continue;
+      if (g.status === 'cancelled' || g.status === 'postponed'){ b.status = g.status; continue; }
+      if (g.status !== 'complete' && g.real_status !== 'complete') continue;
+      const cl = closing(b, g); if (cl){ b.close = cl.close; b.clv = cl.beat; }
+      const r = outcome(b, g);
+      if (r){ b.result = r; b.auto = true; b.gradedAt = now;
+        const [ap, hp] = g.ufc ? [] : points(g, ''); if (ap != null) b.final = `${ap}-${hp}`;
+        if (g.ufc && g.box) b.final = [g.box.method, g.box.period ? 'R' + g.box.period + ' ' + (g.box.clock || '') : ''].filter(Boolean).join(' · ');
+        changed++; }
+    }
+  }
+  grading = false;
+  if (changed) save();
+  renderAll();
+  if (manual) $('#gradeMsg') && ($('#gradeMsg').textContent = '');
+  if (manual) toast(changed ? `Graded ${changed} bet${changed > 1 ? 's' : ''}.` : failed ? 'Scores couldn’t be reached right now. Try again in a minute.' : 'No finished games to grade yet.');
+}
+function toast(t){ const m = $('#gradeNote') || Object.assign(document.createElement('p'), { id: 'gradeNote', className: 'msg' }); m.textContent = t; $('#tabs').before(m); }
+
+// ---------- add form ----------
+let games = [];
+const fLeague = $('#fLeague'), fDate = $('#fDate'), fGame = $('#fGame'), fMarket = $('#fMarket'), fSide = $('#fSide'), fLine = $('#fLine'), fPeriod = $('#fPeriod'), fOdds = $('#fOdds');
+try{ fLeague.value = localStorage.getItem('tracker.league') || 'nfl'; }catch(e){}
+fDate.value = ymdToInput(etYMD(new Date()));
+async function loadGames(){
+  const lg = fLeague.value; try{ localStorage.setItem('tracker.league', lg); }catch(e){}
+  const other = lg === 'other';
+  $('#gameWrap').hidden = other; $('#perWrap').hidden = other || lg === 'ufc';
+  fillMarkets(); if (other){ games = []; syncForm(); return; }
+  fGame.innerHTML = '<option value="">Loading games…</option>';
+  try{
+    games = (await anFetch(lg, fDate.value.replace(/-/g, ''))).slice().sort((a, b) => Date.parse(a.start_time) - Date.parse(b.start_time));
+    fGame.innerHTML = (games.length ? games.map(g => `<option value="${g.id}">${esc(tname(teamOf(g, g.away_team_id)))} ${g.ufc ? 'vs' : '@'} ${esc(tname(teamOf(g, g.home_team_id)))} · ${esc(whenET(g.start_time))}${g.status === 'complete' ? ' (final)' : ''}</option>`).join('') : '<option value="">No games that day</option>')
+      + '<option value="none">Not listed: type the bet instead</option>';
+  }catch(e){ games = []; fGame.innerHTML = '<option value="none">Games couldn’t load: type the bet instead</option>'; }
+  syncForm();
+}
+function fillMarkets(){
+  const lg = fLeague.value, keep = fMarket.value;
+  const list = lg === 'other' ? ['other'] : lg === 'ufc' ? ['moneyline', 'total', 'method', 'finish', 'distance', 'other'] : ['spread', 'total', 'moneyline', 'teamtotal', 'other'];
+  fMarket.innerHTML = list.map(m => `<option value="${m}">${MARKETS[m]}</option>`).join('');
+  if (list.includes(keep)) fMarket.value = keep;
+}
+const curGame = () => games.find(g => String(g.id) === fGame.value);
+function syncForm(){
+  const g = curGame(), m = fMarket.value, manual = !g || m === 'other';
+  $('#descWrap').hidden = !manual; $('#sideWrap').hidden = manual; $('#lineWrap').hidden = manual || ['moneyline', 'method', 'finish', 'distance'].includes(m);
+  $('#mktWrap').hidden = fLeague.value === 'other' || (!g && fGame.value === 'none');
+  $('#perWrap').hidden = manual || fLeague.value === 'ufc' || fLeague.value === 'other';
+  if (manual) return;
+  const A = teamOf(g, g.away_team_id), H = teamOf(g, g.home_team_id);
+  let opts = [];
+  if (m === 'spread' || m === 'moneyline' || m === 'method') opts = [[A.id, tname(A)], [H.id, tname(H)]];
+  if (m === 'method') opts = opts.flatMap(([id, n]) => ['KO', 'SUB', 'DEC'].map(k => [id + '|' + k, n + ' by ' + KIND[k]]));
+  if (m === 'finish') opts = ['KO', 'SUB', 'DEC'].map(k => ['|' + k, KIND[k]]);
+  if (m === 'distance') opts = [['yes', 'Goes the distance'], ['no', 'Doesn’t go the distance']];
+  if (m === 'total') opts = [['over', 'Over'], ['under', 'Under']];
+  if (m === 'teamtotal') opts = [A, H].flatMap(t => [[t.id + '|over', tname(t) + ' Over'], [t.id + '|under', tname(t) + ' Under']]);
+  const keep = fSide.value; fSide.innerHTML = opts.map(([v, n]) => `<option value="${esc(v)}">${esc(n)}</option>`).join('');
+  if (opts.some(o => String(o[0]) === keep)) fSide.value = keep;
+  prefill();
+}
+function prefill(){   // the consensus line and price right now, as a starting point
+  const g = curGame(); if (!g || fPeriod.value) return;
+  const ev = ((g.markets || {})['15'] || {}).event || {}, m = fMarket.value, v = fSide.value;
+  let x = null;
+  if (m === 'spread') x = (ev.spread || []).find(o => String(o.team_id) === v);
+  if (m === 'moneyline') x = (ev.moneyline || []).find(o => String(o.team_id) === v);
+  if (m === 'total') x = (ev.total || []).find(o => o.side === v);
+  if (m === 'teamtotal'){ const [id, ou] = v.split('|'); x = (ev.core_bet_type_6_team_score || []).find(o => String(o.team_id) === id && o.side === ou); }
+  if (x){ if (m !== 'moneyline') fLine.value = x.value; fOdds.value = x.odds; }
+}
+fLeague.addEventListener('change', loadGames); fDate.addEventListener('change', loadGames);
+fGame.addEventListener('change', syncForm); fMarket.addEventListener('change', syncForm); fSide.addEventListener('change', prefill); fPeriod.addEventListener('change', prefill);
+$('#addBtn').addEventListener('click', () => {
+  const msg = $('#addMsg'), odds = parseFloat(fOdds.value), risk = parseFloat($('#fRisk').value);
+  if (!odds || Math.abs(odds) < 100){ msg.textContent = 'Enter the odds, like -110 or +150.'; return; }
+  if (!(risk > 0)){ msg.textContent = 'Enter how many units you risked.'; return; }
+  const g = curGame(), m = fLeague.value === 'other' || !g ? 'other' : fMarket.value;
+  const b = { id: newId(), created: Date.now(), league: fLeague.value, date: fDate.value.replace(/-/g, ''), market: m, odds, risk,
+    book: $('#fBook').value.trim(), note: $('#fNote').value.trim(), result: 'pending', source: 'manual' };
+  if (m === 'other'){
+    b.desc = $('#fDesc').value.trim(); if (!b.desc){ msg.textContent = 'Describe the bet.'; return; }
+    if (g){ Object.assign(b, gameInfo(g)); }
+  } else {
+    Object.assign(b, gameInfo(g)); b.period = fPeriod.value || '';
+    const v = fSide.value;
+    if (m === 'spread' || m === 'moneyline'){ b.sideId = +v; b.sideName = tname(teamOf(g, +v)); }
+    if (m === 'total') b.ou = v;
+    if (m === 'teamtotal'){ const [id, ou] = v.split('|'); b.sideId = +id; b.sideName = tname(teamOf(g, +id)); b.ou = ou; }
+    if (m === 'method'){ const [id, k] = v.split('|'); b.sideId = +id; b.sideName = tname(teamOf(g, +id)); b.kind = k; }
+    if (m === 'finish') b.kind = v.split('|')[1];
+    if (m === 'distance') b.ou = v;
+    if (['spread', 'total', 'teamtotal'].includes(m)){ b.line = parseFloat(fLine.value); if (isNaN(b.line)){ msg.textContent = 'Enter the line.'; return; } }
+  }
+  bets.unshift(b); save(); renderAll();
+  msg.textContent = 'Added: ' + label(b) + '.'; $('#fNote').value = ''; $('#fDesc').value = '';
+  setTimeout(() => { msg.textContent = ''; }, 4000);
+});
+function gameInfo(g){
+  return { gameId: g.id, start: g.start_time, away: tname(teamOf(g, g.away_team_id)), home: tname(teamOf(g, g.home_team_id)), date: etYMD(new Date(g.start_time)) };
+}
+
+// ---------- AAtrain's open plays (the same public feeds his bet cards read) ----------
+const FEEDS = {
+  ncaaf: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTHqNMre3mm5QcYdwBR4BrFavVzSPaDZUKKXdq4L_pLrgsXylKwTUm3dRDG7Iehzl7Moy2V6QTfaxIq/pub?output=csv',
+  ncaab: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSXQQk4TmSsldUFqSnaoP-WppcKUHqd9AJiQ1DCLYUNVw2NBR4HBTYd1rXyYvJIfcDmagjsgQKlfhMN/pub?gid=0&single=true&output=csv',
+  ufc: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRh_THlcmqAy7wyBjr-m4bEveLMNB-vbmKJfgzxejyBgaFZz-w15E8mFYWXNQ3pNZ7bBf0AGYq1ny_l/pub?output=csv',
+  nfl: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRFDjXnJ_DHrTGWyx9-s4oyjqhQHyQ2ZCoBw_Iwkm2ZP2RylC5r2nt_t9eIWGHy7rTfx0FFplBZOcb2/pub?gid=0&single=true&output=csv'
+};
+function csv(t){
+  const rows = []; let row = [], f = '', q = false;
+  for (let i = 0; i < t.length; i++){
+    const c = t[i];
+    if (q){ if (c === '"'){ if (t[i+1] === '"'){ f += '"'; i++; } else q = false; } else f += c; }
+    else if (c === '"') q = true; else if (c === ','){ row.push(f); f = ''; }
+    else if (c === '\n' || c === '\r'){ if (c === '\r' && t[i+1] === '\n') i++; row.push(f); rows.push(row); row = []; f = ''; }
+    else f += c;
+  }
+  if (f || row.length){ row.push(f); rows.push(row); }
+  const h = (rows.shift() || []).map(s => s.trim());
+  return rows.filter(r => r.some(Boolean)).map(r => Object.fromEntries(h.map((k, i) => [k, (r[i] || '').trim()])));
+}
+// game time: "20261212" + "3:00 PM" (ET)
+function etTime(ymd, hm){
+  if (!/^\d{8}$/.test(ymd)) return null;
+  const m = /(\d{1,2}):(\d{2})\s*([AP]M)/i.exec(hm || ''); let h = 12, mi = 0;
+  if (m){ h = (+m[1] % 12) + (/p/i.test(m[3]) ? 12 : 0); mi = +m[2]; }
+  for (const off of [5, 4]){ const d = new Date(Date.UTC(+ymd.slice(0,4), +ymd.slice(4,6) - 1, +ymd.slice(6,8), h + off, mi)); if (etYMD(d) === ymd) return d; }
+  return null;
+}
+let aaPlays = [];
+async function loadAA(){
+  const box = $('#aaList'), out = [];
+  await Promise.all(Object.entries(FEEDS).map(async ([lg, url]) => {
+    try{
+      const rows = csv(await (await fetch(url)).text());
+      for (const r of rows){
+        if (lg === 'nfl'){
+          if (!r.player || r.result) continue;
+          const t = etTime(String(r.date || '').replace(/-/g, ''), r.kick);
+          if (t && t < Date.now()) continue;
+          out.push({ league: lg, kind: 'prop', desc: `${r.player}${r.team ? ' (' + r.team + ')' : ''} ${r.side ? r.side[0].toUpperCase() + r.side.slice(1) : ''} ${r.line} ${r.stat}`.replace(/\s+/g, ' ').trim(), game: r.game, odds: +r.odds, book: r.book, start: t, date: String(r.date || '').replace(/-/g, '') });
+        } else if (lg === 'ufc'){
+          if (!r.bet || r.result) continue;
+          const t = etTime(String(r.date || ''), r.time); if (t && t < Date.now()) continue;
+          out.push({ league: lg, kind: /moneyline|^ml$/i.test(r.type) ? 'moneyline' : 'other', desc: r.bet, pick: r.pick, game: r.fight, odds: +r.odds, book: r.book, start: t, date: r.date });
+        } else {
+          if (!r.bet || r.result) continue;
+          const t = etTime(String(r.date || ''), r.kickoff); if (t && t < Date.now()) continue;
+          const ty = nrm(r.type), market = /spread/.test(ty) ? 'spread' : /team total/.test(ty) ? 'teamtotal' : /total|over|under/.test(ty) ? 'total' : /money|ml/.test(ty) ? 'moneyline' : 'other';
+          out.push({ league: lg, kind: market, desc: r.bet, side: r.side, line: r.line === '' ? null : +r.line, away: r.away, home: r.home, game: r.matchup, odds: +r.odds, book: r.book, start: t, date: r.date });
+        }
+      }
+    }catch(e){}
+  }));
+  aaPlays = out.sort((a, b) => (a.start || 0) - (b.start || 0));
+  box.innerHTML = aaPlays.length ? aaPlays.map((p, i) => `<div class="play"><div><b>${esc(LEAGUES[p.league])} · ${esc(p.desc)}</b> ${p.odds ? esc(fmtA(p.odds)) : ''}<div class="hint">${esc(p.game || '')}${p.start ? ' · ' + esc(whenET(p.start)) : ''}${p.book ? ' · ' + esc(p.book) : ''}</div></div><button class="sm" data-aa="${i}" type="button">Copy to my tracker</button></div>`).join('')
+    : '<p class="empty">No open plays right now. New ones show up here as AAtrain adds them.</p>';
+}
+$('#aaList').addEventListener('click', async e => {
+  const open = e.target.closest('[data-aa]'), go = e.target.closest('[data-aago]'), x = e.target.closest('[data-aax]');
+  if (x){ x.closest('.cp').remove(); return; }
+  if (open){   // ask for the price and stake the visitor actually got
+    const row = open.closest('.play'); if (row.nextElementSibling && row.nextElementSibling.classList.contains('cp')) return;
+    const p = aaPlays[+open.dataset.aa], f = document.createElement('div'); f.className = 'cp form'; f.style.margin = '0 0 10px';
+    f.innerHTML = `<div><label>Your odds</label><input type="number" inputmode="numeric" class="cpo" value="${esc(p.odds || '')}"></div>
+      <div><label>Units risked</label><input type="number" step="0.1" min="0" inputmode="decimal" class="cpr" value="1"></div>
+      <div><label>Book</label><input class="cpb" list="books" value="${esc(p.book || '')}"></div>
+      <div class="row"><button class="primary sm" type="button" data-aago="${open.dataset.aa}">Add</button><button class="sm" type="button" data-aax>Cancel</button></div>`;
+    row.after(f); f.querySelector('.cpo').focus(); return;
+  }
+  if (!go) return;
+  const f = go.closest('.cp'), p = aaPlays[+go.dataset.aago];
+  const odds = parseFloat(f.querySelector('.cpo').value), risk = parseFloat(f.querySelector('.cpr').value);
+  if (!odds || Math.abs(odds) < 100 || !(risk > 0)){ go.textContent = 'Check odds/units'; return; }
+  go.disabled = true; go.textContent = 'Adding…';
+  const b = { id: newId(), created: Date.now(), league: p.league, date: p.date || (p.start ? etYMD(p.start) : ''), market: 'other', desc: p.desc, odds, risk, book: f.querySelector('.cpb').value.trim(), note: 'Copied from AAtrain', result: 'pending', source: 'aatrain' };
+  if (p.start) b.start = p.start.toISOString();
+  try{   // find the game so it can grade itself
+    if (p.kind !== 'prop' && p.kind !== 'other' && b.date){
+      const gs = await anFetch(p.league, b.date);
+      const match = (t, n) => { const a = nrm(n); const c = [t.display_name, t.full_name, t.location, t.short_name].map(nrm); return !!a && c.some(x => x && (x === a || x.includes(a) || a.includes(x))); };
+      const has = (g, n) => (g.teams || []).some(t => match(t, n));
+      const g = p.league === 'ufc' ? gs.find(g => has(g, p.pick || p.desc)) : gs.find(g => has(g, p.away) && has(g, p.home));
+      if (g){
+        Object.assign(b, gameInfo(g));
+        const pickT = (g.teams || []).find(t => match(t, p.side || p.pick || ''));
+        if ((p.kind === 'spread' || p.kind === 'moneyline' || p.kind === 'teamtotal') && pickT){ b.market = p.kind; b.sideId = pickT.id; b.sideName = tname(pickT); }
+        if (p.kind === 'total' && /over|under/i.test((p.side || '') + ' ' + p.desc)){ b.market = 'total'; b.ou = /under/i.test((p.side || '') + ' ' + p.desc) ? 'under' : 'over'; }
+        if (b.market === 'teamtotal') b.ou = /under/i.test(p.desc) ? 'under' : 'over';
+        if (b.market !== 'other' && b.market !== 'moneyline'){
+          b.line = p.line != null && !isNaN(p.line) ? p.line : parseFloat((p.desc.match(/[+-]?\d+(\.\d+)?/) || [])[0]);
+          if (isNaN(b.line)) b.market = 'other';
+        }
+      }
+    }
+  }catch(err){}
+  bets.unshift(b); save(); renderAll();
+  f.innerHTML = '<p class="hint" style="margin:0">Added to your tracker ✓</p>'; setTimeout(() => f.remove(), 2500);
+});
+
+// ---------- list ----------
+let tab = 'pending';
+function renderTabs(){
+  const n = { pending: bets.filter(b => b.result === 'pending').length, settled: bets.filter(b => b.result !== 'pending').length, all: bets.length };
+  $('#tabs').innerHTML = [['pending', 'Open'], ['settled', 'Settled'], ['all', 'All']].map(([k, l]) => `<button type="button" class="sm" data-tab="${k}" aria-pressed="${tab === k}">${l} (${n[k]})</button>`).join('');
+}
+function renderList(){
+  const list = bets.filter(b => tab === 'all' || (tab === 'pending' ? b.result === 'pending' : b.result !== 'pending'));
+  if (!list.length){ $('#list').innerHTML = `<p class="empty">${bets.length ? 'Nothing here.' : 'No bets yet. Add one above, or tap Track it on a bet in the Line Shop.'}</p>`; return; }
+  $('#list').innerHTML = list.map(b => {
+    const p = profit(b), res = b.result === 'pending' ? (b.status ? b.status : b.start && Date.parse(b.start) > Date.now() ? 'Starts ' + whenET(b.start) : 'Open') : b.result;
+    const cls = b.result === 'win' ? 'up' : b.result === 'loss' ? 'down' : '';
+    const clv = b.clv == null ? '' : b.clv > 0 ? `<span class="tag good" title="Closing line: ${esc(fmtLine(b.market, b.close && b.close.line))} ${esc(fmtA(b.close && b.close.odds))}">beat the close</span>` : b.clv < 0 ? `<span class="tag bad" title="Closing line: ${esc(fmtLine(b.market, b.close && b.close.line))} ${esc(fmtA(b.close && b.close.odds))}">worse than close</span>` : '<span class="tag">matched the close</span>';
+    const acts = b.result === 'pending'
+      ? `<button class="sm w" data-set="win" data-id="${b.id}">Win</button><button class="sm l" data-set="loss" data-id="${b.id}">Loss</button><button class="sm" data-set="push" data-id="${b.id}">Push</button><button class="sm" data-set="void" data-id="${b.id}">Void</button>`
+      : `<button class="sm" data-set="pending" data-id="${b.id}">Reopen</button>`;
+    return `<div class="bet"><div><div class="what">${esc(label(b))} ${esc(fmtA(b.odds))}${clv}</div>
+      <div class="meta">${esc(LEAGUES[b.league] || '')}${matchup(b) ? ' · ' + esc(matchup(b)) : ''}${b.book ? ' · ' + esc(b.book) : ''} · risk ${esc(fmtU(+b.risk))} to win ${esc(fmtU(+b.risk * (toDec(+b.odds) - 1)))}${b.final ? ' · final ' + esc(b.final) : ''}${b.note ? ' · ' + esc(b.note) : ''}</div></div>
+      <div class="res ${cls}">${esc(res)}${b.result !== 'pending' && b.result !== 'void' ? '<br>' + esc(fmtU(p, true)) : ''}</div>
+      <div class="acts">${acts}<button class="sm" data-del="${b.id}" aria-label="Delete bet">Delete</button>${b.result === 'pending' && b.gameId ? '<span class="hint">Grades itself after the game.</span>' : ''}</div></div>`;
+  }).join('');
+}
+$('#tabs').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if (b){ tab = b.dataset.tab; renderAll(); } });
+$('#list').addEventListener('click', e => {
+  const s = e.target.closest('[data-set]'), d = e.target.closest('[data-del]');
+  if (s){ const b = bets.find(x => x.id === s.dataset.id); if (b){ b.result = s.dataset.set; b.auto = false; if (b.result === 'pending'){ delete b.final; } save(); renderAll(); } }
+  if (d){ const i = bets.findIndex(x => x.id === d.dataset.del); if (i >= 0 && confirm('Delete "' + label(bets[i]) + '"?')){ bets.splice(i, 1); save(); renderAll(); } }
+});
+
+// ---------- stats ----------
+function stats(arr){
+  const s = { w: 0, l: 0, p: 0, risk: 0, units: 0, clvN: 0, clvBeat: 0 };
+  arr.forEach(b => {
+    if (b.result === 'win') s.w++; else if (b.result === 'loss') s.l++; else if (b.result === 'push') s.p++;
+    if (b.result === 'win' || b.result === 'loss' || b.result === 'push'){ s.risk += +b.risk || 0; s.units += profit(b); }
+    if (b.clv != null){ s.clvN++; if (b.clv > 0) s.clvBeat++; }
+  });
+  s.roi = s.risk ? s.units / s.risk * 100 : null; return s;
+}
+const rec = s => `${s.w}-${s.l}${s.p ? '-' + s.p : ''}`;
+function renderStats(){
+  const s = stats(bets), open = bets.filter(b => b.result === 'pending');
+  const t = (k, v, c) => `<div class="tile"><span>${k}</span><b class="${c || ''}">${v}</b></div>`;
+  $('#tiles').innerHTML = t('Record', rec(s)) + t('Units', fmtU(s.units, true), s.units > 0 ? 'up' : s.units < 0 ? 'down' : '')
+    + t('ROI', s.roi == null ? '–' : (s.roi > 0 ? '+' : '') + s.roi.toFixed(1) + '%', s.roi > 0 ? 'up' : s.roi < 0 ? 'down' : '')
+    + t('Beat the close', s.clvN ? Math.round(s.clvBeat / s.clvN * 100) + '%' : '–') + t('Open', open.length + (open.length ? ' · ' + fmtU(open.reduce((a, b) => a + (+b.risk || 0), 0)) : ''));
+  const rows = [];
+  const by = (title, keyFn, nameFn) => {
+    const g = {}; bets.forEach(b => { const k = keyFn(b); (g[k] = g[k] || []).push(b); });
+    const ks = Object.keys(g); if (!ks.length) return;
+    rows.push(`<tr><th colspan="6">${title}</th></tr>`);
+    ks.sort((a, b) => g[b].length - g[a].length).forEach(k => { const x = stats(g[k]); if (!x.w && !x.l && !x.p) return;
+      rows.push(`<tr><td>${esc(nameFn(k))}</td><td class="n">${rec(x)}</td><td class="n ${x.units > 0 ? 'up' : x.units < 0 ? 'down' : ''}">${fmtU(x.units, true)}</td><td class="n">${x.roi == null ? '–' : (x.roi > 0 ? '+' : '') + x.roi.toFixed(1) + '%'}</td><td class="n">${x.clvN ? Math.round(x.clvBeat / x.clvN * 100) + '%' : '–'}</td></tr>`); });
+  };
+  by('By sport', b => b.league, k => LEAGUES[k] || k);
+  by('By bet type', b => (b.period ? PERIOD[b.period] + ' ' : '') + (MARKETS[b.market] || 'Other').replace(/ \(.*/, ''), k => k);
+  by('By book', b => b.book || '(no book)', k => k);
+  $('#breakdown').innerHTML = rows.length ? `<table><thead><tr><th></th><th class="n">Record</th><th class="n">Units</th><th class="n">ROI</th><th class="n">Beat close</th></tr></thead><tbody>${rows.join('')}</tbody></table>` : '<p class="empty">Your breakdown by sport, bet type and book shows up once bets are graded.</p>';
+}
+function renderAll(){ renderTabs(); renderList(); renderStats(); }
+
+// ---------- backup ----------
+const dl = (name, text, type) => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500); };
+const stamp = () => etYMD(new Date());
+$('#expJson').addEventListener('click', () => dl(`bet-tracker-backup-${stamp()}.json`, JSON.stringify({ app: 'aatrain-tracker', v: 1, bets }, null, 1), 'application/json'));
+$('#expCsv').addEventListener('click', () => {
+  const H = ['date', 'sport', 'game', 'bet', 'odds', 'units_risked', 'book', 'result', 'units_won', 'final', 'close_line', 'close_odds', 'beat_close', 'note'];
+  const q = v => /[",\n]/.test(String(v ?? '')) ? '"' + String(v).replace(/"/g, '""') + '"' : String(v ?? '');
+  const lines = [H.join(',')].concat(bets.map(b => [ymdToInput(b.date), LEAGUES[b.league], matchup(b), label(b), fmtA(b.odds), b.risk, b.book, b.result, b.result === 'pending' ? '' : (Math.round(profit(b) * 100) / 100), b.final || '',
+    b.close ? fmtLine(b.market, b.close.line) : '', b.close ? fmtA(b.close.odds) : '', b.clv == null ? '' : b.clv > 0 ? 'yes' : b.clv < 0 ? 'no' : 'tie', b.note].map(q).join(',')));
+  dl(`bet-tracker-${stamp()}.csv`, lines.join('\n'), 'text/csv');
+});
+$('#imp').addEventListener('change', async e => {
+  const f = e.target.files[0]; if (!f) return;
+  try{
+    const j = JSON.parse(await f.text()), list = Array.isArray(j) ? j : j.bets;
+    if (!Array.isArray(list)) throw new Error('not a tracker backup');
+    const have = new Set(bets.map(b => b.id)); let n = 0;
+    list.forEach(b => { if (b && b.id && b.odds != null && !have.has(b.id)){ bets.push(b); n++; } });
+    bets.sort((a, b) => (b.created || 0) - (a.created || 0)); save(); renderAll();
+    $('#bkMsg').textContent = `Restored ${n} bet${n === 1 ? '' : 's'} (${list.length - n} already here).`;
+  }catch(err){ $('#bkMsg').textContent = 'That file isn’t a tracker backup.'; }
+  e.target.value = '';
+});
+$('#wipe').addEventListener('click', () => {
+  if (!bets.length) return;
+  if (confirm(`Delete all ${bets.length} bets from this browser? This can't be undone unless you have a backup.`)){ bets = []; save(); renderAll(); $('#bkMsg').textContent = 'All bets deleted.'; }
+});
+$('#gradeBtn').addEventListener('click', () => gradeAll(true));
+
+renderAll(); loadGames(); loadAA(); gradeAll(false);
+setInterval(() => gradeAll(false), 5 * 60 * 1000);
+</script>
+</body>
+</html>

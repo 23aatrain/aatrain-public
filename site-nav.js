@@ -32,7 +32,8 @@
       { href: 'ufc.html', label: 'Bet card', desc: 'Fight-night bets, live' },
       { href: 'ufc.html#edge', label: 'Edge sheet', desc: 'Octagon Edge: backtested angles' } ] },
     { id: 'tools', label: 'Tools', icon: '\ud83d\udee0\ufe0f', pages: [
-      { href: 'lines.html', label: 'Line shop', desc: 'Best price across the books you pick, Novig and Kalshi' } ] },
+      { href: 'lines.html', label: 'Line shop', desc: 'Best price across the books you pick, Novig and Kalshi' },
+      { href: 'tracker.html', label: 'My tracker', desc: 'Track your own bets: record, units, ROI and CLV' } ] },
     { id: 'games', label: 'Games', icon: '\ud83c\udfae', pages: [
       { href: 'games.html', label: "Atrain's Games", desc: "You're the Ref and Call the Play" } ] }
   ];
