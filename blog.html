@@ -80,7 +80,7 @@ article.post a{color:var(--accent)}
 'use strict';
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const KIND = { preview: 'Preview', recap: 'Recap', edges: 'Weekly edges' };
+const KIND = { preview: 'Preview', recap: 'Recap', edges: 'Weekly edges', bet: 'Bet breakdown' };
 const SPORT = { nfl: 'NFL', ncaaf: 'College football', ncaab: 'College basketball', ufc: 'UFC', all: 'All sports' };
 const DESK = { id: 'desk', name: 'The AAtrain AI desk', style: 'All four writers', icon: '🗞️' };
 const day = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' }) : '';

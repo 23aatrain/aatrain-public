@@ -11,7 +11,7 @@ import glob, json, os, re, shutil, sys, unicodedata
 
 SRC, OUT = sys.argv[1], sys.argv[2]
 SKIP_TOP = {'.git', '.github', 'tools', 'README.md', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'maker.html', 'golf-live.html', 'golf-data', 'golfers',
-            'experts.json', 'experts.js'}
+            'experts.json', 'experts.js', 'blog-requests', 'blog-it.js'}
 OWN = {'public.js', 'public-names.js', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'tools', '.github', '.git', 'README.md', '.nojekyll'}   # this repo's own files
 SKIP_FILES = ['nfl-data/expert_props_log.csv']
 SITE = 'https://aatrainsports.aatrain.workers.dev/'
@@ -106,6 +106,7 @@ def names(src):
 def strip_owner_comments(t):
     """Drop code / HTML comments that quote the main site's owner (they're notes for him, not visitors)."""
     t = re.sub(r'<!--(?:(?!-->).)*?\bAidan\b.*?-->', '', t, flags=re.S)
+    t = t.replace('<script src="blog-it.js" defer></script>\n', '')   # the Blog it button is only on the private site
     t = re.sub(r'(?m)^[ \t]*/\*(?:(?!\*/).)*?\bAidan\b.*?\*/[ \t]*\n', '', t, flags=re.S)
     t = re.sub(r'(?m)^[ \t]*//[^\n]*\bAidan\b[^\n]*\n', '', t)
     t = re.sub(r'(?m)(?<=[;{},)\]])[ \t]+//[^\n\'"`]*\bAidan\b[^\n\'"`]*$', '', t)

@@ -7,9 +7,10 @@ written by a scheduled Claude run and published to https://23aatrain.github.io/a
 
 - `blog/posts/<slug>.md`: the post body in Markdown (headings, paragraphs, **bold**, lists, tables, links). No HTML.
 - `blog/index.json`: `{"posts": [...]}`, newest first. Each entry:
-  `{"slug", "title", "writer": writer id or "desk", "sport": "nfl"|"ncaaf"|"ncaab"|"ufc"|"all", "kind": "preview"|"recap"|"edges",
+  `{"slug", "title", "writer": writer id or "desk", "sport": "nfl"|"ncaaf"|"ncaab"|"ufc"|"all", "kind": "preview"|"recap"|"edges"|"bet",
   "date": "YYYY-MM-DD" (ET), "published": ISO UTC, "summary": one sentence, "games": ["Away @ Home", ...],
-  "aatrain_bets": ["Navy ML -122", ...] (AAtrain's own bets in the post, short form; [] if none)}`
+  "aatrain_bets": ["Navy ML -122", ...] (AAtrain's own bets in the post, short form; [] if none),
+  "requests": [request ids] (only on posts written for a Blog it request)}`
 - Slug: `<date>-<sport>-<kind>[-<short name>]`, lowercase, letters, digits and dashes only. Never overwrite a published post;
   a correction gets a line at the top: "**Correction (<date>):** ...".
 
@@ -34,6 +35,28 @@ AAtrain's bets are the ones in the sport's bet feed (the sheet the sport's bet c
   the updated record in units, and one honest line on what the model got right or wrong. No excuses, no gloating.
 - **Edges** (weekly, Thursday): "The week's edges", writer "desk", one section per sport in season, each in that
   sport's writer's voice: the biggest model gaps on the coming slate and AAtrain's open plays.
+
+- **Bet** (on request): one of AAtrain's bets, broken down by that sport's writer. See "Blog requests" below.
+
+## Blog requests (the "Blog it" button)
+
+AAtrain taps **Blog it** on a bet on his private bet card (prop-card's nfl / cfb / cbb / ufc pages). Each tap saves
+`blog-requests/<date>-<id>.json` in **23aatrain/prop-card** (read it from
+`https://raw.githubusercontent.com/23aatrain/prop-card/main/blog-requests/` or a clone; list the folder with the GitHub
+API `repos/23aatrain/prop-card/contents/blog-requests`). Fields: `id`, `sport`, `player`, `bet`, `odds`, `book`, `size`,
+`game`, `legs` (parlays), `status` ("open" or "graded"), `result`, `why` (AAtrain's "Why this bet" text), `requested_at`.
+
+- A request is **done** when some post in `blog/index.json` lists its `id` in `"requests": [...]`. Every run (the
+  daily writers' run and the request check) writes a post for each request that isn't done, then adds its id there.
+  Never edit or delete the request files.
+- One post per request: `kind` "bet", slug `<date>-<sport>-bet-<short name>`, by the sport's writer. Title names the
+  bet. Open with the `## AAtrain's bet` callout for that bet, then **Why it works** from the full deep dive (at least
+  3 searches, 2-4 insights, Sources line), the model's numbers for the game from the site's data, AAtrain's own
+  "Why this bet" reason in the writer's words (`why`; it's his, so it can be quoted), a "tire check" of what could
+  go wrong, and a one-line verdict. If `status` is "graded", write it as a recap of that bet (result and units first).
+- Two requests for the same bet (same id) get one post, unless the earlier post was written before the game and the
+  bet has since been graded; then write the recap and list the id again.
+- Use the bet exactly as the request gives it (book, price, units). Never mention dollars, even if a request's text has them.
 
 ## Deep dive: research every bet explanation
 
