@@ -95,7 +95,20 @@
     '.pub-bar b{color:#ff8a3d}' +
     '.pub-foot{max-width:1100px;margin:28px auto 0;padding:14px 16px 28px;color:#9aa3b8;font:13px/1.5 "Barlow",system-ui,sans-serif;border-top:1px solid #2c2e52}' +
     '.pub-books{margin:12px 0}.pub-books summary{cursor:pointer;font-weight:700}.pub-books .bk{display:flex;flex-wrap:wrap;gap:8px 14px;margin:10px 0}' +
-    '.pub-books label{display:flex;align-items:center;gap:6px;font-size:15px}';
+    '.pub-books label{display:flex;align-items:center;gap:6px;font-size:15px}' +
+    '.pub-blog{max-width:1100px;margin:14px auto;padding:0 14px;font:15px/1.45 "Barlow",system-ui,sans-serif}' +
+    '.pub-blog .in{border:1px solid #2c2e52;border-radius:16px;padding:12px 14px;background:rgba(26,27,51,.92);color:#f4f6fb}' +
+    '.pub-blog .hd{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap;margin-bottom:8px}' +
+    '.pub-blog .hd b{font:400 24px/1 "Bebas Neue","Barlow Condensed",sans-serif;letter-spacing:.03em}' +
+    '.pub-blog .hd a{color:#ff8a3d;font-weight:700;text-decoration:none;font-size:14px}' +
+    '.pub-blog .ps{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}' +
+    '.pub-blog .p{display:flex;gap:10px;align-items:flex-start;text-decoration:none;color:inherit;border:1px solid #2c2e52;border-radius:12px;padding:10px;background:rgba(12,13,28,.6)}' +
+    '.pub-blog .p:hover{border-color:#ff8a3d}' +
+    '.pub-blog .p img{width:42px;height:42px;border-radius:50%;flex:none}' +
+    '.pub-blog .k{font:700 12px/1.2 "Barlow Condensed",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#9aa3b8}' +
+    '.pub-blog .t{font-weight:700;margin:2px 0}' +
+    '.pub-blog .bt{color:#ff8a3d;font-weight:700;font-size:13px;margin-top:3px}' +
+    '.pub-blog .ai{font:700 10px/1 "Barlow Condensed",sans-serif;letter-spacing:.1em;border:1px solid #ff8a3d;color:#ff8a3d;border-radius:999px;padding:1px 6px;margin-left:4px;vertical-align:1px}';
   (document.head || document.documentElement).appendChild(css);
 
   // ---------- analyst picks: anonymous ----------
@@ -172,6 +185,7 @@
       b.innerHTML = '<b>AAtrain’s tracked bets.</b> Every bet on this page is one AAtrain placed, sized in units. “Your” below means AAtrain’s card. Follow along, but bet your own way.';
       var nav = document.querySelector('.sn'); if (nav && nav.parentNode) nav.parentNode.insertBefore(b, nav.nextSibling); else document.body.insertBefore(b, document.body.firstChild);
     }
+    if (!framed && SPORT_OF[PAGE] && !document.getElementById('pubBlog')) blogBox();
     if (PAGE === 'lines.html' && !document.getElementById('pubBooks')) booksPicker();
     if (PAGE === 'lines.html') trackButtons();
   }
@@ -246,6 +260,34 @@
       fm.innerHTML = '<span class="hint">Added to <a href="tracker.html" style="color:inherit">My tracker</a> ✓</span>';
     } catch (err) { m.textContent = 'Could not save: this browser is blocking storage.'; }
   });
+  // ---------- the AI writers' latest posts for this page's sport (blog.html) ----------
+  var SPORT_OF = { 'nfl.html': 'nfl', 'nfl-grades.html': 'nfl', 'cfb.html': 'ncaaf', 'cfb-grades.html': 'ncaaf', 'cfb-week.html': 'ncaaf',
+    'cbb.html': 'ncaab', 'cbb-grades.html': 'ncaab', 'ufc.html': 'ufc' };
+  var blogLoading = false;
+  function blogBox() {
+    if (blogLoading) return; blogLoading = true;
+    var sport = SPORT_OF[PAGE], e = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+    Promise.all([realFetch(BASE + 'blog/index.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }),
+      realFetch(BASE + 'blog/writers.json', { cache: 'no-cache' }).then(function (r) { return r.json(); })]).then(function (res) {
+      var W = {}; (res[1].writers || []).forEach(function (w) { W[w.id] = w; });
+      var posts = (res[0].posts || []).filter(function (p) { return p.sport === sport || p.sport === 'all'; })
+        .sort(function (a, b) { return String(b.published || b.date).localeCompare(String(a.published || a.date)); }).slice(0, 3);
+      var writer = (res[1].writers || []).find(function (w) { return w.sport === sport; });
+      if (!posts.length || document.getElementById('pubBlog')) return;
+      var KIND = { preview: 'Preview', recap: 'Recap', edges: 'Weekly edges' };
+      var d = document.createElement('section'); d.id = 'pubBlog'; d.className = 'pub-blog';
+      d.innerHTML = '<div class="in"><div class="hd"><b>' + (writer ? e(writer.icon) + ' ' + e(writer.name) + '<span class="ai">AI</span> on the blog' : 'From the AI writers') + '</b>' +
+        '<a href="blog.html' + (writer ? '?w=' + e(writer.id) : '') + '">All posts \u2192</a></div><div class="ps">' +
+        posts.map(function (p) {
+          var w = W[p.writer] || {}, day = p.date ? new Date(p.date + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }) : '';
+          return '<a class="p" href="blog.html?p=' + encodeURIComponent(p.slug) + '">' + (w.avatar ? '<img src="' + e(w.avatar) + '" alt="">' : '') +
+            '<div><div class="k">' + e(KIND[p.kind] || p.kind) + ' \u00b7 ' + e(day) + '</div><div class="t">' + e(p.title) + '</div>' +
+            ((p.aatrain_bets || []).length ? '<div class="bt">\ud83c\udfaf AAtrain\u2019s bets: ' + p.aatrain_bets.map(e).join(' \u00b7 ') + '</div>' : '') + '</div></a>';
+        }).join('') + '</div></div>';
+      var after = document.getElementById('pubBar') || document.querySelector('.sn');
+      if (after && after.parentNode) after.parentNode.insertBefore(d, after.nextSibling); else document.body.insertBefore(d, document.body.firstChild);
+    }).catch(function () { blogLoading = false; });
+  }
   function booksPicker() {
     var head = document.querySelector('.wrap header'); if (!head) return;
     var mine = myBooks(), d = document.createElement('details'); d.id = 'pubBooks'; d.className = 'card pub-books';
@@ -270,7 +312,7 @@
     new MutationObserver(function (ms) {
       ms.forEach(function (m) {
         if (m.type === 'characterData') queued.push(m.target);
-        else m.addedNodes.forEach(function (n) { if (n.id !== 'pubFoot' && n.id !== 'pubBar') queued.push(n); });
+        else m.addedNodes.forEach(function (n) { if (n.id !== 'pubFoot' && n.id !== 'pubBar' && n.id !== 'pubBlog') queued.push(n); });
       });
       if (!timer) timer = setTimeout(flush, 0);
       if (!document.getElementById('pubFoot') || PAGE === 'lines.html') furniture();
