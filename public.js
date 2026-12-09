@@ -66,6 +66,14 @@
     }
     if (u.origin === location.origin && BASE !== MAIN && path.indexOf(BASE) === 0 && /\.(json|csv)$/i.test(path)) {
       u.pathname = MAIN + path.slice(BASE.length);
+      if (/\.json$/i.test(path)) return realFetch(u.toString(), init).then(function (r) {   // SportsLine's own lines (sl_*): paid data, left out
+        return r.ok ? r.text().then(function (s) {
+          if (!/"sl_/.test(s)) return new Response(s, { status: 200, headers: { 'content-type': 'application/json' } });
+          var strip = function (x) { if (Array.isArray(x)) x.forEach(strip); else if (x && typeof x === 'object') Object.keys(x).forEach(function (k) { if (/^sl_/.test(k)) delete x[k]; else strip(x[k]); }); return x; };
+          try { s = JSON.stringify(strip(JSON.parse(s))); } catch (e) {}
+          return new Response(s, { status: 200, headers: { 'content-type': 'application/json' } });
+        }) : r;
+      });
       return realFetch(u.toString(), init);
     }
     return realFetch(input, init);

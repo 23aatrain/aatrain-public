@@ -1083,7 +1083,7 @@ async function loadUfcModel(){
         return { lb: tx(r.querySelector('.pl')), a: pv[0] || {v:'—',p:''}, b: pv[1] || {v:'—',p:''} }; });
       return { names, pA: pct(a.querySelector('.probbar .pa')), mkt: pct(a.querySelector('.probbar i')),
         slot: brow[0] || '', weight: brow[1] || '', rounds: brow[2] || '', verdict: tx(a.querySelector('.verdict')),
-        take: tx(a.querySelector('.take')), sl: tx(a.querySelector('.sl')).replace(/^SportsLine:\s*/, ''), lines, tapes, phs, stats,
+        take: tx(a.querySelector('.take')), sl: '', lines, tapes, phs, stats,
         angles: [...a.querySelectorAll('.angles .chip')].map(c => ({ ok: c.classList.contains('ok'), bad: c.classList.contains('bad'), t: tx(c) })),
         notes: [...a.querySelectorAll('.prof .notes li')].map(tx), foot: tx(a.querySelector('.prof p.muted')) };
     }).filter(f => f.names.length === 2 && f.pA != null);
