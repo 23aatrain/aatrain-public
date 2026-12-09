@@ -46,7 +46,10 @@ AAtrain taps **Blog it** on a bet on his private bet card (prop-card's nfl / cfb
 API `repos/23aatrain/prop-card/contents/blog-requests`). Fields: `id`, `sport`, `player`, `bet`, `odds`, `book`, `size`,
 `game`, `legs` (parlays), `status` ("open" or "graded"), `result`, `why` (AAtrain's "Why this bet" text), `requested_at`.
 
-- A request is **done** when some post in `blog/index.json` lists its `id` in `"requests": [...]`. Every run (the
+- A request is **done** when some post in `blog/index.json` lists its `id` in `"requests": [...]`.
+  A request is also done (skip it, write nothing) when its id is in `blog/index.json`'s top-level
+  `"withdrawn_requests"` list (AAtrain removed the bet and its post), or when the bet is no longer in the sport's bet
+  feed (he removed it from his card); in that second case add its id to `withdrawn_requests` so it isn't checked again. Every run (the
   daily writers' run and the request check) writes a post for each request that isn't done, then adds its id there.
   Never edit or delete the request files.
 - One post per request: `kind` "bet", slug `<date>-<sport>-bet-<short name>`, by the sport's writer. Title names the
