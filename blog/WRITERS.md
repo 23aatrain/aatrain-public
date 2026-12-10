@@ -1,36 +1,31 @@
 # AAtrain Sports AI writers: how posts are written
 
-The writers in `blog/writers.json` are AI. Every post names its writer and is labeled AI-written on the page. Since Dec 9 2026
-the AI writers **draft** and AAtrain edits and publishes (see "Drafts" below); nothing an AI writes goes on
-https://aatrainsports.aatrain.workers.dev/blog.html until he publishes it.
+The writers in `blog/writers.json` are AI. Every post names its writer and is labeled AI-written on the page. Posts are
+written by scheduled Claude runs and **published automatically** to https://aatrainsports.aatrain.workers.dev/blog.html.
 
-## Drafts (Dec 9 2026: "AI drafts, I edit")
+## Publishing (Dec 10 2026: AI writers post automatically again)
 
-Scheduled runs never write to `blog/posts/` or `blog/index.json` here (one exception: "ready" drafts, below). Every post they
-would have published is saved as a draft in **23aatrain/prop-card** instead:
+AAtrain switched back from "AI drafts, I edit" to auto-posting. Scheduled runs (the daily writers' run and the hourly Blog it
+run) write each post straight to `blog/posts/<slug>.md` and add its entry to the top of `blog/index.json`, following every rule
+below. They do **not** save AI posts as drafts in prop-card's `blog-drafts/`.
 
-- `blog-drafts/<slug>.json` (indent 1) with: `slug`, `title`, `summary`, `writer` (writer id), `drafted_by` (same writer id),
-  `sport`, `kind`, `date` (ET), `games`, `aatrain_bets`, `requests` ([] if none), `status` "draft", `created` (ISO UTC), and:
-  - `body`: the full post in Markdown, written exactly as these rules say for a published post.
-  - `facts`: the **framework** AAtrain writes from, in Markdown: each AAtrain bet as its callout; market line and total now and at the
-    open, and the move; the model's numbers and gap (with the information-only note for bowls/CFP); opt-outs and injuries with dates,
-    marking anything already priced (out before the last game, or reported before the line opened); then "### News links": 3 to 6
-    dated, current-season links, one line each: `- Dec 8: what it says, in a few words [Source](url)`. Facts only, no opinions.
-  - `tweet`: a suggested X post, 280 characters or fewer counting the link as 23: lead with the one number that stands out (model vs
-    market), then the bet, then `https://aatrainsports.aatrain.workers.dev/blog.html?p=<slug>`. Units only, no "lock", no hype,
-    at most one hashtag.
-  - `card`: numbers for the share image: `{"bet": "<bet> <odds>", "market": "<line>", "model": "<line>", "gap": "<+x.x>"}`
-    (strings; null for any the data doesn't have).
-- Add the same summary fields (`slug`, `title`, `summary`, `sport`, `kind`, `date`, `status`, `requests`, `created`) to the TOP
-  of `blog-drafts/index.json` (`{"note", "drafts": [...]}`), keeping valid JSON.
-- A draft slug follows the post slug rules and must not match an existing draft or published post (add -2).
-- Already drafted counts as done: skip a slate/kind or a request that already has a draft of any status.
-- **Ready drafts:** AAtrain can mark a draft "ready" in the editor when his token can't publish. The hourly Blog it run publishes
-  each ready draft exactly as written (never edits it): `blog/posts/<slug>.md` = `body`; an entry at the top of `blog/index.json`
-  with `writer` "aatrain" and `drafted_by` = the draft's `drafted_by` if its `byline` is "aatrain" (or missing), otherwise
-  `writer` = `byline` and `edited_by` "aatrain"; then sets the draft's `status` to "published" and `published_slug` in both
-  prop-card files.
-- Published posts written by AAtrain (`writer` "aatrain") are his; the rules below govern the AI's drafts, not his edits.
+- A Blog it request is done only when a post in `blog/index.json` lists its id (or it is in `withdrawn_requests`). An old AI
+  draft in `blog-drafts/` with status "draft" does not make it done: publish that request (its draft `body` can be used as the
+  post if it still matches the current data and news; otherwise write it fresh), then set the draft's `status` to "published"
+  and `published_slug` in both prop-card files.
+- **Editing after it's live:** AAtrain can open any published post (AI-written or his) in prop-card's blog editor
+  ("Live posts", `blog-editor.html?p=<slug>`), edit it and republish. The post file is overwritten and its index entry is
+  updated **in place** (same slug and position, original `published` time kept, `updated` set to now); an AI writer's post he
+  edits keeps the writer's byline with `edited_by` "aatrain", or becomes his (`writer` "aatrain", `drafted_by` the AI writer)
+  if he picks his own byline. Scheduled runs never overwrite or rewrite a post that has `updated` or `edited_by` set, or whose
+  `writer` is "aatrain".
+- **AAtrain's own posts and edits:** he can still write or edit in the editor. A draft he marks "ready" is published by the
+  hourly Blog it run exactly as written (never edited): `blog/posts/<slug>.md` = `body`; an entry at the top of
+  `blog/index.json` with `writer` "aatrain" and `drafted_by` = the draft's `drafted_by` if its `byline` is "aatrain" (or
+  missing), otherwise `writer` = `byline` and `edited_by` "aatrain"; then the draft's `status` becomes "published" with
+  `published_slug` in both prop-card files. If a ready draft already has a `published_slug` (an edit of a live post), overwrite
+  that post and update its index entry in place as described above instead of adding a new entry at the top.
+- Published posts written by AAtrain (`writer` "aatrain") are his; the rules below govern the AI writers' posts, not his edits.
 
 ## Post files
 

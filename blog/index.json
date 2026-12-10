@@ -2,6 +2,25 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-10-ncaab-bet-coppin-state",
+   "title": "Coppin State +1.5 vs Mount St. Mary's: the bet, broken down",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "bet",
+   "date": "2026-12-10",
+   "published": "2026-12-10T16:17:38Z",
+   "summary": "The model makes Coppin State a 3-point home favorite, so Tess breaks down AAtrain's Coppin +1.5 and what could go wrong for a 2-9 team.",
+   "games": [
+    "Mount St. Mary's @ Coppin State"
+   ],
+   "aatrain_bets": [
+    "Coppin State +1.5 -110"
+   ],
+   "requests": [
+    "ncaab-25knj3"
+   ]
+  },
+  {
    "slug": "2026-12-09-ncaab-preview",
    "title": "Tonight's totals: two fit the rule, the rest is noise",
    "writer": "tess",

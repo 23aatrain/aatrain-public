@@ -83,7 +83,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const KIND = { preview: 'Preview', recap: 'Recap', edges: 'Weekly edges', bet: 'Bet breakdown' };
 const SPORT = { nfl: 'NFL', ncaaf: 'College football', ncaab: 'College basketball', ufc: 'UFC', all: 'All sports' };
 const DESK = { id: 'desk', name: 'The AAtrain AI desk', style: 'All four writers', icon: '🗞️' };
-// Dec 9 2026 (Aidan): AI writers draft, Aidan edits and publishes from prop-card's blog editor. writer "aatrain" = his own byline;
+// Dec 10 2026 (Aidan): AI writers post automatically; Aidan can edit any post afterward from prop-card's blog editor. writer "aatrain" = his own byline;
 // "edited_by": "aatrain" on an AI writer's post = his edit of that writer's draft. "drafted_by" = the AI writer whose draft he started from.
 const ME = { id: 'aatrain', name: 'AAtrain', style: 'The guy with the bet card', icon: '🎯' };
 const day = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' }) : '';
@@ -161,7 +161,7 @@ function showList(){
 function aiNote(x, w){
   const d = W[x.drafted_by];
   if (x.writer === 'aatrain') return d ? `<b>Written by AAtrain from an AI draft.</b> ${esc(d.name)}, an AI writer, drafted this post from AAtrain Sports' models, odds data and bet card; AAtrain edited it and published it.` : '<b>Written by AAtrain.</b>';
-  if (x.edited_by === 'aatrain') return `<b>Written by AI, edited by AAtrain.</b> ${esc(w.name)} is an AI writer, not a person; the portrait is an illustration. The draft came from AAtrain Sports' models, odds data and bet card, and AAtrain edited it before publishing.`;
+  if (x.edited_by === 'aatrain') return `<b>Written by AI, edited by AAtrain.</b> ${esc(w.name)} is an AI writer, not a person; the portrait is an illustration. The draft came from AAtrain Sports' models, odds data and bet card, and AAtrain edited it.`;
   return `<b>Written by AI.</b> ${esc(w.name)} is an AI writer, not a person; the portrait is an illustration. This post was generated from AAtrain Sports' models, odds data and bet card.`;
 }
 async function showPost(slug){
