@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T10:09:54Z",
+"updated": "2026-12-10T12:39:59Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -812,8 +812,8 @@
 "open_home_spread": 1.5,
 "total": 161.5,
 "open_total": 160.5,
-"ml_away": -110,
-"ml_home": -110,
+"ml_away": -118,
+"ml_home": -101,
 "final": null
 },
 {
@@ -824,7 +824,7 @@
 "away": "St. Mary's",
 "home": "Coppin St",
 "home_spread": 1.5,
-"home_spread_odds": -118,
+"home_spread_odds": -120,
 "open_home_spread": 1.5,
 "total": 134.5,
 "open_total": 135.5,
@@ -842,7 +842,7 @@
 "home_spread": 2.5,
 "home_spread_odds": -115,
 "open_home_spread": -1.5,
-"total": 155.5,
+"total": 154.5,
 "open_total": 155.5,
 "ml_away": -135,
 "ml_home": 111,
@@ -860,7 +860,7 @@
 "open_home_spread": -13.5,
 "total": 140.5,
 "open_total": 141.5,
-"ml_away": 805,
+"ml_away": 824,
 "ml_home": -1400,
 "final": null
 },
@@ -876,7 +876,7 @@
 "open_home_spread": -12.5,
 "total": 138.5,
 "open_total": 138.5,
-"ml_away": 675,
+"ml_away": 680,
 "ml_home": -1100,
 "final": null
 },
@@ -957,7 +957,7 @@
 "total": 151.5,
 "open_total": 151.5,
 "ml_away": 525,
-"ml_home": -750,
+"ml_home": -735,
 "final": null
 },
 {
@@ -968,12 +968,12 @@
 "away": "Air Force",
 "home": "Austin Peay",
 "home_spread": -7.5,
-"home_spread_odds": -110,
+"home_spread_odds": -105,
 "open_home_spread": -6.5,
 "total": 166.5,
 "open_total": 164.5,
-"ml_away": 246,
-"ml_home": -304,
+"ml_away": 240,
+"ml_home": -307,
 "final": null
 },
 {
@@ -988,8 +988,8 @@
 "open_home_spread": -11.5,
 "total": 147.5,
 "open_total": 146.5,
-"ml_away": 525,
-"ml_home": -750,
+"ml_away": 500,
+"ml_home": -700,
 "final": null
 },
 {
@@ -1000,7 +1000,7 @@
 "away": "Loyola (IL)",
 "home": "Howard",
 "home_spread": 1.5,
-"home_spread_odds": -110,
+"home_spread_odds": -113,
 "open_home_spread": 1.5,
 "total": 145.5,
 "open_total": 142.5,
@@ -1032,12 +1032,12 @@
 "away": "SE Louisiana",
 "home": "California",
 "home_spread": -20.5,
-"home_spread_odds": -115,
+"home_spread_odds": -106,
 "open_home_spread": -18.5,
 "total": 143.5,
 "open_total": 143.5,
-"ml_away": 1500,
-"ml_home": -5000,
+"ml_away": 1650,
+"ml_home": -10000,
 "final": null
 },
 {
@@ -2812,7 +2812,7 @@
 "open_home_spread": 0.5,
 "total": 37.5,
 "open_total": 39.5,
-"ml_away": -135,
+"ml_away": -138,
 "ml_home": 114,
 "final": null
 },
@@ -3048,7 +3048,7 @@
 "away": "Louisiana",
 "home": "Jax State",
 "home_spread": -1.5,
-"home_spread_odds": -112,
+"home_spread_odds": -116,
 "open_home_spread": 1.5,
 "total": 51.5,
 "open_total": 54.5,
@@ -3480,12 +3480,12 @@
 "away": "Broncos",
 "home": "Jets",
 "home_spread": 2.5,
-"home_spread_odds": -100,
+"home_spread_odds": -105,
 "open_home_spread": 5.5,
 "total": 42.5,
 "open_total": 39.5,
 "ml_away": -155,
-"ml_home": 130,
+"ml_home": 132,
 "final": null
 },
 {
@@ -3496,11 +3496,11 @@
 "away": "Texans",
 "home": "Commanders",
 "home_spread": 3,
-"home_spread_odds": -105,
+"home_spread_odds": -109,
 "open_home_spread": 1.5,
 "total": 44.5,
 "open_total": 44.5,
-"ml_away": -164,
+"ml_away": -165,
 "ml_home": 138,
 "final": null
 },
@@ -3544,7 +3544,7 @@
 "away": "Saints",
 "home": "Panthers",
 "home_spread": -5.5,
-"home_spread_odds": -108,
+"home_spread_odds": -110,
 "open_home_spread": -2.5,
 "total": 45.5,
 "open_total": 43.5,
@@ -3562,7 +3562,7 @@
 "home_spread": -2.5,
 "home_spread_odds": -109,
 "open_home_spread": -5.5,
-"total": 41.5,
+"total": 42,
 "open_total": 46.5,
 "ml_away": 119,
 "ml_home": -142,
@@ -3608,12 +3608,12 @@
 "away": "Chiefs",
 "home": "Bengals",
 "home_spread": 2.5,
-"home_spread_odds": -105,
+"home_spread_odds": -100,
 "open_home_spread": -1.5,
 "total": 47,
 "open_total": 48.5,
 "ml_away": -148,
-"ml_home": 124,
+"ml_home": 123,
 "final": null
 },
 {
@@ -3628,8 +3628,8 @@
 "open_home_spread": 5.5,
 "total": 43.5,
 "open_total": 43.5,
-"ml_away": 130,
-"ml_home": -155,
+"ml_away": 127,
+"ml_home": -154,
 "final": null
 },
 {
@@ -3656,12 +3656,12 @@
 "away": "Giants",
 "home": "Seahawks",
 "home_spread": -7.5,
-"home_spread_odds": -104,
+"home_spread_odds": -105,
 "open_home_spread": -7.5,
 "total": 40.5,
 "open_total": 45.5,
-"ml_away": 282,
-"ml_home": -360,
+"ml_away": 290,
+"ml_home": -375,
 "final": null
 },
 {
