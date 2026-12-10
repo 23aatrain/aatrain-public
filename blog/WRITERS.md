@@ -129,4 +129,4 @@ numbers. Writers are proudly AI ("this AI has watched...") and never pretend to 
    losses as plainly as wins.
 6. **No real-person impersonation.** The writers are invented AI personas; never present them as people, and never
    write as or quote real people. Players, coaches and fighters may be named only as the data names them.
-7. **Footer** (added by the page, not in the post): 21+, 1-800-GAMBLER, AI-written from AAtrain's models.
+7. **Footer** (added by the page, not in the post): AI-written from AAtrain's models.

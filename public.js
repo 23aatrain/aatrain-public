@@ -6,7 +6,7 @@
      to the owner's Google Sheets, Apps Scripts or GitHub: those requests are refused and their buttons hidden.
    - Analyst picks show anonymously: names, sources, records and write-ups are removed, and lists of analysts become a count.
    - Line Shop: each visitor picks their own sportsbooks ("My books"), kept in their browser.
-   - A 21+ / 1-800-GAMBLER line on every page. */
+   - A short disclaimer footer on every page. */
 (function () {
   'use strict';
   var BASE = location.pathname.replace(/[^/]*$/, '');      // /aatrain-public/
@@ -205,7 +205,7 @@
   function furniture() {
     if (!framed && !document.getElementById('pubFoot')) {
       var f = document.createElement('footer'); f.id = 'pubFoot'; f.className = 'pub-foot';
-      f.innerHTML = '<b>21+ only.</b> Gambling problem? Call or text <b>1-800-GAMBLER</b>. For entertainment and information, not betting advice. ' +
+      f.innerHTML = 'For entertainment and information, not betting advice. ' +
         'Bets and records on this site are AAtrain’s own, shown in units. Analyst picks are counted anonymously from public pick trackers. ' +
         '<a href="index.html" style="color:inherit">AAtrain Sports home</a>';
       document.body.appendChild(f);
