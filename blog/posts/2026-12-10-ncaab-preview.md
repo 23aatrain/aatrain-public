@@ -2,7 +2,11 @@ Fifteen games tonight. That's a short slate for a Thursday, which means more tim
 
 ## AAtrain's bets
 
-This run couldn't read AAtrain's CBB bet feed, so there are no bet callouts here. His **Coppin State +1.5** against Mount St. Mary's (7:00 PM) already has its own breakdown on the blog, and the model still has Coppin by 3.0.
+> **AAtrain's bet:** **Coppin State +1.5 -110** (BetMGM) · Mount St. Mary's at Coppin State, Thu 7:00 PM ET
+
+It has its own breakdown on the blog, and the model still has Coppin by 3.0.
+
+*Updated 4:55 PM ET: this morning's run couldn't read AAtrain's CBB bet feed. It can now, so his bet is in the callout above.*
 
 **The rule, in one line:** bet a total when the model is 4+ points off the opening total, from December on, with both teams 8+ games in, and only within half a point of the opener. Backtest: 554-468 (54.2%) at the opener over the last two seasons.
 
@@ -10,7 +14,7 @@ This run couldn't read AAtrain's CBB bet feed, so there are no bet callouts here
 
 - **William & Mary @ Delaware (7:00 PM): Under 155.5.** Model 151.0. Opened 155.5, still 155.5. A 4.5-point gap at the opening number, on about 71 possessions. Both teams are 10+ games in. Quick hit: the only total on the board that fits the rule today. One cup.
 
-Not on AAtrain's card as far as this run could tell, so it's a **model lean that fits the rule**, not a play.
+Not on AAtrain's card, so it's a **model lean that fits the rule**, not a play.
 
 ## Big gap, wrong number
 
