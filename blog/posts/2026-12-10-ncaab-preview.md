@@ -4,9 +4,23 @@ Fifteen games tonight. That's a short slate for a Thursday, which means more tim
 
 > **AAtrain's bet:** **Coppin State +1.5 -110** (BetMGM) · Mount St. Mary's at Coppin State, Thu 7:00 PM ET
 
-It has its own breakdown on the blog, and the model still has Coppin by 3.0.
+### Mount St. Mary's @ Coppin State (7:00 PM)
 
-*Updated 4:55 PM ET: this morning's run couldn't read AAtrain's CBB bet feed. It can now, so his bet is in the callout above.*
+- **Market:** Coppin +1.5, the same number it opened at. The price on Coppin has moved from -110 to -120.
+- **Model:** Coppin **-3.0**. That's a **4.5-point gap** toward Coppin, the second-biggest side gap on tonight's board. No injuries in the model's adjustment for either team.
+- **Total:** market 134.5 (opened 135.5), model 134.0 on about 69 possessions. Pass on the total.
+
+**Why it works:**
+- **The 2-9 record is mostly road games against good teams.** Seven of Coppin's nine losses came away from home, against teams like Virginia Tech, Villanova, Georgetown and VCU. The model rates teams on efficiency against their schedule, not on wins, which is how a 2-9 team ends up a home favorite.
+- **Coppin's home games against Division I teams have been coin flips.** It lost 56-54 to Bradley and 89-87 in overtime to Mercyhurst on Monday. Both were two-point losses, so +1.5 would have missed by half a point both times. Still, they were close games, not blowouts.
+- **Mount St. Mary's hasn't been better than that.** The Mount is 3-6 and 2-3 away from home. It lost at home to Lehigh by 34, and its last win was 68-65 at Canisius.
+- **Tire check:** Coppin scores 66.6 a game (335th in the country) and has no Division I wins yet. It's on two days' rest after that overtime loss, while the Mount has had four. The line hasn't moved toward the model, and no injury news turned up today.
+
+Sources: [ESPN: Coppin State](https://africa.espn.com/mens-college-basketball/team/_/id/2154) · [ESPN: Mount St. Mary's schedule](https://www.espn.in/mens-college-basketball/team/schedule/_/id/116) · [Coppin State Athletics](https://coppinstatesports.com/news/2026/8/17/mens-basketball-five-non-conference-home-games-headline-2026-27-mens-basketball-schedule.aspx)
+
+**Verdict:** the model has Coppin by 3 and the bet gets 1.5 points the other way. Real gap, shaky team. Two cups. The full breakdown is in today's Coppin State bet post.
+
+*Updated 5:10 PM ET: this morning's run couldn't read AAtrain's CBB bet feed. It can now, so his bet and this game are above.*
 
 **The rule, in one line:** bet a total when the model is 4+ points off the opening total, from December on, with both teams 8+ games in, and only within half a point of the opener. Backtest: 554-468 (54.2%) at the opener over the last two seasons.
 
