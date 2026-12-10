@@ -2,6 +2,30 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-10-nfl-game-min-ne",
+   "title": "Vikings at Patriots: Raridon's yards and Hockenson's catches",
+   "writer": "vic",
+   "sport": "nfl",
+   "kind": "game",
+   "date": "2026-12-10",
+   "published": "2026-12-10T22:05:40Z",
+   "summary": "Both of AAtrain's tight-end props on Thursday night carry big model edges in markets the backtest never proved: Raridon Over 19.5 yards and Hockenson Under 4.5 catches.",
+   "games": [
+    "MIN @ NE"
+   ],
+   "aatrain_bets": [
+    "Eli Raridon Over 19.5 Receiving Yards +109",
+    "T.J. Hockenson Under 4.5 Receptions -137"
+   ],
+   "requests": [
+    "nfl-g-1fv84ol"
+   ],
+   "game_bets": [
+    "eli raridon|over|19.5|receiving yards",
+    "t.j. hockenson|under|4.5|receptions"
+   ]
+  },
+  {
    "slug": "2026-12-10-ncaab-preview",
    "title": "Thursday hoops: one rule total, and Delaware is the spot",
    "writer": "tess",
