@@ -3,14 +3,14 @@
 
     python3 tools/build_public.py <prop-card checkout> <this repo>
 
-Copies prop-card's pages (not its workflows, scripts, the Maker Lab or the golf tracker), puts public-names.js and public.js
+Copies prop-card's pages (not its workflows, scripts or the Maker Lab; the golf tracker was added Dec 10 2026), puts public-names.js and public.js
 first on every page, and makes the per-page changes below. Run every 3 hours by .github/workflows/sync.yml, so changes made
 to the main site carry over. A change that no longer matches the main site's code is reported, not fatal.
 """
 import glob, json, os, re, shutil, sys, unicodedata
 
 SRC, OUT = sys.argv[1], sys.argv[2]
-SKIP_TOP = {'.git', '.github', 'tools', 'README.md', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'maker.html', 'golf-live.html', 'golf-data', 'golfers',
+SKIP_TOP = {'.git', '.github', 'tools', 'README.md', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'maker.html', 'golf-data', 'golfers',   # golf data and photos load live from the main site (public.js)
             'experts.json', 'experts.js', 'blog-requests', 'blog-it.js', 'blog-drafts', 'blog-editor.html'}
 OWN = {'public.js', 'public-names.js', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'tools', '.github', '.git', 'README.md', '.nojekyll'}   # this repo's own files
 SKIP_FILES = ['nfl-data/expert_props_log.csv']
@@ -18,7 +18,6 @@ SITE = 'https://aatrainsports.aatrain.workers.dev/'
 
 EDITS = {
     'site-nav.js': [
-        (re.compile(r"\n\s*\{ id: 'golf'.*?\] \},", re.S), ''),
         (re.compile(r",?\s*\{ href: 'blog-editor\.html'[^}]*\}"), ''),   # private blog editor (Dec 9 2026)
         (re.compile(r",?\s*\{ href: 'maker\.html'[^}]*\}"), ''),
         ("desc: 'Best price across your books, Novig and Kalshi'", "desc: 'Best price across the books you pick, Novig and Kalshi'"),
