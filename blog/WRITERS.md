@@ -38,6 +38,31 @@ below. They do **not** save AI posts as drafts in prop-card's `blog-drafts/`.
 - Slug: `<date>-<sport>-<kind>[-<short name>]`, lowercase, letters, digits and dashes only. Never overwrite a published post;
   a correction gets a line at the top: "**Correction (<date>):** ...".
 
+## Images: team logos and player photos (Dec 11 2026, Aidan: "use both player and team images")
+
+Every post uses both team and player images, from the site's own image files only (never hotlink or download images from
+other sites). The page renders Markdown images `![Name](path)` only for these folders:
+
+- **Team logos.** NFL: `logos/nfl/<ABBR>.png` (nflverse abbreviations, e.g. MIN, NE, LA, WAS). College football:
+  `logos/<file>` from `cfb-data/logos.json` (team name -> file). College basketball: `cbb-data/logos/<file>` from
+  `cbb-data/logos.json`.
+- **Player photos.** NFL: `headshots/nfl/<ESPN id>.jpg`, with the id from `headshots/nfl/players.json` (lowercase name, dots
+  removed, e.g. "t j hockenson" -> [[id, team, pos]]; pick the entry on the right team). College basketball:
+  `headshots/cbb/<ESPN id>.jpg` (ids in `cbb-data/rotations.json` / `players.json`). UFC: the fighter's file in
+  `ufc-fighters.json` under the card date (`fighters/<YYYYMMDD>/<name>.webp`) or `fighters/library/<name>.webp`.
+- **Use only files that exist** in the repo (check before publishing); if there is none, leave the image out, never guess a path.
+
+Where they go:
+
+- Each game section or game write-up opens with the two teams' logos on their own line: `![Vikings](logos/nfl/MIN.png) ![Patriots](logos/nfl/NE.png)`
+  (a line of only images shows as a row). In a slate table, skip images; use them in the sections that follow.
+- Each AAtrain bet callout on a player bet puts the player's photo right after the label:
+  `> **AAtrain's bet:** ![Eli Raridon](headshots/nfl/4831959.jpg) **Eli Raridon Over 19.5 Receiving Yards +109** (Novig) · ...`.
+  On a team bet, use the team's logo there instead. UFC callouts use the fighter's photo.
+- Player names in a game preview can get their photo at the start of their bullet; keep it to the players who matter for
+  the bet or the read, not every name.
+- Alt text is the team or player name. No other images (no web photos, no charts as images).
+
 ## AAtrain's bets come first (highlighted)
 
 AAtrain's own bets are the headline of every post. Each post opens (after a one-paragraph intro at most) with

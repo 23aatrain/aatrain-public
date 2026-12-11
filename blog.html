@@ -65,6 +65,16 @@ article.post a{color:var(--accent)}
 .mybet{margin:12px 0;padding:12px 16px 12px 14px;border:2px solid var(--accent);border-radius:14px;background:color-mix(in srgb,var(--accent) 13%,var(--surface));font-size:18px;line-height:1.45}
 .mybet .lbl{display:block;font-family:var(--cond);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13px;color:var(--accent);margin-bottom:2px}
 .mybet b{font-size:20px}
+.mdimg{display:inline-block;vertical-align:middle;margin:0 6px 0 0}
+.mdimg.lg{height:40px;width:auto;max-width:72px;object-fit:contain}
+.mdimg.ph{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 12%;background:var(--surface2);border:1px solid var(--line)}
+.imgrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:12px 0}
+.imgrow .mdimg{margin:0}
+.imgrow .mdimg.lg{height:52px;max-width:96px}
+.imgrow .mdimg.ph{width:72px;height:72px}
+.mybet .mdimg.ph{width:44px;height:44px;float:left;margin:3px 10px 0 0}
+.mybet::after{content:"";display:block;clear:both}
+.mybet .mdimg.lg{height:30px}
 .av{display:inline-block;border-radius:50%;vertical-align:middle;background:var(--surface2);object-fit:cover}
 .wr .top{display:flex;align-items:center;gap:12px}
 .pc .bets{margin-top:6px;font-weight:700;color:var(--accent);font-size:15px}
@@ -88,9 +98,13 @@ const DESK = { id: 'desk', name: 'The AAtrain AI desk', style: 'All four writers
 const ME = { id: 'aatrain', name: 'AAtrain', style: 'The guy with the bet card', icon: '🎯' };
 const day = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' }) : '';
 
-// Markdown (the posts' subset): headings, paragraphs, bold/italic, lists, tables, quotes, links. No HTML passes through.
+// Markdown (the posts' subset): headings, paragraphs, bold/italic, lists, tables, quotes, links, images. No HTML passes through.
+// Images (Dec 11 2026, Aidan: "use both player and team images"): ![Name](path) for the site's own team logos and player/fighter photos only
+// (logos/, cbb-data/logos/, headshots/, fighters/). Photos show as round head crops, logos as-is. A paragraph of only images is a row.
+const IMG_PATH = /^(?:logos|cbb-data\/logos|headshots\/(?:nfl|cbb)|fighters)\/[a-z0-9_.\/-]+\.(?:png|jpe?g|webp|svg)$/i;
 function inline(s){
   s = esc(s);
+  s = s.replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, (m, t, u) => IMG_PATH.test(u) && !u.includes('..') ? `<img class="mdimg ${/^(headshots|fighters)\//.test(u) ? 'ph' : 'lg'}" src="${u}" alt="${t}" title="${t}" loading="lazy" onerror="this.remove()">` : '');
   s = s.replace(/\[([^\]]+)\]\(((?:https?:\/\/|[a-z0-9_-]+\.html)[^\s)]*)\)/gi, (m, t, u) => `<a href="${u}"${/^https?:/i.test(u) ? ' target="_blank" rel="noopener"' : ''}>${t}</a>`);
   s = s.replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>').replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<i>$2</i>');
   return s;
@@ -122,7 +136,8 @@ function md(src){
     }
     if (/^---+\s*$/.test(l)){ out.push('<hr>'); i++; continue; }
     const p = []; while (i < L.length && L[i].trim() && !/^(#{1,3}\s|>|\s*[-*]\s|\s*\d+[.)]\s)/.test(L[i]) && !isTable(L[i], L[i+1])){ p.push(L[i]); i++; }
-    out.push(`<p>${inline(p.join(' '))}</p>`);
+    const ph = inline(p.join(' '));
+    out.push(/^(\s*<img class="mdimg[^>]*>\s*)+$/.test(ph) ? `<div class="imgrow">${ph}</div>` : `<p>${ph}</p>`);
   }
   return out.join('\n');
 }

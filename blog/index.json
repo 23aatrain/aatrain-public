@@ -2,6 +2,24 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-11-nfl-recap",
+   "title": "Vikings 10, Patriots 9: three props, three losses",
+   "writer": "vic",
+   "sport": "nfl",
+   "kind": "recap",
+   "date": "2026-12-11",
+   "published": "2026-12-11T17:31:05Z",
+   "summary": "All three of AAtrain's Thursday night props lost (-1.37u): Raridon blocked instead of running routes, Hockenson caught five, and Addison's return took Felton's routes.",
+   "games": [
+    "Vikings @ Patriots"
+   ],
+   "aatrain_bets": [
+    "Eli Raridon Over 19.5 Receiving Yards +109",
+    "T.J. Hockenson Under 4.5 Receptions -137",
+    "Tai Felton Over 1.5 Receptions +225"
+   ]
+  },
+  {
    "slug": "2026-12-11-ufc-preview",
    "title": "UFC 335 preview: Oliveira vs Lopes, Pereira vs Pavlovich and a thin edge sheet",
    "writer": "rex",
