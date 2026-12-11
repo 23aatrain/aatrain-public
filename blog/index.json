@@ -2,6 +2,75 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-11-ufc-preview",
+   "title": "UFC 335 preview: Oliveira vs Lopes, Pereira vs Pavlovich and a thin edge sheet",
+   "writer": "rex",
+   "sport": "ufc",
+   "kind": "preview",
+   "date": "2026-12-11",
+   "published": "2026-12-11T17:22:16Z",
+   "summary": "No AAtrain bets and no model plays on Monday's sheet for UFC 335; Pavlovich, Dyer and Haddon are model leans, with weigh-in reports on Pasley and Green still unsettled.",
+   "games": [
+    "Diego Lopes @ Charles Oliveira",
+    "Sergei Pavlovich @ Alex Pereira",
+    "Charles Johnson @ Brandon Moreno",
+    "Christopher Ewert @ Damian Pinas",
+    "Ethyn Ewing @ Kyler Phillips",
+    "Jared Gordon @ King Green",
+    "Christopher Padilla @ Chase Hooper",
+    "Shanelle Dyer @ Angela Hill",
+    "John Yannis @ Malcolm Wellmaker",
+    "Michelle Montague @ Jacqueline Cavalcanti",
+    "Junior Tafa @ Quentin Pasley",
+    "Cody Haddon @ Chris Gutierrez",
+    "Nilson Rojas @ Roque Conceicao"
+   ],
+   "aatrain_bets": []
+  },
+  {
+   "slug": "2026-12-11-ncaab-recap",
+   "title": "Coppin State wins it in the last minute: +1.00u",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "recap",
+   "date": "2026-12-11",
+   "published": "2026-12-11T17:22:16Z",
+   "summary": "AAtrain's Coppin State +1.5 won outright 63-60, the model's 3-point margin landed exactly, and the CBB card is 11-8, +2.2u.",
+   "games": [
+    "Mount St. Mary's @ Coppin State"
+   ],
+   "aatrain_bets": [
+    "Coppin State +1.5 -110"
+   ]
+  },
+  {
+   "slug": "2026-12-11-ncaab-preview",
+   "title": "Friday hoops: no rule total, and Columbia is the gap",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "preview",
+   "date": "2026-12-11",
+   "published": "2026-12-11T17:22:16Z",
+   "summary": "No total fits the rule today because the market moved the two big gaps out of the window; Army at Columbia has the biggest side gap, as a model lean.",
+   "games": [
+    "Denver @ UTSA",
+    "Army @ Columbia",
+    "Tennessee State @ Western Illinois",
+    "UNC Greensboro @ NC State",
+    "South Carolina State @ Northern Kentucky",
+    "North Carolina Central @ Drake",
+    "Tennessee @ Purdue",
+    "Wyoming @ Colorado State",
+    "Grand Canyon @ Memphis",
+    "Wichita State @ Kansas State",
+    "Prairie View A&M @ San Diego",
+    "Lamar @ Oregon State",
+    "Montana State @ San Diego State",
+    "Northern Iowa @ UC Irvine"
+   ],
+   "aatrain_bets": []
+  },
+  {
    "slug": "2026-12-10-nfl-game-min-ne",
    "title": "Vikings at Patriots: Raridon's yards, Hockenson's catches and Felton at +225",
    "writer": "vic",
