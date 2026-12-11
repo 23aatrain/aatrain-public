@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T02:55:19Z",
+"updated": "2026-12-11T04:45:24Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -975,39 +975,45 @@
 "id": 298200,
 "league": "ncaab",
 "start": "2026-12-11T01:00:00.000Z",
-"status": "inprogress",
+"status": "complete",
 "away": "UNC Asheville",
 "home": "St. Thomas",
-"home_spread": -2.5,
-"home_spread_odds": -125,
+"home_spread": -10.5,
+"home_spread_odds": -112,
 "open_home_spread": -11.5,
-"total": 156.5,
+"total": 152.5,
 "open_total": 151.5,
 "ml_away": 482,
-"ml_home": -235,
-"final": null
+"ml_home": -650,
+"final": [
+75,
+82
+]
 },
 {
 "id": 299771,
 "league": "ncaab",
 "start": "2026-12-11T01:00:00.000Z",
-"status": "inprogress",
+"status": "complete",
 "away": "Air Force",
 "home": "Austin Peay",
 "home_spread": -7.5,
 "home_spread_odds": -110,
 "open_home_spread": -6.5,
-"total": 146.5,
+"total": 168.5,
 "open_total": 164.5,
 "ml_away": 270,
 "ml_home": -340,
-"final": null
+"final": [
+68,
+76
+]
 },
 {
 "id": 301315,
 "league": "ncaab",
 "start": "2026-12-11T01:00:00.000Z",
-"status": "inprogress",
+"status": "complete",
 "away": "Nicholls St",
 "home": "Rice",
 "home_spread": -12.5,
@@ -1017,13 +1023,16 @@
 "open_total": 146.5,
 "ml_away": 553,
 "ml_home": -803,
-"final": null
+"final": [
+59,
+88
+]
 },
 {
 "id": 302679,
 "league": "ncaab",
 "start": "2026-12-11T01:00:00.000Z",
-"status": "inprogress",
+"status": "complete",
 "away": "Loyola (IL)",
 "home": "Howard",
 "home_spread": 1.5,
@@ -1032,39 +1041,45 @@
 "total": 146.5,
 "open_total": 142.5,
 "ml_away": -125,
-"ml_home": 950,
-"final": null
+"ml_home": 104,
+"final": [
+71,
+61
+]
 },
 {
 "id": 298201,
 "league": "ncaab",
 "start": "2026-12-11T02:00:00.000Z",
-"status": "inprogress",
+"status": "complete",
 "away": "CS Fullerton",
 "home": "Idaho State",
 "home_spread": 1.5,
 "home_spread_odds": -127,
 "open_home_spread": 2.5,
-"total": 138.5,
+"total": 166.5,
 "open_total": 164.5,
 "ml_away": -113,
-"ml_home": 210,
-"final": null
+"ml_home": 101,
+"final": [
+81,
+51
+]
 },
 {
 "id": 299772,
 "league": "ncaab",
 "start": "2026-12-11T03:00:00.000Z",
-"status": "scheduled",
+"status": "inprogress",
 "away": "SE Louisiana",
 "home": "California",
 "home_spread": -18.5,
 "home_spread_odds": -115,
 "open_home_spread": -18.5,
-"total": 143.5,
+"total": 137.5,
 "open_total": 143.5,
-"ml_away": 1411,
-"ml_home": -3604,
+"ml_away": 950,
+"ml_home": -10000,
 "final": null
 },
 {
@@ -1079,8 +1094,8 @@
 "open_home_spread": -2.5,
 "total": 146.5,
 "open_total": 146.5,
-"ml_away": 125,
-"ml_home": -150,
+"ml_away": 124,
+"ml_home": -148,
 "final": null
 },
 {
@@ -1090,13 +1105,13 @@
 "status": "scheduled",
 "away": "Army",
 "home": "Columbia",
-"home_spread": -12.5,
-"home_spread_odds": -105,
+"home_spread": -9.5,
+"home_spread_odds": -110,
 "open_home_spread": -12.5,
-"total": 136.5,
+"total": 137.5,
 "open_total": 136.5,
-"ml_away": 550,
-"ml_home": -850,
+"ml_away": 375,
+"ml_home": -500,
 "final": null
 },
 {
@@ -1111,8 +1126,8 @@
 "open_home_spread": 10.5,
 "total": 144.5,
 "open_total": 143.5,
-"ml_away": -900,
-"ml_home": 575,
+"ml_away": -800,
+"ml_home": 550,
 "final": null
 },
 {
@@ -1139,11 +1154,11 @@
 "away": "UNC Greensboro",
 "home": "NC State",
 "home_spread": -24.5,
-"home_spread_odds": -115,
+"home_spread_odds": -110,
 "open_home_spread": -24.5,
 "total": 151.5,
 "open_total": 151.5,
-"ml_away": 2800,
+"ml_away": 2500,
 "ml_home": -10000,
 "final": null
 },
@@ -1154,13 +1169,13 @@
 "status": "scheduled",
 "away": "SC State",
 "home": "N Kentucky",
-"home_spread": -10.5,
-"home_spread_odds": -111,
+"home_spread": -8.5,
+"home_spread_odds": -116,
 "open_home_spread": -10.5,
-"total": 146.5,
+"total": 147.5,
 "open_total": 146.5,
-"ml_away": null,
-"ml_home": null,
+"ml_away": 310,
+"ml_home": -400,
 "final": null
 },
 {
@@ -1186,13 +1201,13 @@
 "status": "scheduled",
 "away": "NC Central",
 "home": "Drake",
-"home_spread": -18.5,
-"home_spread_odds": -110,
+"home_spread": -18,
+"home_spread_odds": -113,
 "open_home_spread": -18.5,
-"total": 137.5,
+"total": 138.5,
 "open_total": 137.5,
-"ml_away": null,
-"ml_home": null,
+"ml_away": 1150,
+"ml_home": -3000,
 "final": null
 },
 {
@@ -1205,10 +1220,10 @@
 "home_spread": 1.5,
 "home_spread_odds": -107,
 "open_home_spread": 1.5,
-"total": 135.5,
+"total": 136.5,
 "open_total": 135.5,
-"ml_away": -127,
-"ml_home": 107,
+"ml_away": -135,
+"ml_home": 110,
 "final": null
 },
 {
@@ -1235,9 +1250,9 @@
 "away": "Grand Canyon",
 "home": "Memphis",
 "home_spread": -1.5,
-"home_spread_odds": -110,
+"home_spread_odds": -111,
 "open_home_spread": -3.5,
-"total": 159.5,
+"total": 160.5,
 "open_total": 161.5,
 "ml_away": 109,
 "ml_home": -129,
@@ -1251,12 +1266,12 @@
 "away": "Wichita State",
 "home": "K State",
 "home_spread": 7.5,
-"home_spread_odds": -115,
+"home_spread_odds": -117,
 "open_home_spread": 8.5,
 "total": 155.5,
 "open_total": 154.5,
-"ml_away": -325,
-"ml_home": 260,
+"ml_away": -310,
+"ml_home": 250,
 "final": null
 },
 {
@@ -1267,12 +1282,12 @@
 "away": "Prairie View",
 "home": "San Diego",
 "home_spread": -17.5,
-"home_spread_odds": -107,
+"home_spread_odds": -109,
 "open_home_spread": -17.5,
-"total": 141.5,
+"total": 140.5,
 "open_total": 141.5,
-"ml_away": 1100,
-"ml_home": -2642,
+"ml_away": 1250,
+"ml_home": -3000,
 "final": null
 },
 {
@@ -1282,13 +1297,13 @@
 "status": "scheduled",
 "away": "Lamar",
 "home": "Oregon St",
-"home_spread": -13.5,
-"home_spread_odds": -103,
+"home_spread": -13,
+"home_spread_odds": -111,
 "open_home_spread": -13.5,
-"total": 168.5,
+"total": 167.5,
 "open_total": 168.5,
-"ml_away": null,
-"ml_home": null,
+"ml_away": 625,
+"ml_home": -1000,
 "final": null
 },
 {
@@ -1299,12 +1314,12 @@
 "away": "Montana St",
 "home": "San Diego State",
 "home_spread": -14.5,
-"home_spread_odds": -107,
+"home_spread_odds": -106,
 "open_home_spread": -14.5,
 "total": 146.5,
 "open_total": 145.5,
-"ml_away": 787,
-"ml_home": -1348,
+"ml_away": 800,
+"ml_home": -1400,
 "final": null
 },
 {
@@ -1315,12 +1330,12 @@
 "away": "N. Iowa",
 "home": "UC Irvine",
 "home_spread": -11.5,
-"home_spread_odds": -110,
+"home_spread_odds": -109,
 "open_home_spread": -11.5,
 "total": 145.5,
 "open_total": 146.5,
 "ml_away": 500,
-"ml_home": -724,
+"ml_home": -700,
 "final": null
 },
 {
@@ -2643,12 +2658,12 @@
 "away": "Kansas",
 "home": "UConn",
 "home_spread": 1.5,
-"home_spread_odds": -120,
+"home_spread_odds": -124,
 "open_home_spread": 1.5,
 "total": 149.5,
 "open_total": 149.5,
-"ml_away": -115,
-"ml_home": -105,
+"ml_away": -114,
+"ml_home": -107,
 "final": null
 },
 {
@@ -2931,7 +2946,7 @@
 "away": "Indiana",
 "home": "BYU",
 "home_spread": -1.5,
-"home_spread_odds": -112,
+"home_spread_odds": -115,
 "open_home_spread": 2.5,
 "total": 43.5,
 "open_total": 42.5,
@@ -3487,7 +3502,7 @@
 "id": 291022,
 "league": "nfl",
 "start": "2026-12-11T01:15:00.000Z",
-"status": "inprogress",
+"status": "complete",
 "away": "Vikings",
 "home": "Patriots",
 "home_spread": 5,
@@ -3497,7 +3512,10 @@
 "open_total": 43.5,
 "ml_away": -235,
 "ml_home": 195,
-"final": null
+"final": [
+10,
+9
+]
 },
 {
 "id": 291023,
@@ -3559,7 +3577,7 @@
 "open_home_spread": -7.5,
 "total": 53.5,
 "open_total": 47.5,
-"ml_away": 390,
+"ml_away": 380,
 "ml_home": -530,
 "final": null
 },
@@ -3635,12 +3653,12 @@
 "away": "Chiefs",
 "home": "Bengals",
 "home_spread": 2.5,
-"home_spread_odds": -100,
+"home_spread_odds": -105,
 "open_home_spread": -1.5,
 "total": 47.5,
 "open_total": 48.5,
 "ml_away": -148,
-"ml_home": 123,
+"ml_home": 124,
 "final": null
 },
 {
@@ -3655,7 +3673,7 @@
 "open_home_spread": 5.5,
 "total": 43.5,
 "open_total": 43.5,
-"ml_away": 141,
+"ml_away": 140,
 "ml_home": -166,
 "final": null
 },
@@ -3672,7 +3690,7 @@
 "total": 46.5,
 "open_total": 49.5,
 "ml_away": 217,
-"ml_home": -267,
+"ml_home": -270,
 "final": null
 },
 {
@@ -3687,7 +3705,7 @@
 "open_home_spread": -7.5,
 "total": 40,
 "open_total": 45.5,
-"ml_away": 329,
+"ml_away": 328,
 "ml_home": -420,
 "final": null
 },
