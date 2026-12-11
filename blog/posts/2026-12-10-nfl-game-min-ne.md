@@ -8,7 +8,7 @@ Two tight ends, a rookie receiver, three props, one cold Thursday in Foxborough.
 
 > **AAtrain's bet:** **Tai Felton Over 1.5 Receptions +225** (NoVig) · MIN @ NE, Thu Dec 10, 8:15 PM ET
 
-Sizes: Raridon 0.46u to win 0.50u. Hockenson 0.69u to win 0.50u. Felton 0.22u.
+Sizes: Raridon 0.46u to win 0.50u. Hockenson 0.69u to win 0.50u.
 
 ## The game
 
