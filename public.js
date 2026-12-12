@@ -198,6 +198,41 @@
       if (m) { var cnt = m[1].split(/,\s*/).filter(Boolean).length; var mm = /^(\d+) analysts$/.exec(m[1]); if (mm) cnt = +mm[1]; chips[c].textContent = cnt + ' analyst' + (cnt > 1 ? 's' : '') + ' agree'; }
     }
   }
+  // "Why this bet" boxes (Dec 12 2026, AAtrain: "remove analysts from why this bet"): the reasons in his sheet often say who
+  // picked a side. The public cards drop every sentence part about analysts and keep the model reasoning.
+  var WHY_DROP = /analyst|SportsLine|Action Network|BetMMA|projection|tipster|\bpick(?:s|ed)?\b|\bcalls?\b|\bnobody\b|\bno one\b|\bexperts?\b|\bconsensus\b|\b(?:is|are) (?:all |both |also )?on\b|\bon (?:each|him|her|it|them)\b/i;
+  function hasName(s) { return WHY_DROP.test(s) || (RX && new RegExp(RX.source).test(s)) || (SUR && new RegExp(SUR.source).test(s)); }
+  function cleanWhyText(txt) {
+    var out = [];
+    txt.split(/(?<=[.!?])\s+(?=[A-Z(])/).forEach(function (sent) {
+      if (!hasName(sent)) { out.push(sent); return; }
+      // split into clauses, remembering each clause's separator ("; ", ", so ", ...) so kept neighbours read naturally
+      var bits = sent.replace(/[.!?]\s*$/, '').split(/(;\s+|:\s+|,\s+(?:and\s+|but\s+|so\s+)?)/i), s = '', prevKept = false;
+      for (var i = 0; i < bits.length; i += 2) {
+        var c = bits[i], sep = i ? bits[i - 1] : '';
+        if (hasName(c)) { prevKept = false; continue; }
+        if (s && prevKept) s += sep; else if (s) s += /;/.test(sep) ? '; ' : ', ';
+        s += c; prevKept = true;
+      }
+      s = s.replace(/^(?:and|but|so)\s+/i, '');
+      if (s) out.push(s.charAt(0).toUpperCase() + s.slice(1) + '.');
+    });
+    return out.join(' ');
+  }
+  function cleanWhy(root) {
+    if (!root || root.nodeType !== 1) return;
+    all(root, 'details').forEach(function (d) {
+      var sm = d.querySelector('summary'); if (!sm || !/^Why this bet/.test(sm.textContent.trim())) return;
+      [].slice.call(d.children).forEach(function (el) {
+        if (el === sm || el.dataset.pubwhy) return;
+        var c = cleanWhyText(el.textContent.trim());
+        if (!c) el.remove(); else { el.textContent = c; el.dataset.pubwhy = '1'; }
+      });
+      if (d.children.length <= 1) d.remove();
+    });
+  }
+  var scrubBase = scrub;
+  scrub = function (root) { scrubBase(root); if (root && root.nodeType === 1) cleanWhy(root); };
   window.publicScrub = scrub;
 
   // ---------- page furniture ----------
