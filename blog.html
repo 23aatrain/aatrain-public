@@ -67,12 +67,13 @@ article.post a{color:var(--accent)}
 .mybet b{font-size:20px}
 .mdimg{display:inline-block;vertical-align:middle;margin:0 6px 0 0}
 .mdimg.lg{height:40px;width:auto;max-width:72px;object-fit:contain}
-.mdimg.ph{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 12%;background:var(--surface2);border:1px solid var(--line)}
+.mdimg.ph{width:80px;height:80px;border-radius:50%;object-fit:cover;object-position:50% 12%;background:var(--surface2);border:1px solid var(--line)}
 .imgrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:12px 0}
 .imgrow .mdimg{margin:0}
 .imgrow .mdimg.lg{height:52px;max-width:96px}
-.imgrow .mdimg.ph{width:72px;height:72px}
-.mybet .mdimg.ph{width:44px;height:44px;float:left;margin:3px 10px 0 0}
+.imgrow .mdimg.ph{width:104px;height:104px}
+.mdimg.ph.ft{object-position:50% 0;object-view-box:inset(1% 12% 66% 12%)}
+.mybet .mdimg.ph{width:64px;height:64px;float:left;margin:3px 10px 0 0}
 .mybet::after{content:"";display:block;clear:both}
 .mybet .mdimg.lg{height:30px}
 .av{display:inline-block;border-radius:50%;vertical-align:middle;background:var(--surface2);object-fit:cover}
@@ -104,7 +105,7 @@ const day = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', { wee
 const IMG_PATH = /^(?:logos|cbb-data\/logos|headshots\/(?:nfl|cbb)|fighters)\/[a-z0-9_.\/-]+\.(?:png|jpe?g|webp|svg)$/i;
 function inline(s){
   s = esc(s);
-  s = s.replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, (m, t, u) => IMG_PATH.test(u) && !u.includes('..') ? `<img class="mdimg ${/^(headshots|fighters)\//.test(u) ? 'ph' : 'lg'}" src="${u}" alt="${t}" title="${t}" loading="lazy" onerror="this.remove()">` : '');
+  s = s.replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, (m, t, u) => IMG_PATH.test(u) && !u.includes('..') ? `<img class="mdimg ${/^(headshots|fighters)\//.test(u) ? 'ph' : 'lg'}${/^fighters\//.test(u) ? ' ft' : ''}" src="${u}" alt="${t}" title="${t}" loading="lazy" onerror="this.remove()">` : '');
   s = s.replace(/\[([^\]]+)\]\(((?:https?:\/\/|[a-z0-9_-]+\.html)[^\s)]*)\)/gi, (m, t, u) => `<a href="${u}"${/^https?:/i.test(u) ? ' target="_blank" rel="noopener"' : ''}>${t}</a>`);
   s = s.replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>').replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<i>$2</i>');
   return s;
