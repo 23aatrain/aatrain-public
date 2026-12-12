@@ -2,6 +2,47 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-12-ufc-bet-parlay",
+   "title": "UFC 335 four-leg parlay (Pasley, Haddon, Ewing, Pinas) +182: the bet, broken down",
+   "writer": "rex",
+   "sport": "ufc",
+   "kind": "bet",
+   "date": "2026-12-12",
+   "published": "2026-12-12T21:11:15Z",
+   "summary": "The model gives all four favorites about a 38% chance, so Rex shows why FanDuel's boost to +182 is the edge and what could sink a leg.",
+   "games": [
+    "Junior Tafa vs Quentin Pasley",
+    "Chris Gutierrez vs Cody Haddon",
+    "Ethyn Ewing vs Kyler Phillips",
+    "Chris Ewert vs Damian Pinas"
+   ],
+   "aatrain_bets": [
+    "4-leg ML parlay: Pasley + Haddon + Ewing + Pinas +182"
+   ],
+   "requests": [
+    "ufc-1osh9i8"
+   ]
+  },
+  {
+   "slug": "2026-12-12-ufc-bet-montague",
+   "title": "Michelle Montague by decision +239 vs Cavalcanti: the bet, broken down",
+   "writer": "rex",
+   "sport": "ufc",
+   "kind": "bet",
+   "date": "2026-12-12",
+   "published": "2026-12-12T21:11:15Z",
+   "summary": "The model has Montague winning on the cards 45% of the time against a price that implies about 30%, so Rex breaks down the styles and what could go wrong.",
+   "games": [
+    "Jacqueline Cavalcanti vs Michelle Montague"
+   ],
+   "aatrain_bets": [
+    "Michelle Montague by decision +239"
+   ],
+   "requests": [
+    "ufc-pgyn5k"
+   ]
+  },
+  {
    "slug": "2026-12-12-ncaab-preview",
    "title": "Two home dogs at the opener, four rule totals",
    "writer": "tess",
