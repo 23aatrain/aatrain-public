@@ -1,10 +1,10 @@
 name: Sync from prop-card (public edition)
 # A copy of AAtrain Sports (23aatrain/prop-card) for other people. Data loads live from the main site;
-# this run copies the main site's pages every 3 hours and re-applies the public changes (tools/build_public.py).
+# this run copies the main site's pages every 15 minutes (Aidan, Dec 12 2026: more frequent updates; was every 3 hours) and re-applies the public changes (tools/build_public.py).
 # No alerts or model runs here: those stay on prop-card.
 on:
   schedule:
-    - cron: '41 */3 * * *'
+    - cron: '*/15 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
