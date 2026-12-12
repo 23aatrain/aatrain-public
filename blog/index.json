@@ -2,6 +2,28 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-12-ncaab-preview",
+   "title": "Two home dogs at the opener, four rule totals",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "preview",
+   "date": "2026-12-12",
+   "published": "2026-12-12T17:21:31Z",
+   "summary": "AAtrain's New Hampshire +2.5 and Wagner +1.5 with the deep dive, plus four totals that fit the rule led by Siena–UAlbany Under.",
+   "games": [
+    "Dartmouth @ New Hampshire",
+    "UMBC @ Wagner",
+    "Campbell @ Gardner-Webb",
+    "Northern Illinois @ Lindenwood",
+    "Siena @ UAlbany",
+    "Southern Illinois @ Little Rock"
+   ],
+   "aatrain_bets": [
+    "New Hampshire +2.5 -110",
+    "Wagner +1.5 -110"
+   ]
+  },
+  {
    "slug": "2026-12-11-nfl-recap",
    "title": "Vikings 10, Patriots 9: three props, three losses",
    "writer": "vic",
