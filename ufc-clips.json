@@ -1,6 +1,6 @@
 {
   "date": "20261212",
-  "updated": "Dec 12 23:30 UTC",
+  "updated": "Dec 13 00:55 UTC",
   "clips": [
     {
       "fight": "Nilson Rojas vs Roque Conceicao",
@@ -52,6 +52,108 @@
       "by": "@UFConParamount",
       "kind": "moment",
       "note": "Hill gets her hand raised"
+    },
+    {
+      "fight": "John Yannis vs Malcolm Wellmaker",
+      "url": "https://x.com/UFCNews/status/2131896568932671954",
+      "by": "@UFCNews",
+      "kind": "result",
+      "note": "Yannis by split decision (29-28, 28-29, 29-28)",
+      "method": "Decision (split)"
+    },
+    {
+      "fight": "John Yannis vs Malcolm Wellmaker",
+      "url": "https://x.com/UFConParamount/status/2131896801657598293",
+      "by": "@UFConParamount",
+      "kind": "moment",
+      "note": "Yannis gets the split decision"
+    },
+    {
+      "fight": "Jacqueline Cavalcanti vs Michelle Montague",
+      "url": "https://x.com/UFCNews/status/2131901190262968762",
+      "by": "@UFCNews",
+      "kind": "result",
+      "note": "Montague by technical submission (kimura) · R2 2:20",
+      "method": "Technical Submission (kimura)"
+    },
+    {
+      "fight": "Jacqueline Cavalcanti vs Michelle Montague",
+      "url": "https://x.com/UFConParamount/status/2131901270055436703",
+      "by": "@UFConParamount",
+      "kind": "finish",
+      "note": "Montague Tech Sub (kimura) · R2 2:20"
+    },
+    {
+      "fight": "Jacqueline Cavalcanti vs Michelle Montague",
+      "url": "https://x.com/UFConParamount/status/2131902368526528886",
+      "by": "@UFConParamount",
+      "kind": "moment",
+      "note": "Montague's finish, replayed"
+    },
+    {
+      "fight": "Nilson Rojas vs Roque Conceicao",
+      "url": "https://x.com/UFCNews/status/2131898637416624308",
+      "by": "@UFCNews",
+      "kind": "moment",
+      "note": "Conceicao's post-fight message"
+    },
+    {
+      "fight": "Junior Tafa vs Quentin Pasley",
+      "url": "https://x.com/UFCNews/status/2131906595944808904",
+      "by": "@UFCNews",
+      "kind": "result",
+      "note": "Tafa by TKO (punches) · R1 3:54",
+      "method": "KO/TKO (punches)"
+    },
+    {
+      "fight": "Junior Tafa vs Quentin Pasley",
+      "url": "https://x.com/UFConParamount/status/2131906360501571890",
+      "by": "@UFConParamount",
+      "kind": "finish",
+      "note": "Tafa KO/TKO (punches) · R1 3:54"
+    },
+    {
+      "fight": "Angela Hill vs Shanelle Dyer",
+      "url": "https://x.com/UFCNews/status/2131904229212401870",
+      "by": "@UFCNews",
+      "kind": "moment",
+      "note": "Hill's post-fight interview"
+    },
+    {
+      "fight": "Junior Tafa vs Quentin Pasley",
+      "url": "https://x.com/UFConParamount/status/2131908921485091227",
+      "by": "@UFConParamount",
+      "kind": "moment",
+      "note": "Tafa knockout, another angle"
+    },
+    {
+      "fight": "Junior Tafa vs Quentin Pasley",
+      "url": "https://x.com/UFConParamount/status/2131907649474109489",
+      "by": "@UFConParamount",
+      "kind": "moment",
+      "note": "Tafa's post-fight interview"
+    },
+    {
+      "fight": "Chris Gutierrez vs Cody Haddon",
+      "url": "https://x.com/UFCNews/status/2131914607023571279",
+      "by": "@UFCNews",
+      "kind": "result",
+      "note": "Haddon by submission (rear-naked choke) · R2 1:36",
+      "method": "Submission (rear-naked choke)"
+    },
+    {
+      "fight": "Chris Gutierrez vs Cody Haddon",
+      "url": "https://x.com/UFConParamount/status/2131913794284658994",
+      "by": "@UFConParamount",
+      "kind": "finish",
+      "note": "Haddon Sub (rear-naked choke) · R2 1:36"
+    },
+    {
+      "fight": "Jacqueline Cavalcanti vs Michelle Montague",
+      "url": "https://x.com/UFCNews/status/2131912837031497925",
+      "by": "@UFCNews",
+      "kind": "moment",
+      "note": "Montague's post-fight interview"
     }
   ]
 }

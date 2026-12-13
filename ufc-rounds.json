@@ -1,7 +1,7 @@
 {
  "date": "20261212",
  "source": "ESPN live (end-of-round totals, recorded by tools/ufc_live_rounds.py)",
- "updated": "Dec 12 06:37:53 PM ET",
+ "updated": "Dec 12 07:47:13 PM ET",
  "fights": {
   "Nilson Rojas": {
    "1": {
@@ -222,6 +222,132 @@
      "tdatt": 0,
      "sub": 0,
      "ctrl": 0
+    }
+   }
+  },
+  "Jacqueline Cavalcanti": {
+   "1": {
+    "a": {
+     "sig": 24.0,
+     "sigatt": 81.0,
+     "tot": 24.0,
+     "head": 12.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0
+    },
+    "b": {
+     "sig": 8.0,
+     "sigatt": 42.0,
+     "tot": 8.0,
+     "head": 8.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0
+    }
+   },
+   "2": {
+    "a": {
+     "sig": 13.0,
+     "sigatt": 32.0,
+     "tot": 13.0,
+     "head": 10.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0
+    },
+    "b": {
+     "sig": 8.0,
+     "sigatt": 26.0,
+     "tot": 8.0,
+     "head": 8.0,
+     "kd": 0,
+     "td": 1.0,
+     "tdatt": 1.0,
+     "sub": 1.0,
+     "ctrl": 0.7
+    }
+   }
+  },
+  "Junior Tafa": {
+   "1": {
+    "a": {
+     "sig": 13.0,
+     "sigatt": 28.0,
+     "tot": 14.0,
+     "head": 9.0,
+     "kd": 1.0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0.05
+    },
+    "b": {
+     "sig": 21.0,
+     "sigatt": 36.0,
+     "tot": 22.0,
+     "head": 5.0,
+     "kd": 0,
+     "td": 2.0,
+     "tdatt": 3.0,
+     "sub": 0,
+     "ctrl": 0.7
+    }
+   }
+  },
+  "Chris Gutierrez": {
+   "1": {
+    "a": {
+     "sig": 7.0,
+     "sigatt": 21.0,
+     "tot": 9.0,
+     "head": 3.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 1.0,
+     "ctrl": 0
+    },
+    "b": {
+     "sig": 7.0,
+     "sigatt": 17.0,
+     "tot": 22.0,
+     "head": 5.0,
+     "kd": 0,
+     "td": 3.0,
+     "tdatt": 4.0,
+     "sub": 0,
+     "ctrl": 3.7
+    }
+   },
+   "2": {
+    "a": {
+     "sig": 3.0,
+     "sigatt": 6.0,
+     "tot": 4.0,
+     "head": 0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0
+    },
+    "b": {
+     "sig": 5.0,
+     "sigatt": 7.0,
+     "tot": 38.0,
+     "head": 3.0,
+     "kd": 0,
+     "td": 1.0,
+     "tdatt": 1.0,
+     "sub": 1.0,
+     "ctrl": 0.8
     }
    }
   }
@@ -476,6 +602,183 @@
     }
    }
   },
-  "Jacqueline Cavalcanti": {}
+  "Jacqueline Cavalcanti": {
+   "1": {
+    "a": {
+     "sig": 23.0,
+     "sigatt": 89.0,
+     "tot": 23.0,
+     "head": 14.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0.0
+    },
+    "b": {
+     "sig": 8.0,
+     "sigatt": 53.0,
+     "tot": 8.0,
+     "head": 8.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0.0
+    }
+   },
+   "2": {
+    "a": {
+     "sig": 35.0,
+     "sigatt": 124.0,
+     "tot": 35.0,
+     "head": 25.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0.0
+    },
+    "b": {
+     "sig": 17.0,
+     "sigatt": 85.0,
+     "tot": 17.0,
+     "head": 17.0,
+     "kd": 0,
+     "td": 1.0,
+     "tdatt": 1.0,
+     "sub": 1.0,
+     "ctrl": 0.67
+    }
+   },
+   "_final_at": 1797119598.7348342,
+   "_final": {
+    "a": {
+     "sig": 37.0,
+     "sigatt": 113.0,
+     "tot": 37.0,
+     "head": 22.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0.0
+    },
+    "b": {
+     "sig": 16.0,
+     "sigatt": 68.0,
+     "tot": 16.0,
+     "head": 16.0,
+     "kd": 0,
+     "td": 1.0,
+     "tdatt": 1.0,
+     "sub": 1.0,
+     "ctrl": 0.7
+    }
+   }
+  },
+  "Junior Tafa": {
+   "1": {
+    "a": {
+     "sig": 10.0,
+     "sigatt": 20.0,
+     "tot": 10.0,
+     "head": 7.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0.0
+    },
+    "b": {
+     "sig": 11.0,
+     "sigatt": 32.0,
+     "tot": 12.0,
+     "head": 0,
+     "kd": 0,
+     "td": 2.0,
+     "tdatt": 3.0,
+     "sub": 0,
+     "ctrl": 0.7
+    }
+   },
+   "_final_at": 1797120968.42808,
+   "_final": {
+    "a": {
+     "sig": 13.0,
+     "sigatt": 28.0,
+     "tot": 14.0,
+     "head": 9.0,
+     "kd": 1.0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0.05
+    },
+    "b": {
+     "sig": 21.0,
+     "sigatt": 36.0,
+     "tot": 22.0,
+     "head": 5.0,
+     "kd": 0,
+     "td": 2.0,
+     "tdatt": 3.0,
+     "sub": 0,
+     "ctrl": 0.7
+    }
+   }
+  },
+  "Chris Gutierrez": {
+   "1": {
+    "a": {
+     "sig": 7.0,
+     "sigatt": 21.0,
+     "tot": 9.0,
+     "head": 3.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 1.0,
+     "ctrl": 0.0
+    },
+    "b": {
+     "sig": 7.0,
+     "sigatt": 17.0,
+     "tot": 22.0,
+     "head": 5.0,
+     "kd": 0,
+     "td": 3.0,
+     "tdatt": 4.0,
+     "sub": 0,
+     "ctrl": 3.7
+    }
+   },
+   "2": {
+    "a": {
+     "sig": 10.0,
+     "sigatt": 27.0,
+     "tot": 13.0,
+     "head": 2.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 1.0,
+     "ctrl": 0.0
+    },
+    "b": {
+     "sig": 12.0,
+     "sigatt": 24.0,
+     "tot": 60.0,
+     "head": 8.0,
+     "kd": 0,
+     "td": 4.0,
+     "tdatt": 5.0,
+     "sub": 1.0,
+     "ctrl": 4.5
+    }
+   },
+   "_final_at": 1797122833.432107
+  },
+  "Chase Hooper": {}
  }
 }
