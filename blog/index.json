@@ -2,6 +2,81 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-13-ncaab-preview",
+   "title": "College hoops Sunday: one total fits the rule",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "preview",
+   "date": "2026-12-13",
+   "published": "2026-12-13T17:21:51Z",
+   "summary": "One total fits the rule today (Texas State @ North Texas over), several gaps already moved, and AAtrain has no CBB bets on the slate.",
+   "games": [
+    "Texas State @ North Texas",
+    "Coppin State @ West Virginia",
+    "NC Central @ Iowa State",
+    "Western Carolina @ Virginia",
+    "Pepperdine @ Sacramento State",
+    "Eastern Washington @ Portland",
+    "USC @ Texas Tech",
+    "Northeastern @ Vermont",
+    "Western Illinois @ Iowa"
+   ],
+   "aatrain_bets": []
+  },
+  {
+   "slug": "2026-12-13-ncaab-recap",
+   "title": "CBB recap: a split in Saturday's 1:00 window",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "recap",
+   "date": "2026-12-13",
+   "published": "2026-12-13T17:21:51Z",
+   "summary": "Wagner +1.5 won and beat the close by 3 points, New Hampshire +2.5 lost to a hot-shooting Dartmouth; the card sits at 12-9, +2.1u.",
+   "games": [
+    "Dartmouth @ New Hampshire",
+    "UMBC @ Wagner"
+   ],
+   "aatrain_bets": [
+    "New Hampshire +2.5 -110",
+    "Wagner +1.5 -110"
+   ]
+  },
+  {
+   "slug": "2026-12-13-ncaaf-recap",
+   "title": "Army-Navy recap: the Over cashed, Navy didn't",
+   "writer": "penny",
+   "sport": "ncaaf",
+   "kind": "recap",
+   "date": "2026-12-13",
+   "published": "2026-12-13T17:21:51Z",
+   "summary": "Army beat Navy 27-24 on a late forced fumble, so the Over 36.5 won and Navy ML lost for -0.22u on the game.",
+   "games": [
+    "Navy @ Army"
+   ],
+   "aatrain_bets": [
+    "Navy ML -122",
+    "Navy/Army Over 36.5 -117"
+   ]
+  },
+  {
+   "slug": "2026-12-13-ufc-recap",
+   "title": "UFC 335 recap: right fighters, wrong finishes",
+   "writer": "rex",
+   "sport": "ufc",
+   "kind": "recap",
+   "date": "2026-12-13",
+   "published": "2026-12-13T17:21:51Z",
+   "summary": "Four of AAtrain's five fighters won, but only the 3-leg parlay cashed: Montague won by submission, not decision, and Tafa knocked out Pasley; +0.04u on the night.",
+   "games": [
+    "UFC 335: Oliveira vs. Lopes"
+   ],
+   "aatrain_bets": [
+    "Michelle Montague by decision +239",
+    "4-leg ML parlay (Pasley, Haddon, Ewing, Pinas) +182",
+    "3-leg ML parlay (Haddon, Ewing, Pinas) +105"
+   ]
+  },
+  {
    "slug": "2026-12-12-ufc-preview-fight-by-fight",
    "title": "UFC 335 fight by fight: how every bout likely plays out",
    "writer": "rex",
