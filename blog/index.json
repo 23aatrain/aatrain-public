@@ -2,6 +2,83 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-13-nfl-bet-colts-plus-3",
+   "title": "Colts +3 -118 at Philadelphia: the bet, broken down",
+   "writer": "vic",
+   "sport": "nfl",
+   "kind": "bet",
+   "date": "2026-12-13",
+   "published": "2026-12-13T18:07:28Z",
+   "summary": "The team model has the Colts by 1.1 against an Eagles team missing three corners, but at -118 Vic calls the edge small.",
+   "games": [
+    "IND @ PHI"
+   ],
+   "aatrain_bets": [
+    "IND +3 -118"
+   ],
+   "requests": [
+    "nfl-72cbs7"
+   ]
+  },
+  {
+   "slug": "2026-12-13-nfl-bet-teaser-cin-tb",
+   "title": "Bengals +8.5 and Buccaneers +8.5 teaser parlay -120: the bet, broken down",
+   "writer": "vic",
+   "sport": "nfl",
+   "kind": "bet",
+   "date": "2026-12-13",
+   "published": "2026-12-13T18:07:28Z",
+   "summary": "Two +2.5 underdogs teased through the 3 and the 7, a shape the site's teaser check has at 77% a leg since 2021.",
+   "games": [
+    "KC @ CIN",
+    "TB @ BAL"
+   ],
+   "aatrain_bets": [
+    "2-leg parlay: CIN +8.5 + TB +8.5 -120"
+   ],
+   "requests": [
+    "nfl-hp2xim"
+   ]
+  },
+  {
+   "slug": "2026-12-13-nfl-bet-waddle-under",
+   "title": "Jaylen Waddle Under 39.5 Receiving Yards -126: the bet, broken down",
+   "writer": "vic",
+   "sport": "nfl",
+   "kind": "bet",
+   "date": "2026-12-13",
+   "published": "2026-12-13T18:07:28Z",
+   "summary": "The model projects Waddle for 36.7 yards as Pat Bryant and RJ Harvey eat into his targets, though he has cleared this line three straight weeks.",
+   "games": [
+    "DEN @ NYJ"
+   ],
+   "aatrain_bets": [
+    "Jaylen Waddle Under 39.5 Receiving Yards -126"
+   ],
+   "requests": [
+    "nfl-jrhccj"
+   ]
+  },
+  {
+   "slug": "2026-12-13-nfl-bet-pollard-under",
+   "title": "Tony Pollard Under 65.5 Rushing Yards -107: the bet, broken down",
+   "writer": "vic",
+   "sport": "nfl",
+   "kind": "bet",
+   "date": "2026-12-13",
+   "published": "2026-12-13T18:07:28Z",
+   "summary": "The model gives the under 59.4% on game script as 9.5-point underdogs, even with Pollard's projection above the line and his recent form hot.",
+   "games": [
+    "TEN @ DET"
+   ],
+   "aatrain_bets": [
+    "Tony Pollard Under 65.5 Rushing Yards -107"
+   ],
+   "requests": [
+    "nfl-ot5r9l"
+   ]
+  },
+  {
    "slug": "2026-12-13-ncaab-preview",
    "title": "College hoops Sunday: one total fits the rule",
    "writer": "tess",
