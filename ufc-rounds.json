@@ -1,7 +1,7 @@
 {
  "date": "20261212",
  "source": "ESPN live (end-of-round totals, recorded by tools/ufc_live_rounds.py)",
- "updated": "Dec 12 07:47:13 PM ET",
+ "updated": "Dec 12 09:33:19 PM ET",
  "fights": {
   "Nilson Rojas": {
    "1": {
@@ -348,6 +348,156 @@
      "tdatt": 1.0,
      "sub": 1.0,
      "ctrl": 0.8
+    }
+   }
+  },
+  "Chase Hooper": {
+   "1": {
+    "a": {
+     "sig": 18.0,
+     "sigatt": 36.0,
+     "tot": 22.0,
+     "head": 13.0,
+     "kd": 0,
+     "td": 1.0,
+     "tdatt": 4.0,
+     "sub": 0,
+     "ctrl": 1.13
+    },
+    "b": {
+     "sig": 12.0,
+     "sigatt": 29.0,
+     "tot": 17.0,
+     "head": 5.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0.5
+    }
+   },
+   "2": {
+    "a": {
+     "sig": 5.0,
+     "sigatt": 6.0,
+     "tot": 11.0,
+     "head": 0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0
+    },
+    "b": {
+     "sig": 3.0,
+     "sigatt": 1.0,
+     "tot": 3.0,
+     "head": 0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0
+    }
+   }
+  },
+  "Ethyn Ewing": {
+   "1": {
+    "a": {
+     "sig": 26.0,
+     "sigatt": 63.0,
+     "tot": 26.0,
+     "head": 19.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0
+    },
+    "b": {
+     "sig": 34.0,
+     "sigatt": 89.0,
+     "tot": 34.0,
+     "head": 19.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 2.0,
+     "sub": 0,
+     "ctrl": 0
+    }
+   },
+   "2": {
+    "a": {
+     "sig": 45.0,
+     "sigatt": 102.0,
+     "tot": 45.0,
+     "head": 38.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0
+    },
+    "b": {
+     "sig": 31.0,
+     "sigatt": 87.0,
+     "tot": 31.0,
+     "head": 20.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 1.0,
+     "sub": 0,
+     "ctrl": 0.1
+    }
+   },
+   "3": {
+    "a": {
+     "sig": 58.0,
+     "sigatt": 89.0,
+     "tot": 63.0,
+     "head": 37.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0.12
+    },
+    "b": {
+     "sig": 17.0,
+     "sigatt": 76.0,
+     "tot": 17.0,
+     "head": 14.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 4.0,
+     "sub": 0,
+     "ctrl": 0.07
+    }
+   }
+  },
+  "Chris Ewert": {
+   "1": {
+    "a": {
+     "sig": 19.0,
+     "sigatt": 45.0,
+     "tot": 19.0,
+     "head": 10.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0
+    },
+    "b": {
+     "sig": 27.0,
+     "sigatt": 40.0,
+     "tot": 27.0,
+     "head": 14.0,
+     "kd": 1.0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0.03
     }
    }
   }
@@ -779,6 +929,183 @@
    },
    "_final_at": 1797122833.432107
   },
-  "Chase Hooper": {}
+  "Chase Hooper": {
+   "1": {
+    "a": {
+     "sig": 18.0,
+     "sigatt": 36.0,
+     "tot": 22.0,
+     "head": 13.0,
+     "kd": 0,
+     "td": 1.0,
+     "tdatt": 4.0,
+     "sub": 0,
+     "ctrl": 1.13
+    },
+    "b": {
+     "sig": 12.0,
+     "sigatt": 29.0,
+     "tot": 17.0,
+     "head": 5.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0.5
+    }
+   },
+   "2": {
+    "a": {
+     "sig": 23.0,
+     "sigatt": 42.0,
+     "tot": 33.0,
+     "head": 13.0,
+     "kd": 0,
+     "td": 1.0,
+     "tdatt": 4.0,
+     "sub": 0,
+     "ctrl": 1.13
+    },
+    "b": {
+     "sig": 15.0,
+     "sigatt": 30.0,
+     "tot": 20.0,
+     "head": 5.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0.5
+    }
+   },
+   "_final_at": 1797125594.9118376
+  },
+  "Ethyn Ewing": {
+   "1": {
+    "a": {
+     "sig": 26.0,
+     "sigatt": 63.0,
+     "tot": 26.0,
+     "head": 19.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0.0
+    },
+    "b": {
+     "sig": 34.0,
+     "sigatt": 89.0,
+     "tot": 34.0,
+     "head": 19.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 2.0,
+     "sub": 0,
+     "ctrl": 0.0
+    }
+   },
+   "2": {
+    "a": {
+     "sig": 71.0,
+     "sigatt": 165.0,
+     "tot": 71.0,
+     "head": 57.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0.0
+    },
+    "b": {
+     "sig": 65.0,
+     "sigatt": 176.0,
+     "tot": 65.0,
+     "head": 39.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 3.0,
+     "sub": 0,
+     "ctrl": 0.1
+    }
+   },
+   "3": {
+    "a": {
+     "sig": 129.0,
+     "sigatt": 254.0,
+     "tot": 134.0,
+     "head": 94.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0.12
+    },
+    "b": {
+     "sig": 82.0,
+     "sigatt": 252.0,
+     "tot": 82.0,
+     "head": 53.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 7.0,
+     "sub": 0,
+     "ctrl": 0.17
+    }
+   },
+   "_final_at": 1797127245.5524404
+  },
+  "Chris Ewert": {
+   "1": {
+    "a": {
+     "sig": 22.0,
+     "sigatt": 51.0,
+     "tot": 22.0,
+     "head": 11.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0.0
+    },
+    "b": {
+     "sig": 33.0,
+     "sigatt": 47.0,
+     "tot": 33.0,
+     "head": 16.0,
+     "kd": 1.0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0.03
+    }
+   },
+   "_final_at": 1797129157.7625363,
+   "_final": {
+    "a": {
+     "sig": 19.0,
+     "sigatt": 45.0,
+     "tot": 19.0,
+     "head": 10.0,
+     "kd": 0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0.0
+    },
+    "b": {
+     "sig": 27.0,
+     "sigatt": 40.0,
+     "tot": 27.0,
+     "head": 14.0,
+     "kd": 1.0,
+     "td": 0,
+     "tdatt": 0,
+     "sub": 0,
+     "ctrl": 0.03
+    }
+   }
+  },
+  "King Green": {}
  }
 }
