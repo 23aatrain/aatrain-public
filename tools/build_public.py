@@ -10,9 +10,9 @@ to the main site carry over. A change that no longer matches the main site's cod
 import glob, json, os, re, shutil, sys, unicodedata
 
 SRC, OUT = sys.argv[1], sys.argv[2]
-SKIP_TOP = {'.git', '.github', 'tools', 'README.md', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'maker.html', 'golf-data', 'golfers',   # golf data and photos load live from the main site (public.js)
+SKIP_TOP = {'.git', 'x', '.github', 'tools', 'README.md', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'maker.html', 'golf-data', 'golfers',   # golf data and photos load live from the main site (public.js)
             'experts.json', 'experts.js', 'blog-requests', 'blog-it.js', 'blog-drafts', 'blog-editor.html'}
-OWN = {'public.js', 'public-names.js', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'tools', '.github', '.git', 'README.md', '.nojekyll'}   # this repo's own files
+OWN = {'x', 'public.js', 'public-names.js', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'tools', '.github', '.git', 'README.md', '.nojekyll'}   # this repo's own files
 SKIP_FILES = ['nfl-data/expert_props_log.csv']
 SITE = 'https://aatrainsports.aatrain.workers.dev/'
 

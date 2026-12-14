@@ -12,3 +12,5 @@ The public version of [AAtrain Sports](https://23aatrain.github.io/prop-card/): 
 - `tools/build_public.py` copies prop-card's pages and applies the public changes, and writes `public-names.js`
   (analyst names to hide). `.github/workflows/sync.yml` runs it every 3 hours.
 - Not copied: prop-card's workflows and scripts and the Maker Lab. The golf live tracker (`golf-live.html`) is copied; its data and photos load live from prop-card.
+- `x/` + `worker/x.js` + `.github/workflows/x-drafts.yml`: AAtrain Sports on X (daily drafts approved in Discord, then posted
+  from the review page). See `x/README.md`.

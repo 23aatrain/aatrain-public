@@ -1,0 +1,54 @@
+# AAtrain Sports on X: how the daily posts work
+
+Set up Dec 14 2026. Aidan asked for an AAtrain Sports X (Twitter) account with a daily post and a short write-up, approved in
+Discord before anything goes out. Two drafts a day:
+
+- **Morning recap** (scheduled run about 9:30 AM ET): yesterday's results for AAtrain's bets plus a teaser for the newest blog post.
+- **Late-afternoon play** (scheduled run about 4:20 PM ET): AAtrain's play of the day with a short write-up on why.
+
+## Flow
+
+1. A scheduled Claude run writes a draft and adds it to the top of `x/queue.json`, then pushes to `main`.
+2. `.github/workflows/x-drafts.yml` sends the draft to Aidan's Discord X drafts channel with a signed review link (36 hours).
+3. The review page (`/x/review` on the site, code in `worker/x.js`) shows the draft in editable boxes with a character count.
+   Nothing posts until he presses **Post to X**. Ignoring the message skips that day's post.
+4. The worker posts the first box as the post and each later box as a reply under it (the write-up thread).
+
+Secrets (never in this repo): GitHub `DISCORD_X_WEBHOOK`, `X_APPROVE_KEY`; Cloudflare worker `X_APPROVE_KEY` (same value),
+`X_API_KEY`, `X_API_SECRET`, `X_ACCESS_TOKEN`, `X_ACCESS_SECRET` (the X app's OAuth 1.0a keys with Read and Write).
+X bills about $0.015 per post and $0.20 per post with a link, so links stay out of posts (the site is in the bio).
+
+## `x/queue.json`
+
+`{"note": ..., "drafts": [...]}`, newest first, keep the 30 newest. Each draft:
+
+```
+{"id": "2026-12-15-am" | "2026-12-15-pm", "kind": "recap" | "play", "title": "short label for Discord",
+ "created": ISO UTC, "posts": ["main post", "reply 1 (write-up)", "reply 2 (optional)"], "bets": ["Howard ML +111", ...]}
+```
+
+Never change or remove a draft that is already in the file (Aidan may be reviewing it). A rerun on the same day uses the id
+with `-2` added. If there is nothing worth posting (no graded bets yesterday and no blog post; no bet on today's card), add no
+draft.
+
+## Writing rules
+
+- **Every post at most 270 characters** by X's count (links 23, emoji 2). Check with a script before saving. 2 or 3 posts per
+  draft: the main post plus one or two write-up replies.
+- **Units only, never dollars.** The feeds' `note` columns can carry dollar amounts ("To win $47.74 on $20"): never use them.
+- **Only AAtrain's real bets**, exactly as on his card (team or player and team, line, odds, book optional). Never invent a bet,
+  never tout a bet that isn't on his card, and only bets his card already lists (he only bets what the model calls +EV).
+- **Honest results.** Report losses and losing records plainly, with the real numbers from the feeds (record and units). No
+  "lock", "guaranteed", "free money", "can't lose", no hype about returns.
+- **No analyst or tout names** (the public site keeps analysts anonymous). Model reasoning is fine.
+- Voice: confident, plain, a bit of personality, like a sharp friend. 1-2 emoji at most, 2-3 hashtags at most (e.g. #CBB
+  #GamblingX). No links in the posts. Player bets name the player and his team.
+- End the last post of a play draft with a short responsible line when it fits: "21+. Bet what you can afford."
+- Write it in your own words; never paste a blog paragraph.
+
+## Data
+
+- Bets and records (no dollar columns): `https://raw.githubusercontent.com/23aatrain/prop-card/bet-feeds-data/<file>?t=<unix>`
+  (nfl.csv, cfb.csv, cbb.csv, ufc.csv; check `status.json` first). Record columns (`rec_w`, `rec_l`, `rec_p`, `rec_units`)
+  are on the first data row of each file. The site's home page track record is at https://aatrainsports.aatrain.workers.dev/.
+- Blog posts: `blog/index.json` in this repo (newest first; `summary`, `aatrain_bets`, `writer`); post text in `blog/posts/`.

@@ -1,0 +1,52 @@
+name: X drafts to Discord
+# AAtrain Sports on X (Dec 14 2026): when a scheduled run adds a draft to x/queue.json, send it to Aidan's Discord X drafts
+# channel with a signed link to the review page (https://aatrainsports.aatrain.workers.dev/x/review). Nothing posts from here.
+# Secrets: DISCORD_X_WEBHOOK (the channel's webhook URL) and X_APPROVE_KEY (same value as the Cloudflare worker secret).
+on:
+  push:
+    branches: [main]
+    paths: ['x/queue.json']
+  workflow_dispatch:
+    inputs:
+      id:
+        description: 'Draft id to send again (blank = only new drafts)'
+        required: false
+permissions:
+  contents: read
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Send new drafts to Discord
+        env:
+          DISCORD_X_WEBHOOK: ${{ secrets.DISCORD_X_WEBHOOK }}
+          X_APPROVE_KEY: ${{ secrets.X_APPROVE_KEY }}
+          ONLY_ID: ${{ github.event.inputs.id }}
+        run: |
+          git show HEAD~1:x/queue.json > /tmp/old.json 2>/dev/null || echo '{"drafts":[]}' > /tmp/old.json
+          python3 - <<'PY'
+          import json, os, hmac, hashlib, time, urllib.request, urllib.parse
+          hook, key, only = os.environ.get('DISCORD_X_WEBHOOK'), os.environ.get('X_APPROVE_KEY'), os.environ.get('ONLY_ID', '').strip()
+          if not hook or not key:
+              print('DISCORD_X_WEBHOOK or X_APPROVE_KEY secret is not set; nothing sent'); raise SystemExit(0)
+          new = json.load(open('x/queue.json')).get('drafts', [])
+          old = {d.get('id') for d in json.load(open('/tmp/old.json')).get('drafts', [])}
+          todo = [d for d in new if d.get('id') == only] if only else [d for d in new if d.get('id') not in old]
+          for d in reversed(todo):
+              exp = str(int(time.time()) + 36 * 3600)
+              sig = hmac.new(key.encode(), (d['id'] + '|' + exp).encode(), hashlib.sha256).hexdigest()[:32]
+              link = 'https://aatrainsports.aatrain.workers.dev/x/review?' + urllib.parse.urlencode({'id': d['id'], 'exp': exp, 'sig': sig})
+              posts = d.get('posts', [])
+              body = '\n'.join('> ' + l for l in posts[0].splitlines()) if posts else ''
+              extra = f"\n*+ {len(posts) - 1} repl{'y' if len(posts) == 2 else 'ies'} (write-up) on the review page*" if len(posts) > 1 else ''
+              msg = f"**New X draft: {d.get('title', d['id'])}**\n{body}{extra}\n\nReview, edit and post: <{link}>\n(Ignore it to skip. Link works for 36 hours.)"
+              req = urllib.request.Request(hook, data=json.dumps({'content': msg[:1990], 'allowed_mentions': {'parse': []}}).encode(),
+                                           headers={'Content-Type': 'application/json', 'User-Agent': 'aatrain-x-drafts'})
+              urllib.request.urlopen(req, timeout=20).read()
+              print('sent', d['id'])
+          if not todo: print('no new drafts')
+          PY
