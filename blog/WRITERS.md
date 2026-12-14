@@ -91,6 +91,15 @@ AAtrain's bets are the ones in the sport's bet feed (the sheet the sport's bet c
   (injuries / QB out / opt-outs / weather / projected score), then a verdict.
 - **Recap** (the morning after AAtrain had graded bets): AAtrain's bets that settled, each with result and units,
   the updated record in units, and one honest line on what the model got right or wrong. No excuses, no gloating.
+- **UFC fight-by-fight recap** (Dec 14 2026, Aidan: always, after every UFC card): the morning after a card, alongside the
+  UFC recap, Rex also posts `<date>-ufc-recap-fight-by-fight`, kind "recap", titled "<event> fight by fight: every result,
+  every highlight". Match `blog/posts/2026-12-14-ufc-recap-fight-by-fight.md`: AAtrain's bets with results first, then the
+  main event, co-main, "## Main card", "## Prelims", "## Early prelims", each fight with both fighters' photos, the official
+  result (method, round, time, scorecards), what happened from the official per-round stats (`ufc-rounds.json`) and research,
+  the model's pre-fight number (from the fight-by-fight preview / Edge Sheet) and whether it was right, its label
+  (AAtrain's bet / parlay leg / model lean / pass), one to three official X highlight posts (see "X highlight posts"), and a
+  Sources line; end with "## Bottom line" (how the model's favorites and leans did, AAtrain's night in units). The UFC recap
+  itself also gets X posts for AAtrain's fights and the main event.
 - **Edges** (weekly, Thursday): "The week's edges", writer "desk", one section per sport in season, each in that
   sport's writer's voice: the biggest model gaps on the coming slate and AAtrain's open plays.
 
