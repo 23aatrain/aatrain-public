@@ -43,7 +43,7 @@ draft.
 - **No analyst or tout names** (the public site keeps analysts anonymous). Model reasoning is fine.
 - Voice: confident, plain, a bit of personality, like a sharp friend. 1-2 emoji at most, 2-3 hashtags at most (e.g. #CBB
   #GamblingX). No links in the posts. Player bets name the player and his team.
-- End the last post of a play draft with a short responsible line when it fits: "21+. Bet what you can afford."
+- No "21+" or "bet what you can afford" line (Aidan, Dec 14 2026: not needed).
 - Write it in your own words; never paste a blog paragraph.
 
 ## Data
