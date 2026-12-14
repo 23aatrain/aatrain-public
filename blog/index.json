@@ -2,6 +2,25 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-14-ncaab-bet-howard",
+   "title": "Howard ML +111 vs Towson: the bet, broken down",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "bet",
+   "date": "2026-12-14",
+   "published": "2026-12-14T22:10:14Z",
+   "summary": "The model makes Howard a 2.5-point home favorite over Towson, so Tess breaks down AAtrain's Howard moneyline at plus money and what could go wrong.",
+   "games": [
+    "Towson @ Howard"
+   ],
+   "aatrain_bets": [
+    "Howard ML +111"
+   ],
+   "requests": [
+    "ncaab-1mtv9yq"
+   ]
+  },
+  {
    "slug": "2026-12-14-ufc-recap-fight-by-fight",
    "title": "UFC 335 fight by fight: every result, every highlight",
    "writer": "rex",
