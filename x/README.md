@@ -10,9 +10,11 @@ Discord before anything goes out. Two drafts a day:
 
 1. A scheduled Claude run writes a draft and adds it to the top of `x/queue.json`, then pushes to `main`.
 2. `.github/workflows/x-drafts.yml` sends the draft to Aidan's Discord X drafts channel with a signed review link (36 hours).
-3. The review page (`/x/review` on the site, code in `worker/x.js`) shows the draft in editable boxes with a character count.
-   Nothing posts until he presses **Post to X**. Ignoring the message skips that day's post.
-4. The worker posts the first box as the post and each later box as a reply under it (the write-up thread).
+3. The drafting run also sends Aidan a push notification with the draft and stops. **Nothing posts until he replies in that run's
+   chat** ("post", or edits then "post"). Ignoring it skips that day's post.
+4. On his reply, the run posts it in his own Chrome with Claude in Chrome (he is signed in to X there): the first post, then each
+   later post as a reply under it (the write-up thread). Since Dec 14 2026 Aidan chose browser posting over the X API; the
+   API posting code in `worker/x.js` (`/x/post`) is unused and the review page is only a preview.
 
 Secrets (never in this repo): GitHub `DISCORD_X_WEBHOOK`, `X_APPROVE_KEY`; Cloudflare worker `X_APPROVE_KEY` (same value),
 `X_API_KEY`, `X_API_SECRET`, `X_ACCESS_TOKEN`, `X_ACCESS_SECRET` (the X app's OAuth 1.0a keys with Read and Write).

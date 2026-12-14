@@ -43,7 +43,7 @@ jobs:
               posts = d.get('posts', [])
               body = '\n'.join('> ' + l for l in posts[0].splitlines()) if posts else ''
               extra = f"\n*+ {len(posts) - 1} repl{'y' if len(posts) == 2 else 'ies'} (write-up) on the review page*" if len(posts) > 1 else ''
-              msg = f"**New X draft: {d.get('title', d['id'])}**\n{body}{extra}\n\nReview, edit and post: <{link}>\n(Ignore it to skip. Link works for 36 hours.)"
+              msg = f"**New X draft: {d.get('title', d['id'])}**\n{body}{extra}\n\nTo post: open the Claude push notification for this draft and reply \"post\" (or your edits); Claude posts it in your Chrome. Ignore it to skip.\nPreview: <{link}>"
               req = urllib.request.Request(hook, data=json.dumps({'content': msg[:1990], 'allowed_mentions': {'parse': []}}).encode(),
                                            headers={'Content-Type': 'application/json', 'User-Agent': 'aatrain-x-drafts'})
               urllib.request.urlopen(req, timeout=20).read()
