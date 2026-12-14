@@ -2,6 +2,57 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-14-nfl-recap",
+   "title": "Sunday recap: Colts and the teaser cash, two receivers don't",
+   "writer": "vic",
+   "sport": "nfl",
+   "kind": "recap",
+   "date": "2026-12-14",
+   "published": "2026-12-14T17:22:33Z",
+   "summary": "AAtrain went 3-2 for +1.31u on Sunday: Colts +3 and the CIN/TB teaser won, Pollard's under hit, and Waddle and Likely cleared their receiving unders.",
+   "games": [
+    "IND @ PHI",
+    "KC @ CIN",
+    "TB @ BAL",
+    "TEN @ DET",
+    "DEN @ NYJ",
+    "NYG @ SEA"
+   ],
+   "aatrain_bets": [
+    "IND +3 -118",
+    "2-leg parlay: CIN +8.5 + TB +8.5 -120",
+    "Tony Pollard Under 65.5 Rushing Yards -107",
+    "Jaylen Waddle Under 39.5 Receiving Yards -126",
+    "Isaiah Likely Under 45.5 Receiving Yards -113"
+   ]
+  },
+  {
+   "slug": "2026-12-14-ncaab-preview",
+   "title": "Monday hoops: Oregon State ML leads a short board",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "preview",
+   "date": "2026-12-14",
+   "published": "2026-12-14T17:22:33Z",
+   "summary": "AAtrain's Oregon State ML +115 already beats the current price, and Denver @ Utah Tech is the one total that fits the rule as a model lean.",
+   "games": [
+    "Queens University @ Sacred Heart",
+    "Towson @ Howard",
+    "Northwestern State @ UT Martin",
+    "Stetson @ Cincinnati",
+    "Charleston @ Belmont",
+    "Winthrop @ Wyoming",
+    "Denver @ Utah Tech",
+    "Santa Clara @ McNeese",
+    "California Baptist @ UC Davis",
+    "Arizona State @ Oregon State",
+    "Northern Colorado @ Stanford"
+   ],
+   "aatrain_bets": [
+    "Oregon State ML +115"
+   ]
+  },
+  {
    "slug": "2026-12-13-nfl-bet-colts-plus-3",
    "title": "Colts +3 -118 at Philadelphia: the bet, broken down",
    "writer": "vic",
