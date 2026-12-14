@@ -72,7 +72,9 @@ article.post a{color:var(--accent)}
 .imgrow .mdimg{margin:0}
 .imgrow .mdimg.lg{height:52px;max-width:96px}
 .imgrow .mdimg.ph{width:104px;height:104px}
-.mdimg.ph.ft{object-position:50% 0;object-view-box:inset(1% 12% 66% 12%)}
+.mdimg.ph.ft{border-radius:10px;object-position:50% 0;object-view-box:inset(0% 0% 70% 0%)}   /* UFC fighter photos: square head-and-shoulders crop (Dec 14 2026, Aidan) */
+.xpost{margin:14px 0;max-width:550px}
+.xpost blockquote.twitter-tweet{margin:0;padding:10px 14px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;color:var(--muted)}
 .mybet .mdimg.ph{width:64px;height:64px;float:left;margin:3px 10px 0 0}
 .mybet::after{content:"";display:block;clear:both}
 .mybet .mdimg.lg{height:30px}
@@ -102,6 +104,15 @@ const day = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', { wee
 // Markdown (the posts' subset): headings, paragraphs, bold/italic, lists, tables, quotes, links, images. No HTML passes through.
 // Images (Dec 11 2026, Aidan: "use both player and team images"): ![Name](path) for the site's own team logos and player/fighter photos only
 // (logos/, cbb-data/logos/, headshots/, fighters/). Photos show as round head crops, logos as-is. A paragraph of only images is a row.
+// X posts (Dec 14 2026, Aidan: highlight posts in UFC recaps): a line that is only a link to an X post, [label](https://x.com/<user>/status/<id>),
+// shows as an embedded post (X's own widgets.js); if X doesn't load, the label stays a plain link.
+const X_LINE = /^\s*\[([^\]]+)\]\((https:\/\/(?:x|twitter)\.com\/[A-Za-z0-9_]{1,15}\/status\/\d{5,25})\)\s*$/;
+const xpost = (t, u) => `<div class="xpost"><blockquote class="twitter-tweet" data-dnt="true" data-conversation="none" data-theme="${matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'}"><a href="${u.replace('://x.com/', '://twitter.com/')}" target="_blank" rel="noopener">${esc(t)} ↗</a></blockquote></div>`;
+function xLoad(){
+  if (!document.querySelector('.xpost')) return;
+  if (window.twttr && twttr.widgets) { twttr.widgets.load(document.getElementById('main')); return; }
+  if (!document.getElementById('xwjs')) { const sc = document.createElement('script'); sc.id = 'xwjs'; sc.async = true; sc.src = 'https://platform.twitter.com/widgets.js'; document.head.append(sc); }
+}
 const IMG_PATH = /^(?:logos|cbb-data\/logos|headshots\/(?:nfl|cbb)|fighters)\/[a-z0-9_.\/-]+\.(?:png|jpe?g|webp|svg)$/i;
 function inline(s){
   s = esc(s);
@@ -117,6 +128,7 @@ function md(src){
     const l = L[i];
     if (!l.trim()){ i++; continue; }
     let m;
+    if ((m = X_LINE.exec(l))){ out.push(xpost(m[1], m[2])); i++; continue; }
     if ((m = /^(#{1,3})\s+(.*)$/.exec(l))){ const n = Math.min(3, m[1].length + 1); out.push(`<h${n}>${inline(m[2])}</h${n}>`); i++; continue; }
     if (isTable(l, L[i+1])){
       const row = r => r.trim().replace(/^\||\|$/g, '').split('|').map(c => c.trim());
@@ -136,7 +148,7 @@ function md(src){
       out.push(m2 ? `<div class="mybet"><span class="lbl">\ud83c\udfaf AAtrain's bet</span>${inline(m2[1])}</div>` : `<blockquote>${inline(s)}</blockquote>`); continue;
     }
     if (/^---+\s*$/.test(l)){ out.push('<hr>'); i++; continue; }
-    const p = []; while (i < L.length && L[i].trim() && !/^(#{1,3}\s|>|\s*[-*]\s|\s*\d+[.)]\s)/.test(L[i]) && !isTable(L[i], L[i+1])){ p.push(L[i]); i++; }
+    const p = []; while (i < L.length && L[i].trim() && !X_LINE.test(L[i]) && !/^(#{1,3}\s|>|\s*[-*]\s|\s*\d+[.)]\s)/.test(L[i]) && !isTable(L[i], L[i+1])){ p.push(L[i]); i++; }
     const ph = inline(p.join(' '));
     out.push(/^(\s*<img class="mdimg[^>]*>\s*)+$/.test(ph) ? `<div class="imgrow">${ph}</div>` : `<p>${ph}</p>`);
   }
@@ -198,6 +210,7 @@ async function showPost(slug){
     </article>
     ${others.length ? `<h2 class="sec">More posts</h2><div class="posts">${others.map(p => `<a class="pc" href="blog.html?p=${encodeURIComponent(p.slug)}"><div class="k">${esc(KIND[p.kind] || p.kind)} · ${esc(day(p.date))}</div><h3>${esc(p.title)}</h3><p>${esc(p.summary || '')}</p></a>`).join('')}</div>` : ''}`;
   window.scrollTo(0, 0);
+  xLoad();
 }
 boot();
 </script>

@@ -63,6 +63,15 @@ Where they go:
   the bet or the read, not every name.
 - Alt text is the team or player name. No other images (no web photos, no charts as images).
 
+## X highlight posts (Dec 14 2026, Aidan: "include twitter posts for highlights")
+
+- In recaps (UFC especially), official highlight posts from X can be embedded: put a line that is **only** a Markdown link to
+  the post, on its own with a blank line before and after: `[Tafa's knockout of Pasley (UFC on Paramount+ on X)](https://x.com/UFConParamount/status/2131906360501571890)`.
+  The page shows it as an embedded post (if X doesn't load, the label stays a plain link).
+- Use only official accounts (UFC, UFC News, UFC on Paramount+, leagues, teams) and real post URLs: for UFC, the card's
+  `ufc-clips.json` first, then a search that shows the exact post. Never guess or build a status URL. One to three per fight.
+- UFC fighter photos show as squares (head and shoulders), not circles.
+
 ## AAtrain's bets come first (highlighted)
 
 AAtrain's own bets are the headline of every post. Each post opens (after a one-paragraph intro at most) with

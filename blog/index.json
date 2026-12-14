@@ -2,6 +2,36 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-14-ufc-recap-fight-by-fight",
+   "title": "UFC 335 fight by fight: every result, every highlight",
+   "writer": "rex",
+   "sport": "ufc",
+   "kind": "recap",
+   "date": "2026-12-14",
+   "published": "2026-12-14T21:42:13Z",
+   "summary": "All 13 UFC 335 results with the official numbers, what the model expected and the highlight posts from X; the model's favorites went 6-6 with one no contest.",
+   "games": [
+    "Diego Lopes @ Charles Oliveira",
+    "Sergei Pavlovich @ Alex Pereira",
+    "Charles Johnson @ Brandon Moreno",
+    "Christopher Ewert @ Damian Pinas",
+    "Ethyn Ewing @ Kyler Phillips",
+    "Jared Gordon @ King Green",
+    "Christopher Padilla @ Chase Hooper",
+    "Shanelle Dyer @ Angela Hill",
+    "John Yannis @ Malcolm Wellmaker",
+    "Michelle Montague @ Jacqueline Cavalcanti",
+    "Junior Tafa @ Quentin Pasley",
+    "Cody Haddon @ Chris Gutierrez",
+    "Nilson Rojas @ Roque Conceicao"
+   ],
+   "aatrain_bets": [
+    "Michelle Montague by decision +239",
+    "4-leg ML parlay (Pasley, Haddon, Ewing, Pinas) +182",
+    "3-leg ML parlay (Haddon, Ewing, Pinas) +105"
+   ]
+  },
+  {
    "slug": "2026-12-14-nfl-recap",
    "title": "Sunday recap: Colts and the teaser cash, two receivers don't",
    "writer": "vic",
@@ -202,7 +232,8 @@
     "Michelle Montague by decision +239",
     "4-leg ML parlay (Pasley, Haddon, Ewing, Pinas) +182",
     "3-leg ML parlay (Haddon, Ewing, Pinas) +105"
-   ]
+   ],
+   "updated": "2026-12-14T21:42:13Z"
   },
   {
    "slug": "2026-12-12-ufc-preview-fight-by-fight",
