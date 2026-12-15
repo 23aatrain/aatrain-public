@@ -12,6 +12,11 @@ import glob, json, os, re, shutil, sys, unicodedata
 SRC, OUT = sys.argv[1], sys.argv[2]
 SKIP_TOP = {'.git', 'x', '.github', 'tools', 'README.md', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'maker.html', 'golf-data', 'golfers',   # golf data and photos load live from the main site (public.js)
             'experts.json', 'experts.js', 'blog-requests', 'blog-it.js', 'blog-drafts', 'blog-editor.html'}
+# Dec 14 2026 (AAtrain): the public site shows what can be bet, not AAtrain's own bets. His bet cards and bet history pages
+# are not copied; each old address forwards to that sport's model page so old links still work.
+BET_PAGES = {'cfb.html': 'cfb-week.html', 'cbb.html': 'cbb-bets.html', 'nba.html': 'nba-bets.html', 'nhl.html': 'nhl-bets.html',
+             'ufc.html': 'ufc-edge.html', 'nfl-history.html': 'nfl.html', 'cfb-history.html': 'cfb-week.html', 'cbb-history.html': 'cbb-bets.html'}
+SKIP_TOP |= set(BET_PAGES)
 OWN = {'x', 'public.js', 'public-names.js', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'tools', '.github', '.git', 'README.md', '.nojekyll'}   # this repo's own files
 SKIP_FILES = ['nfl-data/expert_props_log.csv']
 SITE = 'https://aatrainsports.aatrain.workers.dev/'
@@ -25,6 +30,12 @@ EDITS = {
         ("desc: 'Your graded CFB bets by week'", "desc: \"AAtrain's graded CFB bets by week\""),
         ("desc: 'Your graded CBB bets by day'", "desc: \"AAtrain's graded CBB bets by day\""),
         ("'propcard:last'", "'aapublic:last'"),
+        # no bet cards or bet history: each sport lists only what can be bet (Dec 14 2026)
+        (re.compile(r",?\s*\{ href: '(?:cfb|cbb|nba|nhl|ufc)\.html(?:#[a-z]*)?'[^}]*\}"), ''),
+        (re.compile(r",?\s*\{ href: '(?:nfl|cfb|cbb)-history\.html'[^}]*\}"), ''),
+        (re.compile(r"pages: \[\s*,"), 'pages: ['),   # a list whose first page was removed
+        (re.compile(r"\{ href: 'nfl\.html', label: 'Bet card', desc: '[^']*' \}"), "{ href: 'nfl.html', label: 'Pre-game board', desc: \"This week's player props and game lines the model rates, priced at your books\" }"),
+        (re.compile(r"(\{ id: 'ufc', label: 'UFC', icon: '[^']*', pages: \[)"), "\\1\n      { href: 'ufc-edge.html', label: 'Edge sheet', desc: 'Fight-by-fight model odds, the plays and backtested angles' }"),
         ("    { id: 'tools', label: 'Tools',", "    { id: 'blog', label: 'Blog', icon: '\\ud83d\\udcf0', pages: [\n      { href: 'blog.html', label: 'AI writers', desc: 'Previews, recaps and weekly edges from the models' } ] },\n    { id: 'tools', label: 'Tools',"),
         ("desc: 'Best price across the books you pick, Novig and Kalshi' }", "desc: 'Best price across the books you pick, Novig and Kalshi' },\n      { href: 'tracker.html', label: 'My tracker', desc: 'Track your own bets: record, units, ROI and CLV' }"),
     ],
@@ -38,7 +49,7 @@ EDITS = {
     ],
 }
 SL_COLS = re.compile(r"\n[ \t]*\{k:'sl(?:_s)?',h:'SportsLine',[^\n]*\},[ \t]*(?=\n)")   # SportsLine's own lines: paid data, not shown here
-for f in ('cfb-week.html', 'cfb-history.html', 'cfb-grades.html'):
+for f in ('cfb-week.html', 'cfb-grades.html'):
     EDITS.setdefault(f, []).append((SL_COLS, ''))
 EDITS['nfl.html'] = [   # the NFL bet card prices only at the visitor's books (Line Shop "My books")
     ("const MKT_BOOKS = { 69: 'FanDuel', 75: 'BetMGM', 49: 'Caesars', 2988: 'Fanatics', 4620: 'theScore Bet' }", "const MKT_BOOKS = window.publicBooksNFL ? window.publicBooksNFL() : { 69: 'FanDuel', 75: 'BetMGM', 49: 'Caesars', 2988: 'Fanatics', 4620: 'theScore Bet' }"),
@@ -51,6 +62,23 @@ EDITS['cbb-grades.html'] = [   # Potential bets: prices only at the visitor's bo
 EDITS['cfb-week.html'] += [
     ("const AN_BOOKS = [69, 75, 49, 2988];", "const AN_BOOKS = window.publicBooks ? Object.keys(window.publicBooks()).map(Number) : [69, 75, 49, 2988];   // the visitor's books"),
     ("the most common line at FanDuel, BetMGM, Caesars and Fanatics, the same one the Line Shop shows", "the most common line at the books you picked in the Line Shop"),
+]
+# NFL: only the pre-game board (what the model rates this week); AAtrain's own slips and graded bets are hidden (public.js)
+EDITS['nfl.html'] += [
+    ('<h1 id="title">This week\'s card</h1>', '<h1 id="title">Pre-game board</h1>'),
+    ("bet: ['bet', 'The bet']", "bet: ['bet', 'Top play']"),
+]
+# UFC Edge Sheet: AAtrain's own bets (with dollar amounts) and bet history are left out
+EDITS['ufc-edge.html'] = [
+    (re.compile(r'<section id="my-bets">.*?</section>\s*', re.S), ''),
+    (re.compile(r'<!--BET-HISTORY-->.*?<!--/BET-HISTORY-->\s*', re.S), ''),
+]
+# CBB Potential bets: no "On card" (AAtrain's card) notes or Add buttons
+EDITS['cbb-grades.html'] += [
+    ("const onCard=done.length?", "const onCard=false&&done.length?"),
+    ("'<span class=\"mut\" style=\"font-size:12px\">connect this device in the Line Shop to add</span>'", "''"),
+    ("<th>Analysts with it</th><th>Card</th>", "<th>Analysts with it</th><th></th>"),
+    ("On card (no edge at today’s line)", "No edge at today’s line"),
 ]
 EDITS['cfb-week.html'] += [
     (", <b>SportsLine</b> theirs (green when they agree)", ''),
@@ -142,6 +170,10 @@ def main():
     for f in SKIP_FILES:                  # data that names analysts: pages read it live from the main site anyway
         if os.path.exists(os.path.join(OUT, f)): os.remove(os.path.join(OUT, f))
     open(os.path.join(OUT, '.nojekyll'), 'w').close()
+    for old, to in BET_PAGES.items():    # retired bet pages: forward to the sport's model page
+        open(os.path.join(OUT, old), 'w', encoding='utf-8').write(
+            f'<!doctype html><meta charset="utf-8"><title>AAtrain Sports</title><meta http-equiv="refresh" content="0; url={to}">'
+            f'<link rel="canonical" href="{to}"><script>location.replace("{to}"+location.hash)</script><p><a href="{to}">Continue</a></p>\n')
     with open(os.path.join(OUT, 'public-names.js'), 'w', encoding='utf-8') as fh:
         fh.write('// Generated by tools/build_public.py: analyst names the pages may show, so public.js can hide them.\n')
         fh.write('window.PUBLIC_NAMES = ' + json.dumps(names(SRC), ensure_ascii=False) + ';\n')
@@ -162,7 +194,7 @@ def main():
             if not n: warn.append(f'{f}: no match for {str(getattr(old, "pattern", old))[:70]!r}')
         open(p, 'w', encoding='utf-8').write(t)
     for f in os.listdir(OUT):
-        if not (f.endswith('.html') or f.endswith('.js')) or f in OWN or f == 'public-names.js': continue
+        if not (f.endswith('.html') or f.endswith('.js')) or f in OWN or f in BET_PAGES or f == 'public-names.js': continue
         p = os.path.join(OUT, f); t = open(p, encoding='utf-8').read()
         t = strip_owner_comments(t)
         t = re.sub(r"\bAidan's\b", "AAtrain's", t)
@@ -170,7 +202,7 @@ def main():
             title = (re.search(r'<title>(.*?)</title>', t, re.S) or [None, 'AAtrain Sports'])[1].strip()
             og = ('<script src="public-names.js"></script><script src="public.js"></script>'
                   f'<meta property="og:title" content="{title}"><meta property="og:site_name" content="AAtrain Sports">'
-                  '<meta property="og:description" content="Free betting models, team grades and a line shop, plus every AAtrain bet tracked in units.">'
+                  '<meta property="og:description" content="Free betting models, team grades, playoff sims and a line shop: what the models say is worth betting.">'
                   f'<meta property="og:image" content="{SITE}aatrain-sports-logo.png"><meta name="twitter:card" content="summary">')
             t, n = re.subn(r'(<head[^>]*>)', lambda m: m.group(1) + '\n' + og, t, count=1, flags=re.I)
             if not n: warn.append(f'{f}: no <head>')

@@ -1,4 +1,4 @@
-/* AAtrain Sports, public edition (Dec 9 2026). Loaded first on every page of 23aatrain.github.io/aatrain-public.
+/* AAtrain Sports, public edition (Dec 9 2026; Dec 14 2026: shows what can be bet, not AAtrain's own bets). Loaded first on every page of 23aatrain.github.io/aatrain-public.
    The pages are copies of prop-card (re-synced every 3 hours by .github/workflows/sync.yml); this script changes what they
    receive and show, so visitors get the models and tools without anything that belongs to the main site's owner:
    - Data files (.json / .csv) load live from the main site (/prop-card/), so this site updates whenever that one does.
@@ -121,6 +121,8 @@
   css.textContent = '#cfbSet,#cfbOn,#alertsBox,.alertbox,.addcfb,.addbet,.addform,button.addcard,button.cancelcard,button.savecard,' +
     '#syncBox,#ghBox,[data-owner-only],section#analysts{display:none!important}' +
     (PAGE === 'ufc-edge.html' ? 'p.sl,.pub-hide{display:none!important}' : '') +
+    (PAGE === 'nfl.html' ? '#slips,#doneWrap,#meta,#status,.wrap>footer>span:nth-child(-n+4){display:none!important}' +
+      '#pregame:not([hidden])+#pubEmpty{display:none}.pub-empty{color:#9aa3b8;font:15px/1.5 "Barlow",system-ui,sans-serif;margin:14px 0}.pub-empty a{color:#ff8a3d}' : '') +
     '.pub-bar{background:#14152b;color:#c9cde0;border-bottom:1px solid #2c2e52;font:500 13px/1.4 "Barlow",system-ui,sans-serif;padding:7px 14px;text-align:center}' +
     '.pub-bar b{color:#ff8a3d}' +
     '.pub-foot{max-width:1100px;margin:28px auto 0;padding:14px 16px 28px;color:#9aa3b8;font:13px/1.5 "Barlow",system-ui,sans-serif;border-top:1px solid #2c2e52}' +
@@ -236,23 +238,25 @@
   window.publicScrub = scrub;
 
   // ---------- page furniture ----------
-  var CARD_PAGES = /^(nfl|cfb|cbb|ufc|nba|nhl)(-history)?\.html$/;
   function furniture() {
     if (!framed && !document.getElementById('pubFoot')) {
       var f = document.createElement('footer'); f.id = 'pubFoot'; f.className = 'pub-foot';
       f.innerHTML = 'For entertainment and information, not betting advice. ' +
-        'Bets and records on this site are AAtrain’s own, shown in units. Analyst picks are counted anonymously from public pick trackers. ' +
+        'Bet sizes are shown in units. Analyst picks are counted anonymously from public pick trackers. ' +
         '<a href="index.html" style="color:inherit">AAtrain Sports home</a>';
       document.body.appendChild(f);
     }
-    if (!framed && CARD_PAGES.test(PAGE) && !document.getElementById('pubBar')) {
+    if (!framed && PAGE === 'nfl.html' && !document.getElementById('pubBar')) {
       var b = document.createElement('div'); b.id = 'pubBar'; b.className = 'pub-bar';
-      b.innerHTML = '<b>AAtrain’s tracked bets.</b> Every bet on this page is one AAtrain placed, sized in units. “Your” below means AAtrain’s card. Follow along, but bet your own way.';
-      if (PAGE === 'nfl.html') {
-        var nm = BOOKS.filter(function (x) { return myBooks().indexOf(x[0]) >= 0; }).map(function (x) { return x[1]; });
-        b.innerHTML += '<br>Prices on the pre-game board are from your books only: ' + nm.join(', ') + '. <a href="lines.html" style="color:#ff8a3d">Change them in the Line Shop</a>.';
-      }
+      var nm = BOOKS.filter(function (x) { return myBooks().indexOf(x[0]) >= 0; }).map(function (x) { return x[1]; });
+      b.innerHTML = '<b>What the model rates this week.</b> Prices are from your books only: ' + nm.join(', ') + '. <a href="lines.html" style="color:#ff8a3d">Change them in the Line Shop</a>.';
       var nav = document.querySelector('.sn'); if (nav && nav.parentNode) nav.parentNode.insertBefore(b, nav.nextSibling); else document.body.insertBefore(b, document.body.firstChild);
+      var pg = document.getElementById('pregame');
+      if (pg && !document.getElementById('pubEmpty')) {   // shown only while the board is empty (CSS: #pregame:not([hidden]) + #pubEmpty)
+        var em = document.createElement('p'); em.id = 'pubEmpty'; em.className = 'pub-empty';
+        em.innerHTML = 'No games on the board right now. It fills in as the week\u2019s lines and analyst picks come in. Meanwhile, the model\u2019s spreads and totals are on <a href="nfl-grades.html#week">This week</a>.';
+        pg.after(em);
+      }
     }
     if (!framed && SPORT_OF[PAGE] && !document.getElementById('pubBlog')) blogBox();
     if (PAGE === 'lines.html' && !document.getElementById('pubBooks')) booksPicker();
@@ -330,8 +334,8 @@
     } catch (err) { m.textContent = 'Could not save: this browser is blocking storage.'; }
   });
   // ---------- the AI writers' latest posts for this page's sport (blog.html) ----------
-  var SPORT_OF = { 'nfl.html': 'nfl', 'nfl-grades.html': 'nfl', 'cfb.html': 'ncaaf', 'cfb-grades.html': 'ncaaf', 'cfb-week.html': 'ncaaf',
-    'cbb.html': 'ncaab', 'cbb-grades.html': 'ncaab', 'ufc.html': 'ufc' };
+  var SPORT_OF = { 'nfl.html': 'nfl', 'nfl-grades.html': 'nfl', 'cfb-grades.html': 'ncaaf', 'cfb-week.html': 'ncaaf',
+    'cbb-grades.html': 'ncaab', 'ufc-edge.html': 'ufc' };
   var blogLoading = false;
   function blogBox() {
     if (blogLoading) return; blogLoading = true;
@@ -351,7 +355,7 @@
           var w = W[p.writer] || {}, day = p.date ? new Date(p.date + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }) : '';
           return '<a class="p" href="blog.html?p=' + encodeURIComponent(p.slug) + '">' + (w.avatar ? '<img src="' + e(w.avatar) + '" alt="">' : '') +
             '<div><div class="k">' + e(KIND[p.kind] || p.kind) + ' \u00b7 ' + e(day) + '</div><div class="t">' + e(p.title) + '</div>' +
-            ((p.aatrain_bets || []).length ? '<div class="bt">\ud83c\udfaf AAtrain\u2019s bets: ' + p.aatrain_bets.map(e).join(' \u00b7 ') + '</div>' : '') + '</div></a>';
+            '</div></a>';
         }).join('') + '</div></div>';
       var after = document.getElementById('pubBar') || document.querySelector('.sn');
       if (after && after.parentNode) after.parentNode.insertBefore(d, after.nextSibling); else document.body.insertBefore(d, document.body.firstChild);
@@ -381,7 +385,7 @@
     new MutationObserver(function (ms) {
       ms.forEach(function (m) {
         if (m.type === 'characterData') queued.push(m.target);
-        else m.addedNodes.forEach(function (n) { if (n.id !== 'pubFoot' && n.id !== 'pubBar' && n.id !== 'pubBlog') queued.push(n); });
+        else m.addedNodes.forEach(function (n) { if (n.id !== 'pubFoot' && n.id !== 'pubBar' && n.id !== 'pubBlog' && n.id !== 'pubEmpty') queued.push(n); });
       });
       if (!timer) timer = setTimeout(flush, 0);
       if (!document.getElementById('pubFoot') || PAGE === 'lines.html') furniture();
