@@ -12,18 +12,23 @@
   try { if (window.self !== window.top) return; } catch (e) { return; }
   var SITE = [
     { id: 'nfl', label: 'NFL', icon: '\ud83c\udfc8', pages: [
-      { href: 'nfl.html', label: 'Pre-game board', desc: "This week's player props and game lines the model rates, priced at your books" },
+      { href: 'nfl.html', label: 'Bet card', desc: 'Live player props, pre-game board and past weeks' },
       { href: 'nfl-grades.html', label: 'Team grades', desc: 'Model grades, spreads and injuries' },
       { href: 'nfl-sim.html', label: 'Playoff sim', desc: 'Playoff odds from the model' },
-      { href: 'nfl-grades.html#week', label: 'This week', desc: "This week's spreads and over/unders, with line movement" } ] },
+      { href: 'nfl-grades.html#week', label: 'This week', desc: "This week's spreads and over/unders, with line movement" },
+      { href: 'nfl-history.html', label: 'Bet history', desc: "AAtrain's graded NFL bets by week" } ] },
     { id: 'cfb', label: 'College FB', icon: '\ud83c\udfdf\ufe0f', pages: [
+      { href: 'cfb.html', label: 'Bet card', desc: "This week's CFB bets, live" },
       { href: 'cfb-grades.html', label: 'Team grades', desc: 'All FBS teams graded 1-100' },
       { href: 'cfp-sim.html', label: 'CFP sim', desc: 'Playoff bracket odds' },
-      { href: 'cfb-week.html', label: 'This week', desc: "This week's spreads and over/unders" } ] },
+      { href: 'cfb-week.html', label: 'This week', desc: "This week's spreads and over/unders" },
+      { href: 'cfb-history.html', label: 'Bet history', desc: "AAtrain's graded CFB bets by week" } ] },
     { id: 'cbb', label: 'College BB', icon: '\ud83c\udfc0', pages: [
+      { href: 'cbb.html', label: 'Bet card', desc: 'Live CBB bets' },
       { href: 'cbb-grades.html', label: 'Team grades', desc: 'Upcoming games, all D1 grades and team profiles' },
       { href: 'cbb-bracket.html', label: 'Bracketology', desc: "The model's projected NCAA tournament field, updated every morning" },
-      { href: 'cbb-bets.html', label: 'Potential bets', desc: 'Future edges, totals and tracked overs' } ] },
+      { href: 'cbb-bets.html', label: 'Potential bets', desc: 'Future edges, totals and tracked overs' },
+      { href: 'cbb-history.html', label: 'Bet history', desc: "AAtrain's graded CBB bets by day" } ] },
     { id: 'nba', label: 'NBA', icon: '\u26f9\ufe0f', pages: [
       { href: 'nba-grades.html', label: 'Team grades', desc: 'Model grades, upcoming games and team profiles' },
       { href: 'nba-sim.html', label: 'Playoff sim', desc: 'Seeds, play-in and title odds from the model' },
@@ -33,11 +38,10 @@
       { href: 'nhl-sim.html', label: 'Playoff sim', desc: 'Division seeds, wild cards and Cup odds from the model' },
       { href: 'nhl-bets.html', label: 'Potential bets', desc: 'Upcoming games with model lines, backtest and how it works' } ] },
     { id: 'ufc', label: 'UFC', icon: '\ud83e\udd4a', pages: [
-      { href: 'ufc-edge.html', label: 'Edge sheet', desc: 'Fight-by-fight model odds, the plays and backtested angles' } ] },
+      { href: 'ufc.html', label: 'Bet card', desc: 'Fight-night bets, live' },
+      { href: 'ufc.html#edge', label: 'Edge sheet', desc: 'Octagon Edge: backtested angles' } ] },
     { id: 'golf', label: 'Golf', icon: '\u26f3', pages: [
       { href: 'golf-live.html', label: 'Live tracker', desc: 'Live hole scoring and follow a group' } ] },
-    { id: 'record', label: 'Model record', icon: '\ud83d\udcc8', pages: [
-      { href: 'model-history.html', label: 'Model record', desc: 'Every pick the models logged before the game, graded' } ] },
     { id: 'blog', label: 'Blog', icon: '\ud83d\udcf0', pages: [
       { href: 'blog.html', label: 'AI writers', desc: 'Previews, recaps and weekly edges from the models' } ] },
     { id: 'tools', label: 'Tools', icon: '\ud83d\udee0\ufe0f', pages: [
