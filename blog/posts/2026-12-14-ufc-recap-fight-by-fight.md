@@ -1,6 +1,8 @@
-UFC 335 is in the books, so here is the full card, all thirteen fights, top to bottom: the result, what the official numbers say happened, what the model expected going in, and the official highlight posts from X. AAtrain's bets come first. The short version of his night is in the [UFC 335 recap](blog.html?p=2026-12-13-ufc-recap).
+UFC 335 is in the books, so here is the full card, all thirteen fights, top to bottom: the result, what the official numbers say happened, what the model expected going in, and the official highlight posts from X. AAtrain's bets come first.
 
 A note on the numbers: the "Model" lines are from the Octagon Edge Sheet as re-run Saturday morning (the same numbers as the [fight-by-fight preview](blog.html?p=2026-12-12-ufc-preview-fight-by-fight)). Strike, takedown and control numbers are the official per-round stats the site pulls after the card.
+
+The six fights that went to the judges also have **scorecards**: the official cards next to the Octagon Edge round model's own card, with how sure it was of each round under the score. The model's card here uses the official stats only. The live Edge Sheet also weighs how the betting market moved during each round, so a close round can read differently there.
 
 ## AAtrain's bets
 
@@ -58,6 +60,8 @@ The fight went the way the model drew it: Moreno set the pace and pulled away on
 
 **Model:** Moreno 72%, a Moreno decision the likeliest result (43%). **Pass** at -250, and the model was right on both the winner and the method.
 
+[Scorecards: Brandon Moreno vs Charles Johnson](blog/data/scorecards/20261212.json#brandon-moreno)
+
 [Moreno's unanimous-decision win (UFC on X)](https://x.com/ufc/status/2131961048962130413)
 
 [Official result and scorecards (UFC News on X)](https://x.com/UFCNews/status/2131960834159202655)
@@ -73,6 +77,8 @@ Sources: [Cageside Press](https://cagesidepress.com/2026/12/12/brandon-moreno-ov
 Gordon's plan in the preview was pressure and takedowns to make it ugly, and he got it done: 3 takedowns in 5 tries and 5:41 of control time to Green's 2:05. Green edged the striking, 47 to 40, but was docked a point in the first round for an eye poke, which is why all three cards read 29-27. Gordon snapped a three-fight losing streak in a rematch of their 2023 no-contest.
 
 **Model:** Green 66%. **Pass.** The model's favorite lost.
+
+[Scorecards: King Green vs Jared Gordon](blog/data/scorecards/20261212.json#king-green)
 
 [Gordon gets the decision, 29-27 across the board (UFC on Paramount+ on X)](https://x.com/UFConParamount/status/2131952120001613978)
 
@@ -107,6 +113,8 @@ Sources: [theScore](https://www.thescore.com/mma/news/3672594/ufc-335-oliveira-v
 Exactly the fight the model drew: Ewing won the volume, 129 significant strikes to 82, and Phillips shot to steal rounds but went 0 for 7 on takedowns. Ewing took the third clearly with punches, elbows and knees. He is 3-0 in the UFC; Phillips has now lost four in a row.
 
 **Model:** Ewing 69%, a decision the likeliest result (43%). **AAtrain's parlay leg**, won.
+
+[Scorecards: Ethyn Ewing vs Kyler Phillips](blog/data/scorecards/20261212.json#ethyn-ewing)
 
 [Ewing goes all out at the end (UFC on Paramount+ on X)](https://x.com/UFConParamount/status/2131931831758954575)
 
@@ -190,6 +198,8 @@ The standing fight with knockdown threats both ways turned out to be knockdowns 
 
 **Model:** Wellmaker 59%. **Pass.** The model's favorite lost.
 
+[Scorecards: John Yannis vs Malcolm Wellmaker](blog/data/scorecards/20261212.json#john-yannis)
+
 [Yannis gets the split decision (UFC on Paramount+ on X)](https://x.com/UFConParamount/status/2131896801657598293)
 
 [Official result and scorecards (UFC News on X)](https://x.com/UFCNews/status/2131896568932671954)
@@ -205,6 +215,8 @@ Sources: [theScore](https://www.thescore.com/mma/news/3672594/ufc-335-oliveira-v
 A fast standing fight, as drawn up, but the veteran took it. Dyer outlanded Hill 121 to 97 in significant strikes; Hill landed the heavier shots, rocked Dyer, and added a takedown and 2:49 of control. The judges went with Hill on all three cards. Respect to Hill, 41, one of the most experienced fighters on the roster.
 
 **Model:** Dyer 76%, a **model lean on Dyer** that was too short to bet. The lean lost.
+
+[Scorecards: Angela Hill vs Shanelle Dyer](blog/data/scorecards/20261212.json#angela-hill)
 
 [Hill rocks Dyer (UFC on Paramount+ on X)](https://x.com/UFConParamount/status/2131885480174039209)
 
@@ -222,6 +234,8 @@ Conceicao came forward as expected and won clearly in his UFC debut, just not by
 
 **Model:** Conceicao 64%, a Conceicao knockout the likeliest single result (30%). **Pass.** Right winner, longer fight.
 
+[Scorecards: Nilson Rojas vs Roque Conceicao](blog/data/scorecards/20261212.json#nilson-rojas)
+
 [Conceicao's knockdown (UFC on Paramount+ on X)](https://x.com/UFConParamount/status/2131877792182571199)
 
 [Official result and scorecards (UFC News on X)](https://x.com/UFCNews/status/2131880650169057610)
@@ -231,6 +245,8 @@ Sources: [theScore](https://www.thescore.com/mma/news/3672594/ufc-335-oliveira-v
 ## Bottom line
 
 The model's favorite won 6 of 12 graded fights (Hooper vs Padilla was a no contest): Moreno, Pinas, Ewing, Haddon, Montague and Conceicao won, and Oliveira, Pavlovich, Green, Pasley, Wellmaker and Dyer lost. Of the three model leans, only Haddon won; Pavlovich and Dyer lost. It was a coin-flip night for the favorites, and five of the six upsets came in fights the model had at 59% to 76%.
+
+On the scorecards, the round model had the official winner ahead in all six decisions. Against the five sets of judges' cards on file, it matched the majority on 13 of 15 rounds; the misses were the first rounds of Ewing vs Phillips and Yannis vs Wellmaker.
 
 For AAtrain: 1-2 on the night, +0.04u. The fighters he backed went 4-1, and the endings decided the rest. Styles make fights. Prices make bets. Respect to all twenty-six fighters.
 

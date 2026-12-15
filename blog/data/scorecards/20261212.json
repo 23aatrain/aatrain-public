@@ -1,0 +1,301 @@
+{
+ "date": "20261212",
+ "source": "Judges: UFC.com official scorecards (linked from @UFCNews). Model: Octagon Edge round model on UFCStats official per-round stats (tools/ufc_official_rounds.py) (stats only; the live sheet also blends in the betting-market move during each round)",
+ "fights": {
+  "nilson-rojas": {
+   "a": "Nilson Rojas",
+   "b": "Roque Conceicao",
+   "rounds": 3,
+   "judges": [
+    {
+     "name": "Junichiro Kamijo",
+     "a": [
+      10,
+      8,
+      9
+     ],
+     "b": [
+      9,
+      10,
+      10
+     ]
+    },
+    {
+     "name": "Chris Lee",
+     "a": [
+      10,
+      8,
+      9
+     ],
+     "b": [
+      9,
+      10,
+      10
+     ]
+    },
+    {
+     "name": "Tony Weeks",
+     "a": [
+      9,
+      9,
+      9
+     ],
+     "b": [
+      10,
+      10,
+      10
+     ]
+    }
+   ],
+   "ded": {},
+   "note": "",
+   "result": "Roque Conceicao · Decision - Unanimous",
+   "model": [
+    0.5387,
+    0,
+    0.0305
+   ]
+  },
+  "angela-hill": {
+   "a": "Angela Hill",
+   "b": "Shanelle Dyer",
+   "rounds": 3,
+   "judges": [
+    {
+     "name": "Mike Bell",
+     "a": [
+      10,
+      10,
+      9
+     ],
+     "b": [
+      9,
+      9,
+      10
+     ]
+    },
+    {
+     "name": "Derek Cleary",
+     "a": [
+      10,
+      10,
+      9
+     ],
+     "b": [
+      9,
+      9,
+      10
+     ]
+    },
+    {
+     "name": "Sal D'Amato",
+     "a": [
+      10,
+      10,
+      9
+     ],
+     "b": [
+      9,
+      9,
+      10
+     ]
+    }
+   ],
+   "ded": {},
+   "note": "",
+   "result": "Angela Hill · Decision - Unanimous",
+   "model": [
+    0.5294,
+    0.5454,
+    0.2683
+   ]
+  },
+  "john-yannis": {
+   "a": "John Yannis",
+   "b": "Malcolm Wellmaker",
+   "rounds": 3,
+   "judges": [
+    {
+     "name": "Ben Cartlidge",
+     "a": [
+      9,
+      10,
+      10
+     ],
+     "b": [
+      10,
+      9,
+      9
+     ]
+    },
+    {
+     "name": "Mark Smith",
+     "a": [
+      9,
+      9,
+      10
+     ],
+     "b": [
+      10,
+      10,
+      9
+     ]
+    },
+    {
+     "name": "Clemens Werner",
+     "a": [
+      9,
+      10,
+      10
+     ],
+     "b": [
+      10,
+      9,
+      9
+     ]
+    }
+   ],
+   "ded": {},
+   "note": "",
+   "result": "John Yannis · Decision - Split",
+   "model": [
+    0.6483,
+    0.9983,
+    0.8194
+   ]
+  },
+  "ethyn-ewing": {
+   "a": "Ethyn Ewing",
+   "b": "Kyler Phillips",
+   "rounds": 3,
+   "judges": [
+    {
+     "name": "Mike Bell",
+     "a": [
+      9,
+      10,
+      10
+     ],
+     "b": [
+      10,
+      9,
+      9
+     ]
+    },
+    {
+     "name": "Sal D'Amato",
+     "a": [
+      10,
+      10,
+      10
+     ],
+     "b": [
+      9,
+      9,
+      9
+     ]
+    },
+    {
+     "name": "Ron McCarthy",
+     "a": [
+      9,
+      10,
+      10
+     ],
+     "b": [
+      10,
+      9,
+      9
+     ]
+    }
+   ],
+   "ded": {},
+   "note": "",
+   "result": "Ethyn Ewing · Decision - Unanimous",
+   "model": [
+    0.5483,
+    0.9559,
+    0.979
+   ]
+  },
+  "king-green": {
+   "a": "King Green",
+   "b": "Jared Gordon",
+   "rounds": 3,
+   "judges": [
+    {
+     "name": "Mike Bell",
+     "a": [
+      10,
+      9,
+      9
+     ],
+     "b": [
+      9,
+      10,
+      10
+     ]
+    },
+    {
+     "name": "Eric Colon",
+     "a": [
+      10,
+      9,
+      9
+     ],
+     "b": [
+      9,
+      10,
+      10
+     ]
+    },
+    {
+     "name": "Clemens Werner",
+     "a": [
+      10,
+      9,
+      9
+     ],
+     "b": [
+      9,
+      10,
+      10
+     ]
+    }
+   ],
+   "ded": {
+    "a": [
+     1,
+     0,
+     0
+    ],
+    "b": [
+     0,
+     0,
+     0
+    ]
+   },
+   "note": "Green docked 1 point in R1 for fingers to the eye (all three judges had R1 10-9 Green before the deduction)",
+   "result": "Jared Gordon · Decision - Unanimous",
+   "model": [
+    0.7659,
+    0.1069,
+    0.1834
+   ]
+  },
+  "brandon-moreno": {
+   "a": "Brandon Moreno",
+   "b": "Charles Johnson",
+   "rounds": 3,
+   "judges": [],
+   "ded": {},
+   "note": "The judges' round-by-round cards for this fight aren't in the Edge Sheet's data; all three had it 29-28 Moreno.",
+   "result": "Brandon Moreno · Decision - Unanimous",
+   "model": [
+    0.4021,
+    0.8737,
+    0.9908
+   ]
+  }
+ }
+}

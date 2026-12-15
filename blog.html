@@ -75,6 +75,44 @@ article.post a{color:var(--accent)}
 .mdimg.ph.ft{border-radius:10px;object-position:50% 0;object-view-box:inset(0% 0% 70% 0%)}   /* UFC fighter photos: square head-and-shoulders crop (Dec 14 2026, Aidan) */
 .xpost{margin:14px 0;max-width:550px}
 .xpost blockquote.twitter-tweet{margin:0;padding:10px 14px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;color:var(--muted)}
+/* UFC scorecards (Dec 15 2026, Aidan): same look as the Octagon Edge Sheet */
+.scards{margin:16px 0;line-height:1.3}
+.scards .ttl{font-family:var(--cond);font-weight:700;font-size:18px}
+.sc-h b{font-weight:inherit}.sc-h .sh{display:none}
+@media (max-width:640px){.sc-h .lg{display:none}.sc-h .sh{display:inline}.sc-h>span{font-size:9px;overflow:hidden}.sc-fn{font-size:9.5px}.sc-ln{font-size:12px;overflow-wrap:anywhere}.sc-band b{font-size:11.5px}}
+.sc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:6px 0 8px}
+@media (max-width:640px){.sc-grid{grid-template-columns:repeat(2,1fr)!important}.sc-grid .sc-box{grid-column:span 2!important}}
+.sc-grid>.sc-box{align-self:stretch}
+.sc-card{border:1.5px solid #1a1a1a;border-radius:8px;overflow:hidden;background:#fff;color:#111;font-size:12px;display:flex;flex-direction:column}
+.sc-card .sc-band{margin-top:auto}
+.sc-corners{display:grid;grid-template-columns:1fr 1fr;border-bottom:1.5px solid #1a1a1a}
+.sc-c{padding:6px 7px 5px;display:flex;flex-direction:column;line-height:1.15}
+.sc-c.blue{text-align:right;border-left:1.5px solid #1a1a1a}
+.sc-c i{font-style:normal;font-size:9px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#fff;padding:1px 5px;border-radius:3px;align-self:flex-start;margin-bottom:3px}
+.sc-c.red i{background:#d0021b}.sc-c.blue i{background:#1f3fd1;align-self:flex-end}
+.sc-fn{font-size:10.5px;font-weight:600;text-transform:uppercase}.sc-ln{font-size:13px;font-weight:800;text-transform:uppercase}
+.sc-row{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,.8fr) minmax(0,1fr) minmax(0,1.2fr);border-bottom:1px solid #c9c9c9;text-align:center;font-variant-numeric:tabular-nums}
+.sc-row>span{padding:5px 2px;border-left:1px solid #c9c9c9;font-size:13px;font-weight:600;position:relative}
+.sc-row>span:first-child{border-left:0}
+.sc-row .rn{font-weight:800;background:#f1f1f1}
+.sc-row .dd{color:#d0021b;font-weight:800}
+.sc-row .w{font-weight:800}
+.sc-row em{position:absolute;left:0;right:0;bottom:1px;font-style:normal;font-size:8.5px;font-weight:600;color:#666;line-height:1}
+.sc-row>span{min-height:34px;display:flex;align-items:center;justify-content:center;padding-bottom:9px}
+.sc-h>span,.sc-tot>span{padding-bottom:4px}
+.sc-h>span{font-size:8.5px;font-weight:800;letter-spacing:.03em;text-transform:uppercase;line-height:1.1;padding:4px 2px;color:#333}
+.sc-tot>span{font-size:14px;font-weight:800}
+.sc-tot .win{background:#d8f2df;color:#0b6b2a}
+.sc-band{padding:6px 8px 7px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:2px}
+.sc-band i{font-style:normal;font-size:8.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:#111;color:#fff;padding:1px 6px;border-radius:3px}
+.sc-band b{font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.sc-band.white{background:#fff}.sc-band.blue{background:#dfe6fb}.sc-band.yellow{background:#fbf1c7}.sc-band.model{background:#ffe2cf}
+.sc-box{border:1.5px solid #1a1a1a;border-radius:8px;padding:7px 9px;background:#fff;color:#111}
+.sc-box i{display:block;font-style:normal;font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:3px}
+.sc-grid .sc-card.solo{grid-column:span 2}
+.scards .sc-h .lg{display:none}.scards .sc-h .sh{display:inline}.scards .sc-c i{white-space:nowrap}.scards .sc-tot .rn{font-size:11px}
+.scards .solo~.sc-box{align-self:start}
+.sc-box .sm{color:#555;font-size:12px}
 .mybet .mdimg.ph{width:64px;height:64px;float:left;margin:3px 10px 0 0}
 .mybet::after{content:"";display:block;clear:both}
 .mybet .mdimg.lg{height:30px}
@@ -108,6 +146,32 @@ const day = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', { wee
 // shows as an embedded post (X's own widgets.js); if X doesn't load, the label stays a plain link.
 const X_LINE = /^\s*\[([^\]]+)\]\((https:\/\/(?:x|twitter)\.com\/[A-Za-z0-9_]{1,15}\/status\/\d{5,25})\)\s*$/;
 const xpost = (t, u) => `<div class="xpost"><blockquote class="twitter-tweet" data-dnt="true" data-conversation="none" data-theme="${matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'}"><a href="${u.replace('://x.com/', '://twitter.com/')}" target="_blank" rel="noopener">${esc(t)} ↗</a></blockquote></div>`;
+// UFC scorecards (Dec 15 2026, Aidan: the Edge Sheet's cards in the fight-by-fight recap): a line that is only
+// [label](blog/data/scorecards/<YYYYMMDD>.json#<fighter A slug>) shows the official judges' cards beside the Octagon Edge model's card.
+const SC_LINE = /^\s*\[([^\]]+)\]\(blog\/data\/scorecards\/(\d{8})\.json#([a-z0-9-]+)\)\s*$/;
+function scardHtml(f){
+  const D = f.ded || {}, dA = D.a || [], dB = D.b || [], J = f.judges || [], P = f.model || [], nr = J.length ? J[0].a.length : P.length, sum = v => v.reduce((x, y) => x + y, 0);
+  const nm = n => { const p = n.split(' '); return `<span class="sc-fn">${esc(p.slice(0, -1).join(' '))}</span><span class="sc-ln">${esc(p.slice(-1)[0])}</span>`; };
+  const hd = (a, b) => `<span><b class="lg">${a}</b><b class="sh">${b}</b></span>`;
+  const head = `<div class="sc-corners"><div class="sc-c red"><i>Red</i>${nm(f.a)}</div><div class="sc-c blue"><i>Blue</i>${nm(f.b)}</div></div><div class="sc-row sc-h">${hd('Round score', 'Score')}${hd('Point deduct.', 'Ded.')}${hd('Round', 'Rd')}${hd('Point deduct.', 'Ded.')}${hd('Round score', 'Score')}</div>`;
+  const one = (a0, b0, band, tag, name, pct) => {
+    const a = a0.map((v, i) => v - (dA[i] || 0)), b = b0.map((v, i) => v - (dB[i] || 0)), ta = sum(a), tb = sum(b);
+    const cell = (v, w, i) => `<span class="${w ? 'w' : ''}">${v}${pct && w ? `<em>${Math.round(Math.max(pct[i], 1 - pct[i]) * 100)}%</em>` : ''}</span>`;
+    return `<div class="sc-card${J.length ? '' : ' solo'}">${head}${a.map((v, i) => `<div class="sc-row">${cell(v, a0[i] > b0[i], i)}<span class="dd">${dA[i] || ''}</span><span class="rn">${i + 1}</span><span class="dd">${dB[i] || ''}</span>${cell(b[i], b0[i] > a0[i], i)}</div>`).join('')}<div class="sc-row sc-tot"><span class="${ta > tb ? 'win' : ''}">${ta}</span><span></span><span class="rn">Total</span><span></span><span class="${tb > ta ? 'win' : ''}">${tb}</span></div><div class="sc-band ${band}"><i>${tag}</i><b>${esc(name)}</b></div></div>`;
+  };
+  const bands = [['white', 'White judge'], ['blue', 'Blue judge'], ['yellow', 'Yellow judge']];
+  const cards = J.map((j, k) => one(j.a, j.b, bands[k][0], bands[k][1], j.name)).join('') + one(P.map(p => p >= .5 ? 10 : 9), P.map(p => p >= .5 ? 9 : 10), 'model', 'Octagon Edge', 'Round model', P);
+  const dl = [...dA.map((v, i) => v ? `R${i + 1} · ${f.a.split(' ').pop()} · ${v} pt` : ''), ...dB.map((v, i) => v ? `R${i + 1} · ${f.b.split(' ').pop()} · ${v} pt` : '')].filter(Boolean);
+  let ag = 0; for (let i = 0; i < nr; i++) { const va = J.filter(j => j.a[i] > j.b[i]).length, vb = J.filter(j => j.b[i] > j.a[i]).length; if ((va > vb) === (P[i] >= .5)) ag++; }
+  const n = J.length ? J.length + 1 : 4;
+  return `<div class="sc-grid" style="grid-template-columns:repeat(${n},minmax(0,1fr))">${cards}${J.length ? `<div class="sc-box"><i>Point deductions</i>${dl.length ? esc(dl.join(', ')) : 'None'}</div><div class="sc-box" style="grid-column:span 2"><i>Result</i>${esc(f.result)}${f.note ? `<div class="sm">${esc(f.note)}</div>` : ''}</div><div class="sc-box"><i>Model vs the judges</i>Agreed with the majority on ${ag} of ${nr} rounds</div>` : `<div class="sc-box" style="grid-column:span 2"><i>Result</i>${esc(f.result)}${f.note ? `<div class="sm">${esc(f.note)}</div>` : ''}</div>`}</div>`;
+}
+function scLoad(){
+  const got = {};
+  document.querySelectorAll('.scards').forEach(async el => {
+    try { const d = el.dataset.d, j = await (got[d] = got[d] || fetch('blog/data/scorecards/' + d + '.json', { cache: 'no-cache' }).then(r => r.json())); el.insertAdjacentHTML('beforeend', scardHtml(j.fights[el.dataset.f])); } catch (e) { el.remove(); }
+  });
+}
 function xLoad(){
   if (!document.querySelector('.xpost')) return;
   if (window.twttr && twttr.widgets) { twttr.widgets.load(document.getElementById('main')); return; }
@@ -129,6 +193,7 @@ function md(src){
     if (!l.trim()){ i++; continue; }
     let m;
     if ((m = X_LINE.exec(l))){ out.push(xpost(m[1], m[2])); i++; continue; }
+    if ((m = SC_LINE.exec(l))){ out.push(`<div class="scards" data-d="${m[2]}" data-f="${m[3]}"><div class="ttl">${esc(m[1])}</div></div>`); i++; continue; }
     if ((m = /^(#{1,3})\s+(.*)$/.exec(l))){ const n = Math.min(3, m[1].length + 1); out.push(`<h${n}>${inline(m[2])}</h${n}>`); i++; continue; }
     if (isTable(l, L[i+1])){
       const row = r => r.trim().replace(/^\||\|$/g, '').split('|').map(c => c.trim());
@@ -148,7 +213,7 @@ function md(src){
       out.push(m2 ? `<div class="mybet"><span class="lbl">\ud83c\udfaf AAtrain's bet</span>${inline(m2[1])}</div>` : `<blockquote>${inline(s)}</blockquote>`); continue;
     }
     if (/^---+\s*$/.test(l)){ out.push('<hr>'); i++; continue; }
-    const p = []; while (i < L.length && L[i].trim() && !X_LINE.test(L[i]) && !/^(#{1,3}\s|>|\s*[-*]\s|\s*\d+[.)]\s)/.test(L[i]) && !isTable(L[i], L[i+1])){ p.push(L[i]); i++; }
+    const p = []; while (i < L.length && L[i].trim() && !X_LINE.test(L[i]) && !SC_LINE.test(L[i]) && !/^(#{1,3}\s|>|\s*[-*]\s|\s*\d+[.)]\s)/.test(L[i]) && !isTable(L[i], L[i+1])){ p.push(L[i]); i++; }
     const ph = inline(p.join(' '));
     out.push(/^(\s*<img class="mdimg[^>]*>\s*)+$/.test(ph) ? `<div class="imgrow">${ph}</div>` : `<p>${ph}</p>`);
   }
@@ -210,7 +275,7 @@ async function showPost(slug){
     </article>
     ${others.length ? `<h2 class="sec">More posts</h2><div class="posts">${others.map(p => `<a class="pc" href="blog.html?p=${encodeURIComponent(p.slug)}"><div class="k">${esc(KIND[p.kind] || p.kind)} · ${esc(day(p.date))}</div><h3>${esc(p.title)}</h3><p>${esc(p.summary || '')}</p></a>`).join('')}</div>` : ''}`;
   window.scrollTo(0, 0);
-  xLoad();
+  xLoad(); scLoad();
 }
 boot();
 </script>
