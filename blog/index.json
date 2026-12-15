@@ -3,13 +3,13 @@
  "posts": [
   {
    "slug": "2026-12-15-ncaab-preview",
-   "title": "Tuesday hoops: one Under fits the rule, and a lot of blowouts",
+   "title": "Tuesday hoops: Monmouth +7.5, and one Under fits the rule",
    "writer": "tess",
    "sport": "ncaab",
    "kind": "preview",
    "date": "2026-12-15",
    "published": "2026-12-15T17:22:33Z",
-   "summary": "Mount St. Mary's @ Creighton Under 151.5 is the only total that fits the rule, as a model lean; Monmouth has the one side gap worth reading, and AAtrain has no CBB bets on the slate.",
+   "summary": "AAtrain is on Monmouth +7.5 with the model at Siena by 2, and Mount St. Mary's @ Creighton Under 151.5 is the only total that fits the rule, as a model lean.",
    "games": [
     "Mount St. Mary's @ Creighton",
     "Weber State @ BYU",
@@ -23,7 +23,13 @@
     "Mercer @ New Mexico",
     "North Carolina @ NC State"
    ],
-   "aatrain_bets": []
+   "aatrain_bets": [
+    "Monmouth +7.5 -107"
+   ],
+   "day_bets": [
+    "monmouth|monmouth|+7.5|spread"
+   ],
+   "updated": "2026-12-15T21:04:08Z"
   },
   {
    "slug": "2026-12-15-ncaab-recap",

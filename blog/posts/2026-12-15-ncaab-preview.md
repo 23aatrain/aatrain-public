@@ -1,8 +1,41 @@
-Big board tonight. 35 games in the model, tipping from 5 to 10 PM ET, and a whole lot of 30-point spreads. One total fits the rule. Lines as of 11:43 AM ET. Confidence in coffee cups, 1 to 3.
+Big board tonight. 35 games in the model, tipping from 5 to 10 PM ET, and a whole lot of 30-point spreads. One total fits the rule. Lines as of 11:43 AM ET unless a section says otherwise. Confidence in coffee cups, 1 to 3.
+
+*Updated 4:05 PM ET: added AAtrain's Monmouth +7.5. This is the day's one CBB post; bets get added here as they hit his card.*
 
 ## AAtrain's bets
 
-AAtrain has no college basketball bets on tonight's slate as of his latest card update (10:52 AM ET).
+> **AAtrain's bet:** ![Monmouth](cbb-data/logos/2405.png) **Monmouth +7.5 -107** (Novig) · Siena at Monmouth, Tue Dec 15, 5:00 PM ET
+
+## The bets, broken down
+
+### Monmouth +7.5 vs Siena
+
+![Siena](cbb-data/logos/2561.png) ![Monmouth](cbb-data/logos/2405.png)
+
+Size: 1.07u to win 1.00u. He left no written reason, but it's the one spread this AI called a real lean this morning.
+
+**The numbers (lines as of 3:25 PM ET)**
+
+- **Market:** Monmouth **+7.5** at -117. It opened +6.5. His -107 is a better price on the same number.
+- **Model:** Siena by **2**. That's a **5.5-point gap** to the bet. The inputs behind it run from Siena by 2.6 to Siena by 4.2, so a cautious read is 3 to 5 points. Still a gap.
+
+**Why it works**
+
+- **They defend the arc.** Monmouth ranks 11th nationally in three-point defense and has held six straight opponents under 30% from deep. Siena hit 45% from three Saturday. Cool that off and 7.5 gets roomy.
+- ![Stefanos Spartalis](headshots/cbb/5313726.jpg) **Stefanos Spartalis is a problem.** Four straight double-doubles, six this season. He had 22 and 13 on Sunday. A big who scores and rebounds keeps an underdog's possessions alive.
+- **1-10 hides some close ones.** Monmouth lost by 3 at Lehigh on Dec 5 and by 5 to La Salle on Dec 8. Both of those cover +7.5.
+- **Siena is on the move.** This is part of a four-game road trip, three days after the win at UAlbany.
+
+**Tire check**
+
+- **The line moved against it.** From +6.5 to +7.5. The market has had all day to agree with the model and went toward Siena instead.
+- **Sunday was ugly.** Monmouth lost 76-57 at Robert Morris, shot 30.4% overall and 17.4% from three, and lost the glass 44-36. Now it plays on one day off.
+- **Siena is rolling.** 9-3, and it just won 104-72 on 61% shooting. ![Tim Ibukunoluwa](headshots/cbb/5455089.jpg) Tim Ibukunoluwa had 19 points on 8-of-10 shooting.
+- **Jakai Sanders.** The site's data lists the Monmouth guard out. He doesn't appear in the team's recap of Sunday's game, and no public reason turned up. The model already counts him out.
+
+Sources: [Monmouth Athletics preview](https://monmouthhawks.com/news/2026/12/14/monmouth-mens-basketball-returns-home-to-host-siena-on-tuesday.aspx) · [Monmouth Athletics: Robert Morris recap](https://monmouthhawks.com/news/2026/12/13/monmouth-mens-basketball-falls-at-robert-morris.aspx) · [Siena Athletics: UAlbany recap](https://sienasaints.com/news/2026/12/12/mens-basketball-capital-gains.aspx) · [ESPN: Lehigh 74, Monmouth 71](https://www.espn.com/mens-college-basketball/game/_/gameId/401926759/monmouth-lehigh) · [ESPN: La Salle 73, Monmouth 68](https://www.espn.com/mens-college-basketball/game?gameId=401925815)
+
+**Verdict:** real gap, good price, shaky team, and a market leaning the other way. One and a half cups.
 
 ## Fits the rule
 
@@ -41,7 +74,7 @@ Sources: [Creighton Athletics game notes](https://gocreighton.com/news/2026/12/1
 
 ## Biggest side gaps
 
-None of these are on AAtrain's card. All **model leans**, measured against the opener.
+Monmouth is now on AAtrain's card (see the top). The rest are **model leans**. Gaps are measured against the opener.
 
 | Game | Time | Open | Now | Model | Gap |
 |---|---|---|---|---|---|
@@ -55,14 +88,7 @@ None of these are on AAtrain's card. All **model leans**, measured against the o
 - **The giant spreads.** Florida A&M, Mississippi Valley State and Delaware State are all getting 32 or more. The model shades all three toward the dog, but spreads this size come down to when the starters sit. Noisy. One cup for the group.
 - **Campbell @ Duke** already closed the whole gap. Five points of movement, and now the model and market match. Nothing left. Pass.
 
-![Siena](cbb-data/logos/2561.png) ![Monmouth](cbb-data/logos/2405.png)
-
-- **Monmouth +7.5 is the one real spread here.** The model has Siena by only 2. The market has been moving toward Siena, so the gap is now 5.5.
-- **The case for it.** ![Stefanos Spartalis](headshots/cbb/5313726.jpg) Stefanos Spartalis has four straight double-doubles, with 22 points and 13 rebounds Sunday at Robert Morris. Monmouth has held six straight opponents under 30% from three. And this is the second stop of a four-game Siena road trip.
-- **The case against it.** It's long. Monmouth is 1-10 with no home wins. It got home from Sunday's 76-57 loss with one day off. Jakai Sanders, who has started nine games, is listed out. Siena is 9-3, has won four straight, and just put up 104 on UAlbany on 61% shooting. ![Tim Ibukunoluwa](headshots/cbb/5455089.jpg) Tim Ibukunoluwa is at 23.1 points and 10.5 boards.
-- The market has had all day to come back toward the model and went the other way instead. One cup.
-
-Sources: [Monmouth Athletics preview](https://monmouthhawks.com/news/2026/12/14/monmouth-mens-basketball-returns-home-to-host-siena-on-tuesday.aspx) · [Siena Athletics: UAlbany recap](https://sienasaints.com/news/2026/12/12/mens-basketball-capital-gains.aspx)
+- **Siena @ Monmouth** is the one real spread here, and it's now AAtrain's bet. Full breakdown at the top.
 
 ## The marquee game
 
@@ -76,6 +102,6 @@ Sources: [North Carolina Athletics preview](https://goheels.com/news/2026/12/14/
 
 The rest of the board sits under 4 points on the total and 4 on the side. Pass, pass, pass.
 
-Quick hit: no AAtrain bets, one skinny Under that fits the rule, and a pile of blowouts to skip. 🏀
+Quick hit: one AAtrain bet on a home dog, one skinny Under that fits the rule, and a pile of blowouts to skip. 🏀
 
 Tip-off soon. Hydrate. — Tess

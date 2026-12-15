@@ -18,7 +18,9 @@ below. They do **not** save AI posts as drafts in prop-card's `blog-drafts/`.
   updated **in place** (same slug and position, original `published` time kept, `updated` set to now); an AI writer's post he
   edits keeps the writer's byline with `edited_by` "aatrain", or becomes his (`writer` "aatrain", `drafted_by` the AI writer)
   if he picks his own byline. Scheduled runs never overwrite or rewrite a post that has `updated` or `edited_by` set, or whose
-  `writer` is "aatrain".
+  `writer` is "aatrain". Two kinds of post are the exception, because runs update them by design (and set `updated` themselves):
+  game posts and the daily CBB post (below). If one of those has `edited_by` set, a run only adds or removes a bet's callout and
+  section and leaves every other word as he wrote it; if its `writer` is "aatrain", leave it alone.
 - **AAtrain's own posts and edits:** he can still write or edit in the editor. A draft he marks "ready" is published by the
   hourly Blog it run exactly as written (never edited): `blog/posts/<slug>.md` = `body`; an entry at the top of
   `blog/index.json` with `writer` "aatrain" and `drafted_by` = the draft's `drafted_by` if its `byline` is "aatrain" (or
@@ -35,7 +37,8 @@ below. They do **not** save AI posts as drafts in prop-card's `blog-drafts/`.
   "date": "YYYY-MM-DD" (ET), "published": ISO UTC, "summary": one sentence, "games": ["Away @ Home", ...],
   "aatrain_bets": ["Navy ML -122", ...] (AAtrain's own bets in the post, short form; [] if none),
   "requests": [request ids] (only on posts written for a Blog it request)}`
-- Slug: `<date>-<sport>-<kind>[-<short name>]`, lowercase, letters, digits and dashes only. Never overwrite a published post;
+- Slug: `<date>-<sport>-<kind>[-<short name>]`, lowercase, letters, digits and dashes only. Never overwrite a published post
+  (except game posts and the daily CBB post, which are updated in place);
   a correction gets a line at the top: "**Correction (<date>):** ...".
 
 ## Images: team logos and player photos (Dec 11 2026, Aidan: "use both player and team images")
@@ -63,13 +66,22 @@ Where they go:
   the bet or the read, not every name.
 - Alt text is the team or player name. No other images (no web photos, no charts as images).
 
-## X highlight posts (Dec 14 2026, Aidan: "include twitter posts for highlights")
+## X highlight posts (Dec 14 2026, Aidan: "include twitter posts for highlights"; Dec 15 2026: in every sport's bet recaps)
 
-- In recaps (UFC especially), official highlight posts from X can be embedded: put a line that is **only** a Markdown link to
+- **Every bet recap, in every sport (NFL, CFB, CBB, UFC), looks for relevant X posts**: for each graded AAtrain bet, one or two
+  posts that show why it won or lost (the game-winner, the player's big play, the final), placed in that bet's section. Search
+  with WebSearch limited to x.com, by team account, player and final score. If nothing official turns up for a game, leave it
+  out and say nothing; never hold a recap for it.
+- **Check that the post is from that game.** Search often returns old posts. The date is in the status id: in Python,
+  `((id >> 22) + 1288834974657) / 1000` is its Unix time; it must fall between tip/kickoff and the recap, and its text must
+  match the game. Skip posts from betting, picks or fan accounts.
+- In recaps, official highlight posts from X can be embedded: put a line that is **only** a Markdown link to
   the post, on its own with a blank line before and after: `[Tafa's knockout of Pasley (UFC on Paramount+ on X)](https://x.com/UFConParamount/status/2131906360501571890)`.
   The page shows it as an embedded post (if X doesn't load, the label stays a plain link).
-- Use only official accounts (UFC, UFC News, UFC on Paramount+, leagues, teams) and real post URLs: for UFC, the card's
-  `ufc-clips.json` first, then a search that shows the exact post. Never guess or build a status URL. One to three per fight.
+- Use only official accounts (UFC, UFC News, UFC on Paramount+, leagues, conferences, teams, and the networks that carry the
+  games, e.g. ESPN, CBS Sports, FOX) and real post URLs: for UFC, the card's
+  `ufc-clips.json` first, then a search that shows the exact post. Never guess or build a status URL. One to three per fight, one or two per
+  game bet.
 - UFC fighter photos show as squares (head and shoulders), not circles.
 
 ## AAtrain's bets come first (highlighted)
@@ -119,7 +131,8 @@ API `repos/23aatrain/prop-card/contents/blog-requests`). Fields: `id`, `sport`, 
   feed (he removed it from his card); in that second case add its id to `withdrawn_requests` so it isn't checked again. Every run (the
   daily writers' run and the request check) writes a post for each request that isn't done, then adds its id there.
   Never edit or delete the request files.
-- One post per request: `kind` "bet", slug `<date>-<sport>-bet-<short name>`, by the sport's writer. Title names the
+- **CBB is different:** its requests go into the daily CBB post, never a post of their own (see "The daily CBB post").
+- One post per request (NFL, CFB, UFC): `kind` "bet", slug `<date>-<sport>-bet-<short name>`, by the sport's writer. Title names the
   bet. Open with the `## AAtrain's bet` callout for that bet, then **Why it works** from the full deep dive (at least
   3 searches, 2-4 insights, Sources line), the model's numbers for the game from the site's data, AAtrain's own
   "Why this bet" reason in the writer's words (`why`; it's his, so it can be quoted), a "tire check" of what could
@@ -127,6 +140,28 @@ API `repos/23aatrain/prop-card/contents/blog-requests`). Fields: `id`, `sport`, 
 - Two requests for the same bet (same id) get one post, unless the earlier post was written before the game and the
   bet has since been graded; then write the recap and list the id again.
 - Use the bet exactly as the request gives it (book, price, units). Never mention dollars, even if a request's text has them.
+
+## The daily CBB post (Dec 15 2026, Aidan: "keep a daily CBB blog and add to it if any bets are added instead of making new blogs for each bet")
+
+College basketball gets **one post per day**: Tess's `<date>-ncaab-preview`. Every CBB bet for that day's games lives in it. **Never
+write a separate CBB bet or game post** (`<date>-ncaab-bet-...`, `<date>-ncaab-game-...`). The morning-after recap stays its own post.
+
+- **The daily writers' run** (12:17 PM ET) writes it as usual, with every AAtrain bet on that date's games.
+- **The hourly run** compares the CBB feed's bets for today's games with the entry's `day_bets` and updates the same post when they
+  differ. No Blog it tap is needed. It starts the post itself only when it's after 1:00 PM ET, the post is missing, and he has a
+  bet on a game that hasn't tipped.
+- **Layout:** intro; `## AAtrain's bets` with one callout per bet; `## The bets, broken down` with one `### <bet> vs <opponent>`
+  section per bet (numbers, Why it works, Tire check, Sources, one-line verdict; full deep dive); then the slate. Under the
+  intro, one italic line: "*Updated <time> ET: added <bet>. ...*" (replace it on each update). Fix any slate text the new bet makes
+  wrong ("no bets", "model lean"), and move a game's write-up into the bet section rather than saying it twice. Match
+  `blog/posts/2026-12-15-ncaab-preview.md`.
+- **Index entry:** same slug, place and `published`; `updated` = now; refresh `title`, `summary`, `aatrain_bets`; `day_bets` = sorted
+  bet keys `<team, or matchup for a total>|<side>|<line>|<type>`, lowercase ([] if none).
+- **Removed bets:** if he takes a bet off his card before tip, take out its callout and section. After a game tips, its section
+  stays as written. A bet that was on his card before tip but reached the run after it is still added, with a note that the game
+  had started (no live score, no hindsight).
+- **Blog it taps on CBB bets (and games)** never make a new post: once the bet is in its game day's post (or that day's recap, if
+  it's already graded), add the request id to that entry's `requests`. A tap for a later day's game waits for that day's post.
 
 ## Deep dive: research every bet explanation
 
