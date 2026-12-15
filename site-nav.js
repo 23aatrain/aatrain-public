@@ -36,6 +36,8 @@
       { href: 'ufc-edge.html', label: 'Edge sheet', desc: 'Fight-by-fight model odds, the plays and backtested angles' } ] },
     { id: 'golf', label: 'Golf', icon: '\u26f3', pages: [
       { href: 'golf-live.html', label: 'Live tracker', desc: 'Live hole scoring and follow a group' } ] },
+    { id: 'record', label: 'Model record', icon: '\ud83d\udcc8', pages: [
+      { href: 'model-history.html', label: 'Model record', desc: 'Every pick the models logged before the game, graded' } ] },
     { id: 'blog', label: 'Blog', icon: '\ud83d\udcf0', pages: [
       { href: 'blog.html', label: 'AI writers', desc: 'Previews, recaps and weekly edges from the models' } ] },
     { id: 'tools', label: 'Tools', icon: '\ud83d\udee0\ufe0f', pages: [
