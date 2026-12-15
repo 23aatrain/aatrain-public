@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en" data-sport="nfl">
 <head>
-<script src="public-names.js"></script><script src="public.js"></script><meta property="og:title" content="NFL Prop Card Live"><meta property="og:site_name" content="AAtrain Sports"><meta property="og:description" content="Free betting models, team grades and a line shop, plus every AAtrain bet tracked in units."><meta property="og:image" content="https://aatrainsports.aatrain.workers.dev/aatrain-sports-logo.png"><meta name="twitter:card" content="summary">
+<script src="public-names.js"></script><script src="public.js"></script><meta property="og:title" content="NFL Prop Card Live"><meta property="og:site_name" content="AAtrain Sports"><meta property="og:description" content="Free betting models, team grades, playoff sims and a line shop: what the models say is worth betting."><meta property="og:image" content="https://aatrainsports.aatrain.workers.dev/aatrain-sports-logo.png"><meta name="twitter:card" content="summary">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>NFL Prop Card Live</title>
@@ -229,7 +229,7 @@ body::after{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;back
 <div class="wrap">
   <header>
     <span class="eyebrow"><span class="dot" id="dot"></span>NFL player props · live</span>
-    <h1 id="title">This week's card</h1>
+    <h1 id="title">Pre-game board</h1>
     <div class="meta" id="meta"></div>
     <p id="status">Loading…</p>
   </header>
@@ -1143,7 +1143,7 @@ start();
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const am = o => o == null || o === '' ? '' : (+o > 0 ? '+' + (+o) : String(+o));
   const pts = e => e == null ? '—' : (e > 0 ? '+' : '') + (e * 100).toFixed(1);
-  const ST = { bet: ['bet', 'The bet'], profitable: ['good', 'Profitable'], negative: ['bad', 'Negative edge'], 'no edge': ['', 'No backtested edge'], 'model disagrees': ['', 'Model projects the other side'], 'no model': ['', 'No model'], 'no price': ['', 'No price at your books'] };
+  const ST = { bet: ['bet', 'Top play'], profitable: ['good', 'Profitable'], negative: ['bad', 'Negative edge'], 'no edge': ['', 'No backtested edge'], 'model disagrees': ['', 'Model projects the other side'], 'no model': ['', 'No model'], 'no price': ['', 'No price at your books'] };
   const MK = { spread: 'Spread', total: 'Total', moneyline: 'Moneyline', teamtotal: 'Team total' };
   const range = (vs, sign) => { const f = v => sign && v > 0 ? '+' + v : String(v); const u = [...new Set(vs.filter(v => v != null && v !== '').map(Number))].sort((a, b) => sign ? b - a : a - b); return !u.length ? '' : u.length === 1 ? f(u[0]) : f(u[0]) + ' to ' + f(u[u.length - 1]); };
   let D = null;
