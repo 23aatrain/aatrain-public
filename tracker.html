@@ -107,6 +107,12 @@ details>summary{cursor:pointer;font-weight:700}
     </form>
   </section>
 
+  <section class="card aa" id="aaCard">
+    <h2>Follow AAtrain's open plays</h2>
+    <p class="hint">AAtrain's bets that haven't started yet. Copy one into your tracker at the price you actually get.</p>
+    <div id="aaList"><p class="empty">Loading…</p></div>
+  </section>
+
   <section class="card">
     <div class="row" style="justify-content:space-between"><h2 style="margin:0">My bets</h2><button class="sm" id="gradeBtn" type="button">Check scores now</button></div>
     <div class="tabs" id="tabs" style="margin-top:10px"></div>
@@ -419,7 +425,7 @@ async function loadAA(){
   box.innerHTML = aaPlays.length ? aaPlays.map((p, i) => `<div class="play"><div><b>${esc(LEAGUES[p.league])} · ${esc(p.desc)}</b> ${p.odds ? esc(fmtA(p.odds)) : ''}<div class="hint">${esc(p.game || '')}${p.start ? ' · ' + esc(whenET(p.start)) : ''}${p.book ? ' · ' + esc(p.book) : ''}</div></div><button class="sm" data-aa="${i}" type="button">Copy to my tracker</button></div>`).join('')
     : '<p class="empty">No open plays right now. New ones show up here as AAtrain adds them.</p>';
 }
-$('#aaList')?.addEventListener('click', async e => {
+$('#aaList').addEventListener('click', async e => {
   const open = e.target.closest('[data-aa]'), go = e.target.closest('[data-aago]'), x = e.target.closest('[data-aax]');
   if (x){ x.closest('.cp').remove(); return; }
   if (open){   // ask for the price and stake the visitor actually got
@@ -551,7 +557,7 @@ $('#wipe').addEventListener('click', () => {
 });
 $('#gradeBtn').addEventListener('click', () => gradeAll(true));
 
-renderAll(); loadGames(); gradeAll(false);   // Dec 14 2026: AAtrain's open plays are no longer shown on the public site
+renderAll(); loadGames(); loadAA(); gradeAll(false);
 setInterval(() => gradeAll(false), 5 * 60 * 1000);
 </script>
 </body>

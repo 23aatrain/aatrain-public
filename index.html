@@ -5,9 +5,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>AAtrain Sports</title>
-<meta name="description" content="Free sports betting models, team grades, playoff sims and a line shop: what the models say is worth betting, priced at your books.">
+<meta name="description" content="Free sports betting models, team grades, playoff sims and a line shop, plus every AAtrain bet tracked in units.">
 <meta property="og:title" content="AAtrain Sports"><meta property="og:site_name" content="AAtrain Sports">
-<meta property="og:description" content="Free betting models, team grades, playoff sims and a line shop: what the models say is worth betting.">
+<meta property="og:description" content="Free betting models, team grades and a line shop, plus every AAtrain bet tracked in units.">
 <meta property="og:image" content="https://aatrainsports.aatrain.workers.dev/aatrain-sports-logo.png"><meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,7 +42,7 @@ h2.sec{font-family:var(--display);font-weight:400;font-size:34px;letter-spacing:
 .rc{display:block;text-decoration:none;color:var(--fg);background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--line);border-radius:16px;padding:14px 16px}
 .rc:hover{border-color:var(--accent)}
 .rc .lg{font-family:var(--cond);font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-size:13px}
-.rc .u{font-family:var(--display);font-size:32px;line-height:1;margin:4px 0 2px}
+.rc .u{font-family:var(--display);font-size:40px;line-height:1;margin:4px 0 2px}
 .rc .u.up{color:var(--up)} .rc .u.down{color:var(--down)}
 .rc .m{color:var(--muted);font-size:14px}
 .how{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
@@ -61,6 +61,12 @@ h2.sec{font-family:var(--display);font-weight:400;font-size:34px;letter-spacing:
 .links .t{font-family:var(--cond);font-weight:700;font-size:17px;letter-spacing:.05em;text-transform:uppercase;line-height:1.1}
 .links .d{display:block;color:var(--muted);font-size:13px;line-height:1.3;margin-top:2px}
 .links .arr{margin-left:auto;color:var(--muted);font-size:18px}
+.mybets{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.mb{display:block;text-decoration:none;color:var(--fg);border:2px solid var(--accent);border-radius:16px;padding:12px 16px;background:color-mix(in srgb,var(--accent) 12%,var(--surface))}
+.mb:hover{transform:translateY(-1px)}
+.mb .lg{font-family:var(--cond);font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-size:13px}
+.mb b{display:block;font-family:var(--cond);font-size:22px;letter-spacing:.02em;line-height:1.15;margin:2px 0}
+.mb .m{color:var(--muted);font-size:14px}
 iframe.probe{position:absolute;width:1px;height:1px;left:-9999px;border:0;visibility:hidden}
 </style>
 <!-- GoatCounter visit stats. Open any page with ?me once to stop counting your own visits on that browser (?notme to undo). -->
@@ -70,36 +76,37 @@ iframe.probe{position:absolute;width:1px;height:1px;left:-9999px;border:0;visibi
 <body>
 <script src="site-nav.js"></script>
 <main class="wrap">
-  <div class="eyebrow">Models · edges · line shop</div>
+  <div class="eyebrow">Models · line shop · tracked bets</div>
   <h1 class="logo"><img src="aatrain-sports-logo.svg" alt="AAtrain Sports" width="459" height="150"></h1>
-  <p class="sub">Free sports betting tools: team grades that turn into point spreads, playoff and bracket sims, and a Line Shop that finds the best price at your sportsbooks. Every page shows what can be bet right now and how big the edge is.</p>
+  <p class="sub">Free sports betting tools: team grades that turn into point spreads, playoff and bracket sims, and a Line Shop that finds the best price at your sportsbooks. Every bet AAtrain places is tracked here too, win or lose, in units.</p>
   <a class="resume" id="resume" href="#"><div><small>Pick up where you left off</small><b id="resumeLabel"></b></div><span class="go" aria-hidden="true">→</span></a>
 
-  <h2 class="sec">🎯 What can be bet</h2>
-  <div class="rec" id="board">
-    <a class="rc" href="nfl.html"><div class="lg">🏈 NFL</div><div class="u">Pre-game board</div><div class="m">Player props and game lines the model rates this week, priced at your books</div></a>
-    <a class="rc" href="nfl-grades.html#week"><div class="lg">🏈 NFL</div><div class="u">This week</div><div class="m">Model spreads and totals vs the market, with line movement</div></a>
-    <a class="rc" href="cfb-week.html"><div class="lg">🏟️ College football</div><div class="u">This week</div><div class="m">Every game's model spread and total next to the current line</div></a>
-    <a class="rc" href="cbb-bets.html"><div class="lg">🏀 College basketball</div><div class="u">Potential bets</div><div class="m">Games where the model is 4+ points off the line, plus model totals</div></a>
-    <a class="rc" href="nba-bets.html"><div class="lg">⛹️ NBA</div><div class="u">Potential bets</div><div class="m">Upcoming games with model lines and the backtest behind them</div></a>
-    <a class="rc" href="nhl-bets.html"><div class="lg">🏒 NHL</div><div class="u">Potential bets</div><div class="m">Upcoming games with model lines, goalies and the backtest</div></a>
-    <a class="rc" href="ufc-edge.html"><div class="lg">🥊 UFC</div><div class="u">Edge sheet</div><div class="m">Fight-by-fight model odds, the plays and backtested angles</div></a>
+  <h2 class="sec">🎯 AAtrain's bets</h2>
+  <div class="mybets" id="mybets"><p class="sub" style="font-size:15px;margin:0">Loading…</p></div>
+  <p class="sub" style="font-size:14px;margin:8px 0 0">Bets AAtrain has placed that haven't started yet. Follow along in <a href="tracker.html" style="color:var(--accent)">My tracker</a>.</p>
+
+  <h2 class="sec">Track record</h2>
+  <div class="rec" id="rec">
+    <a class="rc" href="nfl-history.html" data-src="nfl-history.html"><div class="lg">🏈 NFL</div><div class="u">…</div><div class="m">Loading…</div></a>
+    <a class="rc" href="cfb-history.html" data-src="cfb-history.html"><div class="lg">🏟️ College football</div><div class="u">…</div><div class="m">Loading…</div></a>
+    <a class="rc" href="cbb-history.html" data-src="cbb-history.html"><div class="lg">🏀 College basketball</div><div class="u">…</div><div class="m">Loading…</div></a>
+    <a class="rc" href="ufc.html#history" data-ufc="ufc.html"><div class="lg">🥊 UFC</div><div class="u">…</div><div class="m">Loading…</div></a>
   </div>
-  <p class="sub" style="font-size:14px;margin:8px 0 0">Check any price in the <a href="lines.html" style="color:var(--accent)">Line Shop</a> before you bet: pick your books once and every page uses them.</p>
+  <p class="sub" style="font-size:14px;margin:8px 0 0">Every graded bet, in units won or lost. Tap a sport for the full history.</p>
   <a class="resume on" href="tracker.html" style="margin-top:16px"><div><small>Free · no account</small><b>Track your own bets</b><div style="color:var(--muted);font-size:14px">Record, units, ROI and closing line value. Grades itself from final scores.</div></div><span class="go" aria-hidden="true">→</span></a>
 
   <h2 class="sec">Start here</h2>
   <div class="how">
     <div><b>Team grades</b><p>Every team gets a 1–100 grade. The gap between two teams, plus home field, is the model's point spread. When it differs a lot from the market, that's an edge.</p></div>
-    <div><b>Edge</b><p>How much better a bet's true chance is than the price implies. The pages flag a play only when the model and its backtest say it's profitable at the current price.</p></div>
+    <div><b>Edge</b><p>How much better a bet's true chance is than the price implies. A bet only makes AAtrain's card when the model and backtests say it's profitable.</p></div>
     <div><b>Units</b><p>Bets are shown in units, not dollars. 1 unit is whatever you choose to risk on a normal bet; many bettors use 1% of their bankroll.</p></div>
     <div><b>Line Shop</b><p>Type the bets you're thinking about and see every line and price side by side at the books you pick. A half point or 10 cents adds up.</p></div>
     <div><b>Analysts</b><p>Some cards note how many profitable analysts (by backtested record at that bet type) took the same side. They're counted, not named.</p></div>
-    <div><b>My tracker</b><p>Log your own bets and see your record, units, ROI and how often you beat the closing line.</p></div>
-    <div><b>Potential bets</b><p>Each sport has a page of what can be bet right now: the model's line, the best current price and the size of the edge. Lines move, so re-check before you bet.</p></div>
+    <div><b>My tracker</b><p>Log your own bets, or copy AAtrain's, and see your record, units, ROI and how often you beat the closing line.</p></div>
+    <div><b>Bet card</b><p>Each sport's bet card shows AAtrain's live bets with scores, plus a pre-game board of other plays. Results land in Bet history.</p></div>
   </div>
 
-  <h2 class="sec">Every page, by sport</h2>
+  <h2 class="sec">Pick a sport</h2>
   <div class="grid" id="grid"></div>
 </main>
 <script>
@@ -128,6 +135,108 @@ iframe.probe{position:absolute;width:1px;height:1px;left:-9999px;border:0;visibi
     }
   } catch (e) {}
 
+  // AAtrain's open bets: the same public sheets the bet cards read
+  (function () {
+    var FEEDS = {
+      ncaaf: ['College football', 'cfb.html', 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTHqNMre3mm5QcYdwBR4BrFavVzSPaDZUKKXdq4L_pLrgsXylKwTUm3dRDG7Iehzl7Moy2V6QTfaxIq/pub?output=csv'],
+      ncaab: ['College basketball', 'cbb.html', 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSXQQk4TmSsldUFqSnaoP-WppcKUHqd9AJiQ1DCLYUNVw2NBR4HBTYd1rXyYvJIfcDmagjsgQKlfhMN/pub?gid=0&single=true&output=csv'],
+      ufc: ['UFC', 'ufc.html', 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRh_THlcmqAy7wyBjr-m4bEveLMNB-vbmKJfgzxejyBgaFZz-w15E8mFYWXNQ3pNZ7bBf0AGYq1ny_l/pub?output=csv'],
+      nfl: ['NFL', 'nfl.html', 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRFDjXnJ_DHrTGWyx9-s4oyjqhQHyQ2ZCoBw_Iwkm2ZP2RylC5r2nt_t9eIWGHy7rTfx0FFplBZOcb2/pub?gid=0&single=true&output=csv']
+    };
+    function csv(t) {
+      var rows = [], row = [], f = '', q = false;
+      for (var i = 0; i < t.length; i++) { var c = t[i];
+        if (q) { if (c === '"') { if (t[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
+        else if (c === '"') q = true; else if (c === ',') { row.push(f); f = ''; }
+        else if (c === '\n' || c === '\r') { if (c === '\r' && t[i + 1] === '\n') i++; row.push(f); rows.push(row); row = []; f = ''; }
+        else f += c; }
+      if (f || row.length) { row.push(f); rows.push(row); }
+      var h = (rows.shift() || []).map(function (s) { return s.trim(); });
+      return rows.filter(function (r) { return r.some(Boolean); }).map(function (r) { var o = {}; h.forEach(function (k, i) { o[k] = (r[i] || '').trim(); }); return o; });
+    }
+    function ymdET(d) { var p = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(d); var g = function (x) { return p.find(function (y) { return y.type === x; }).value; }; return g('year') + g('month') + g('day'); }
+    function when(ymd, hm) {
+      ymd = String(ymd || '').replace(/-/g, ''); if (!/^\d{8}$/.test(ymd)) return null;
+      var m = /(\d{1,2}):(\d{2})\s*([AP]M)/i.exec(hm || ''), h = 12, mi = 0;
+      if (m) { h = (+m[1] % 12) + (/p/i.test(m[3]) ? 12 : 0); mi = +m[2]; }
+      for (var off = 5; off >= 4; off--) { var d = new Date(Date.UTC(+ymd.slice(0, 4), +ymd.slice(4, 6) - 1, +ymd.slice(6, 8), h + off, mi)); if (ymdET(d) === ymd) return d; }
+      return null;
+    }
+    var fmtA = function (a) { a = parseFloat(a); return isNaN(a) ? '' : (a > 0 ? '+' : '') + Math.round(a); };
+    var out = [];
+    Promise.all(Object.keys(FEEDS).map(function (lg) {
+      return fetch(FEEDS[lg][2]).then(function (r) { return r.text(); }).then(function (t) {
+        csv(t).forEach(function (r) {
+          if (r.result) return;
+          var bet, game, start;
+          if (lg === 'nfl') { if (!r.player) return; bet = r.player + (r.team ? ' (' + r.team + ')' : '') + ' ' + (r.side || '') + ' ' + r.line + ' ' + r.stat; game = r.game; start = when(r.date, r.kick); }
+          else if (lg === 'ufc') { if (!r.bet) return; bet = r.bet; game = r.fight; start = when(r.date, r.time); }
+          else { if (!r.bet) return; bet = r.bet; game = r.matchup; start = when(r.date, r.kickoff); }
+          if (start && start < Date.now()) return;
+          out.push({ lg: lg, bet: bet.replace(/\s+/g, ' ').trim(), odds: fmtA(r.odds), book: r.book, game: game, start: start });
+        });
+      }).catch(function () {});
+    })).then(function () {
+      var box = document.getElementById('mybets');
+      out.sort(function (a, b) { return (a.start || 0) - (b.start || 0); });
+      if (!out.length) { box.innerHTML = '<p class="sub" style="font-size:15px;margin:0">No open bets right now. New ones show up here as soon as AAtrain places them.</p>'; return; }
+      box.innerHTML = '';
+      out.forEach(function (x) {
+        var a = document.createElement('a'); a.className = 'mb'; a.href = FEEDS[x.lg][1];
+        var lg = document.createElement('div'); lg.className = 'lg'; lg.textContent = FEEDS[x.lg][0];
+        var b = document.createElement('b'); b.textContent = x.bet + (x.odds ? ' ' + x.odds : '');
+        var m = document.createElement('div'); m.className = 'm';
+        m.textContent = [x.game, x.start ? x.start.toLocaleString('en-US', { timeZone: 'America/New_York', weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' ET' : '', x.book].filter(Boolean).join(' \u00b7 ');
+        a.append(lg, b, m); box.appendChild(a);
+      });
+    });
+  })();
+
+  // UFC track record: the UFC page's History tab (bets from the Octagon Edge Sheet), all cards
+  [].forEach.call(document.querySelectorAll('.rc[data-ufc]'), function (card) {
+    var f = document.createElement('iframe'); f.className = 'probe'; f.setAttribute('aria-hidden', 'true'); f.tabIndex = -1;
+    f.src = card.dataset.ufc; document.body.appendChild(f);
+    var show = function (u, m, cls) { card.querySelector('.u').textContent = u; card.querySelector('.u').className = 'u ' + (cls || ''); card.querySelector('.m').textContent = m; };
+    var done = false, tries = 0, poll = setInterval(function () {
+      tries++;
+      try {
+        var w = f.contentWindow;
+        if (w && w.document.readyState === 'complete' && typeof w.eval('typeof loadHistoryTab') === 'string' && w.eval('typeof loadHistoryTab') === 'function' && !card.dataset.asked) {
+          card.dataset.asked = '1';
+          w.eval('loadHistoryTab()').then(function () {
+            var s = w.eval('hstats(HX.rows)');
+            var u = s.u, txt = (u > 0 ? '+' : u < 0 ? '\u2212' : '') + Math.abs(u).toFixed(2) + 'u';
+            var roi = s.roi == null ? '' : ' \u00b7 ' + (s.roi >= 0 ? '+' : '\u2212') + Math.abs(s.roi * 100).toFixed(1) + '% ROI';
+            show(txt, s.W + '-' + s.L + ' record' + roi + ' \u00b7 all cards', u > 0.0001 ? 'up' : u < -0.0001 ? 'down' : '');
+            done = true; clearInterval(poll); setTimeout(function () { f.remove(); }, 0);
+          }).catch(function () {});
+        }
+      } catch (e) {}
+      if (!done && tries > 60) { clearInterval(poll); show('\u2013', 'Open the UFC page for results'); f.remove(); }
+    }, 500);
+  });
+
+  // Track record: each sport's Bet history page works out its own record; read its summary tiles from a hidden copy.
+  [].forEach.call(document.querySelectorAll('.rc[data-src]'), function (card) {
+    var f = document.createElement('iframe'); f.className = 'probe'; f.setAttribute('aria-hidden', 'true'); f.tabIndex = -1;
+    f.src = card.dataset.src; document.body.appendChild(f);
+    var tries = 0, done = false;
+    var show = function (u, m, cls) { card.querySelector('.u').textContent = u; card.querySelector('.u').className = 'u ' + (cls || ''); card.querySelector('.m').textContent = m; };
+    var poll = setInterval(function () {
+      tries++;
+      try {
+        var tiles = f.contentDocument && f.contentDocument.querySelectorAll('#yTiles .tile');
+        if (tiles && tiles.length >= 3) {
+          var get = function (re) { for (var i = 0; i < tiles.length; i++) { var s = tiles[i].querySelector('span'); if (s && re.test(s.textContent)) return tiles[i].querySelector('b').textContent.trim(); } return ''; };
+          var units = get(/^units$/i), rec = get(/^record$/i), roi = get(/^roi/i);
+          var n = parseFloat(String(units).replace(/[\u2212\u2013]/g, '-').replace(/[^\d.\-+]/g, ''));
+          show(units || '–', (rec ? rec + ' record' : '') + (roi ? ' · ' + roi + ' ROI' : ''), n > 0 ? 'up' : n < 0 ? 'down' : '');
+          done = true;
+        }
+      } catch (e) {}
+      if (done || tries > 60) { clearInterval(poll); if (!done) show('–', 'Open the history page for results'); setTimeout(function () { f.remove(); }, 0); }
+    }, 500);
+  });
 })();
 </script>
 </body>
