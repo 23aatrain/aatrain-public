@@ -1133,6 +1133,38 @@
    "first_seen": "2026-11-29T02:05:00Z",
    "out_since": "2026-11-28",
    "note": "CB; chose not to play the Nov 28 regular-season finale (Centre Daily Times, Nov 29 UTC); On3 Dec 14-15: not expected to play in the Music City Bowl"
+  },
+  {
+   "team": "South Carolina",
+   "player": "Jacarrius Peak",
+   "reason": "draft opt-out",
+   "source": "https://www.on3.com/teams/south-carolina-gamecocks/news/south-carolina-football-bowl-opt-outs-2026/",
+   "first_seen": "2026-12-15T14:15:00Z",
+   "note": "OT; Beamer said Dec 15 he is opting out of the Birmingham Bowl and declaring for the draft"
+  },
+  {
+   "team": "South Carolina",
+   "player": "Vicari Swain",
+   "reason": "draft opt-out",
+   "source": "https://www.on3.com/teams/south-carolina-gamecocks/news/south-carolina-football-bowl-opt-outs-2026/",
+   "first_seen": "2026-12-15T14:15:00Z",
+   "note": "CB/PR; Beamer said Dec 15 he is opting out of the Birmingham Bowl and declaring for the draft"
+  },
+  {
+   "team": "South Carolina",
+   "player": "Fred Johnson",
+   "reason": "draft opt-out",
+   "source": "https://www.on3.com/teams/south-carolina-gamecocks/news/south-carolina-football-bowl-opt-outs-2026/",
+   "first_seen": "2026-12-15T14:15:00Z",
+   "note": "LB; also listed as JayR Johnson; Beamer said Dec 15 he is opting out of the Birmingham Bowl and declaring for the draft"
+  },
+  {
+   "team": "Florida Atlantic",
+   "player": "Josh Roberts",
+   "reason": "transfer portal",
+   "source": "https://www.wagertalk.com/news/college-football/uconn-vs-florida-atlantic-predictions-picks-odds-december-18-2026/",
+   "first_seen": "2026-12-09T16:24:00Z",
+   "note": "EDGE; portal plan first reported Dec 9 by 247Sports (https://x.com/ZBlostein247/status/2130700214092571033, time from the post ID); WagerTalk Dec 15 calls him FAU's only known opt-out"
   }
  ]
 }
