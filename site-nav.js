@@ -46,7 +46,8 @@
       { href: 'blog.html', label: 'AI writers', desc: 'Previews, recaps and weekly edges from the models' } ] },
     { id: 'tools', label: 'Tools', icon: '\ud83d\udee0\ufe0f', pages: [
       { href: 'lines.html', label: 'Line shop', desc: 'Best price across the books you pick, Novig and Kalshi' },
-      { href: 'tracker.html', label: 'My tracker', desc: 'Track your own bets: record, units, ROI and CLV' } ] },
+      { href: 'tracker.html', label: 'My tracker', desc: 'Track your own bets: record, units, ROI and CLV' },
+      { href: 'arb.html', label: 'Arb finder', desc: 'Two-book pairs that profit either way, after fees' } ] },
     { id: 'games', label: 'Games', icon: '\ud83c\udfae', pages: [
       { href: 'games.html', label: "Atrain's Games", desc: "You're the Ref and Call the Play" } ] }
   ];
