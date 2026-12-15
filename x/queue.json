@@ -1,4 +1,18 @@
 {
  "note": "Drafts for the AAtrain Sports X account, newest first. Written by scheduled Claude runs; see x/README.md. Nothing here is posted until Aidan presses Post on the review page linked in Discord.",
- "drafts": []
+ "drafts": [
+  {
+   "id": "2026-12-15-am",
+   "kind": "recap",
+   "title": "Morning recap: season records + Howard ML blog",
+   "created": "2026-12-15T13:56:45Z",
+   "posts": [
+    "Tuesday check-in ☕ AAtrain's season so far, wins and warts:\n\n🏀 CBB: 12-9, +2.1u\n🏈 NFL: 17-21, -3.18u (through Thursday)\n🏈 CFB: 61-61, -11u\n\nMonday's bets aren't graded on the card yet, so they're not in here.\n\n#CBB #GamblingX",
+    "On the blog: Tess took apart AAtrain's Howard ML +111 vs Towson before tip.\n\nThe market had Howard as a home dog. The model had them winning by 2.5. She covers why the gap was there, and what could go wrong.\n\nFull breakdown on the blog, link in bio."
+   ],
+   "bets": [
+    "Howard ML +111"
+   ]
+  }
+ ]
 }
