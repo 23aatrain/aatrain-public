@@ -2,6 +2,64 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-15-ncaab-preview",
+   "title": "Tuesday hoops: one Under fits the rule, and a lot of blowouts",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "preview",
+   "date": "2026-12-15",
+   "published": "2026-12-15T17:22:33Z",
+   "summary": "Mount St. Mary's @ Creighton Under 151.5 is the only total that fits the rule, as a model lean; Monmouth has the one side gap worth reading, and AAtrain has no CBB bets on the slate.",
+   "games": [
+    "Mount St. Mary's @ Creighton",
+    "Weber State @ BYU",
+    "Austin Peay @ Seattle U",
+    "Siena @ Monmouth",
+    "Incarnate Word @ Texas Tech",
+    "Florida A&M @ Saint Louis",
+    "Mississippi Valley State @ Mississippi State",
+    "Campbell @ Duke",
+    "Delaware State @ UConn",
+    "Mercer @ New Mexico",
+    "North Carolina @ NC State"
+   ],
+   "aatrain_bets": []
+  },
+  {
+   "slug": "2026-12-15-ncaab-recap",
+   "title": "CBB recap: Oregon State at the buzzer, Howard by a mile the wrong way",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "recap",
+   "date": "2026-12-15",
+   "published": "2026-12-15T17:22:33Z",
+   "summary": "Oregon State ML +115 won on a layup with two seconds left and Howard ML +111 lost by 29; the card is 13-10, +2.23u.",
+   "games": [
+    "Arizona State @ Oregon State",
+    "Towson @ Howard"
+   ],
+   "aatrain_bets": [
+    "Oregon State ML +115",
+    "Howard ML +111"
+   ]
+  },
+  {
+   "slug": "2026-12-15-nfl-recap",
+   "title": "Monday night recap: Dowdle's under cashes with room to spare",
+   "writer": "vic",
+   "sport": "nfl",
+   "kind": "recap",
+   "date": "2026-12-15",
+   "published": "2026-12-15T17:22:33Z",
+   "summary": "Rico Dowdle ran for 8 yards against a 30.5 line for +0.50u, leaving AAtrain 4-5 and +0.44u in Week 14 and 21-23, -1.37u on the season.",
+   "games": [
+    "PIT @ JAX"
+   ],
+   "aatrain_bets": [
+    "Rico Dowdle Under 30.5 Rushing Yards -115"
+   ]
+  },
+  {
    "slug": "2026-12-14-ncaab-bet-howard",
    "title": "Howard ML +111 vs Towson: the bet, broken down",
    "writer": "tess",
