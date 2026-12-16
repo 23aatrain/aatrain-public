@@ -37,6 +37,11 @@ EDITS = {
         (re.compile(r"FanDuel, [A-Za-z0-9, ]+ and [A-Za-z ]+ \(from Action Network's public odds\)"), "the sportsbooks you pick under My books (from Action Network's public odds)"),
     ],
 }
+EDITS['best-lines.js'] = [   # NBA and NHL potential bets: best line only at the visitor's books (Dec 16 2026)
+    (re.compile(r"const BOOKS = (\{69:'FanDuel'[^}]*\});"), r"const BOOKS = window.publicBooks ? window.publicBooks() : \1;"),
+    ("No book is at a playable price right now", "None of your books is at a playable price right now"),
+    ("no sportsbook price posted yet", "no price posted at your books yet"),
+]
 SL_COLS = re.compile(r"\n[ \t]*\{k:'sl(?:_s)?',h:'SportsLine',[^\n]*\},[ \t]*(?=\n)")   # SportsLine's own lines: paid data, not shown here
 for f in ('cfb-week.html', 'cfb-history.html', 'cfb-grades.html'):
     EDITS.setdefault(f, []).append((SL_COLS, ''))

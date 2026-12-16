@@ -21,6 +21,10 @@
   var SHARED = { skipgc: 1 };                               // GoatCounter's "don't count me" stays shared
   var BLOCK = /^(lineshop\.cfb(url|key)|nflgrades\.ghtoken)$|token|secret/i;
   try {
+    // the Potential bets pages write the grades page into themselves, so this script runs twice in one window: wrap storage only once,
+    // or every key gets a second 'pub:' and the visitor's books are never found
+    if (Storage.prototype.pubWrapped) throw 0;
+    Object.defineProperty(Storage.prototype, 'pubWrapped', { value: true });
     var S = Storage.prototype, gi = S.getItem, si = S.setItem, ri = S.removeItem;
     var pk = function (st, k) { k = String(k); return st === window.localStorage && !SHARED[k] ? 'pub:' + k : k; };
     S.getItem = function (k) { if (BLOCK.test(String(k))) return null; return gi.call(this, pk(this, k)); };
@@ -253,6 +257,12 @@
         b.innerHTML += '<br>Prices on the pre-game board are from your books only: ' + nm.join(', ') + '. <a href="lines.html" style="color:#ff8a3d">Change them in the Line Shop</a>.';
       }
       var nav = document.querySelector('.sn'); if (nav && nav.parentNode) nav.parentNode.insertBefore(b, nav.nextSibling); else document.body.insertBefore(b, document.body.firstChild);
+    }
+    if (!framed && /^(nba|nhl)-(grades|bets)\.html$/.test(PAGE) && !document.getElementById('pubBar')) {   // best lines (best-lines.js) come from the visitor's sportsbooks
+      var gb = document.createElement('div'); gb.id = 'pubBar'; gb.className = 'pub-bar';
+      var pb = window.publicBooks();
+      gb.innerHTML = 'Best lines on graded bets are from your sportsbooks only: ' + Object.keys(pb).map(function (k) { return pb[k]; }).join(', ') + '. <a href="lines.html" style="color:#ff8a3d">Change them in the Line Shop</a>.';
+      var gn = document.querySelector('.sn'); if (gn && gn.parentNode) gn.parentNode.insertBefore(gb, gn.nextSibling); else document.body.insertBefore(gb, document.body.firstChild);
     }
     if (!framed && SPORT_OF[PAGE] && !document.getElementById('pubBlog')) blogBox();
     if (PAGE === 'lines.html' && !document.getElementById('pubBooks')) booksPicker();
