@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T03:46:24Z",
+"updated": "2026-12-16T04:49:15Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -766,23 +766,26 @@
 "id": 298262,
 "league": "ncaab",
 "start": "2026-12-16T01:45:00.000Z",
-"status": "inprogress",
+"status": "complete",
 "away": "Sam Houston",
 "home": "Omaha",
-"home_spread": 2.5,
-"home_spread_odds": -125,
+"home_spread": 7.5,
+"home_spread_odds": -111,
 "open_home_spread": 3.5,
-"total": 141.5,
+"total": 151.5,
 "open_total": 149.5,
 "ml_away": -315,
 "ml_home": 252,
-"final": null
+"final": [
+71,
+67
+]
 },
 {
 "id": 298244,
 "league": "ncaab",
 "start": "2026-12-16T02:00:00.000Z",
-"status": "inprogress",
+"status": "complete",
 "away": "Weber State",
 "home": "BYU",
 "home_spread": -34.5,
@@ -792,13 +795,16 @@
 "open_total": 171.5,
 "ml_away": null,
 "ml_home": null,
-"final": null
+"final": [
+57,
+106
+]
 },
 {
 "id": 298247,
 "league": "ncaab",
 "start": "2026-12-16T02:00:00.000Z",
-"status": "inprogress",
+"status": "complete",
 "away": "Gardner-Webb",
 "home": "Wake Forest",
 "home_spread": -28.5,
@@ -808,13 +814,16 @@
 "open_total": 150.5,
 "ml_away": 3500,
 "ml_home": -10000,
-"final": null
+"final": [
+61,
+96
+]
 },
 {
 "id": 298256,
 "league": "ncaab",
 "start": "2026-12-16T02:00:00.000Z",
-"status": "inprogress",
+"status": "complete",
 "away": "Cal Poly",
 "home": "Colorado",
 "home_spread": -17.5,
@@ -822,31 +831,37 @@
 "open_home_spread": -15.5,
 "total": 158.5,
 "open_total": 156.5,
-"ml_away": 1800,
-"ml_home": -15000,
-"final": null
+"ml_away": 1139,
+"ml_home": -2642,
+"final": [
+79,
+99
+]
 },
 {
 "id": 301519,
 "league": "ncaab",
 "start": "2026-12-16T02:00:00.000Z",
-"status": "inprogress",
+"status": "complete",
 "away": "Clemson",
 "home": "S. Carolina",
-"home_spread": -2.5,
-"home_spread_odds": -125,
+"home_spread": -3.5,
+"home_spread_odds": -107,
 "open_home_spread": -6,
 "total": 134.5,
 "open_total": 137.5,
-"ml_away": 151,
+"ml_away": 157,
 "ml_home": -190,
-"final": null
+"final": [
+66,
+57
+]
 },
 {
 "id": 301520,
 "league": "ncaab",
 "start": "2026-12-16T02:00:00.000Z",
-"status": "inprogress",
+"status": "complete",
 "away": "Pacific",
 "home": "N. Mexico St",
 "home_spread": -2.5,
@@ -854,25 +869,31 @@
 "open_home_spread": -1.5,
 "total": 142.5,
 "open_total": 133.5,
-"ml_away": 1100,
-"ml_home": -5000,
-"final": null
+"ml_away": 129,
+"ml_home": -155,
+"final": [
+52,
+55
+]
 },
 {
 "id": 302810,
 "league": "ncaab",
 "start": "2026-12-16T02:00:00.000Z",
-"status": "inprogress",
+"status": "complete",
 "away": "Mercer",
 "home": "New Mexico",
 "home_spread": -21.5,
 "home_spread_odds": -110,
 "open_home_spread": -23.5,
-"total": 166.5,
+"total": 165.5,
 "open_total": 162.5,
 "ml_away": 1729,
-"ml_home": -3335,
-"final": null
+"ml_home": -8238,
+"final": [
+77,
+92
+]
 },
 {
 "id": 298246,
@@ -881,13 +902,13 @@
 "status": "inprogress",
 "away": "Austin Peay",
 "home": "Seattle",
-"home_spread": -15.5,
-"home_spread_odds": -121,
+"home_spread": -20.5,
+"home_spread_odds": -110,
 "open_home_spread": -14.5,
 "total": 147.5,
 "open_total": 145.5,
 "ml_away": 900,
-"ml_home": -5000,
+"ml_home": -13344,
 "final": null
 },
 {
@@ -946,12 +967,12 @@
 "away": "TN-Martin",
 "home": "Penn State",
 "home_spread": -7.5,
-"home_spread_odds": -116,
+"home_spread_odds": -109,
 "open_home_spread": -6.5,
 "total": 147.5,
 "open_total": 146.5,
 "ml_away": 275,
-"ml_home": -347,
+"ml_home": -350,
 "final": null
 },
 {
@@ -961,8 +982,8 @@
 "status": "scheduled",
 "away": "Sacred Heart",
 "home": "Georgetown",
-"home_spread": -22.5,
-"home_spread_odds": -109,
+"home_spread": -21.5,
+"home_spread_odds": -110,
 "open_home_spread": -22.5,
 "total": 161.5,
 "open_total": 161.5,
@@ -982,8 +1003,8 @@
 "open_home_spread": 3.5,
 "total": 141.5,
 "open_total": 140.5,
-"ml_away": -182,
-"ml_home": 150,
+"ml_away": -180,
+"ml_home": 145,
 "final": null
 },
 {
@@ -994,7 +1015,7 @@
 "away": "St. Peter's",
 "home": "Rutgers",
 "home_spread": -22.5,
-"home_spread_odds": -112,
+"home_spread_odds": -109,
 "open_home_spread": -23.5,
 "total": 135.5,
 "open_total": 134.5,
@@ -1026,12 +1047,12 @@
 "away": "FIU",
 "home": "UCF",
 "home_spread": -17.5,
-"home_spread_odds": -110,
+"home_spread_odds": -105,
 "open_home_spread": -17.5,
 "total": 167.5,
 "open_total": 166.5,
-"ml_away": 1000,
-"ml_home": -2000,
+"ml_away": 1048,
+"ml_home": -2049,
 "final": null
 },
 {
@@ -1063,7 +1084,7 @@
 "total": 140.5,
 "open_total": 140.5,
 "ml_away": 112,
-"ml_home": -135,
+"ml_home": -134,
 "final": null
 },
 {
@@ -1078,8 +1099,8 @@
 "open_home_spread": -2.5,
 "total": 163.5,
 "open_total": 162.5,
-"ml_away": 130,
-"ml_home": -155,
+"ml_away": 135,
+"ml_home": -160,
 "final": null
 },
 {
@@ -1090,12 +1111,12 @@
 "away": "Ohio",
 "home": "Ball State",
 "home_spread": 4.5,
-"home_spread_odds": -115,
+"home_spread_odds": -113,
 "open_home_spread": 4.5,
 "total": 150.5,
 "open_total": 149.5,
 "ml_away": -185,
-"ml_home": 152,
+"ml_home": 151,
 "final": null
 },
 {
@@ -1108,7 +1129,7 @@
 "home_spread": -27.5,
 "home_spread_odds": -110,
 "open_home_spread": -27.5,
-"total": 134.5,
+"total": 133.5,
 "open_total": 134.5,
 "ml_away": 3300,
 "ml_home": -10000,
@@ -1122,7 +1143,7 @@
 "away": "N. Arizona",
 "home": "West Virginia",
 "home_spread": -28.5,
-"home_spread_odds": -109,
+"home_spread_odds": -105,
 "open_home_spread": -27.5,
 "total": 136.5,
 "open_total": 136.5,
@@ -1138,7 +1159,7 @@
 "away": "Canisius",
 "home": "Syracuse",
 "home_spread": -31.5,
-"home_spread_odds": -111,
+"home_spread_odds": -110,
 "open_home_spread": -31.5,
 "total": 143.5,
 "open_total": 143.5,
@@ -1154,12 +1175,12 @@
 "away": "Oakland",
 "home": "Toledo",
 "home_spread": -5.5,
-"home_spread_odds": -107,
+"home_spread_odds": -105,
 "open_home_spread": -5.5,
 "total": 153.5,
 "open_total": 153.5,
-"ml_away": 190,
-"ml_home": -235,
+"ml_away": 182,
+"ml_home": -223,
 "final": null
 },
 {
@@ -1250,12 +1271,12 @@
 "away": "Alabama",
 "home": "S. Florida",
 "home_spread": 7.5,
-"home_spread_odds": -114,
+"home_spread_odds": -116,
 "open_home_spread": 7.5,
 "total": 175.5,
 "open_total": 175.5,
 "ml_away": -303,
-"ml_home": 240,
+"ml_home": 242,
 "final": null
 },
 {
@@ -1282,12 +1303,12 @@
 "away": "Georgia State",
 "home": "JMU",
 "home_spread": -7.5,
-"home_spread_odds": -117,
+"home_spread_odds": -114,
 "open_home_spread": -9.5,
 "total": 148.5,
 "open_total": 147.5,
-"ml_away": 295,
-"ml_home": -377,
+"ml_away": 280,
+"ml_home": -350,
 "final": null
 },
 {
@@ -1300,10 +1321,10 @@
 "home_spread": -9.5,
 "home_spread_odds": -110,
 "open_home_spread": -8.5,
-"total": 162.5,
+"total": 164.5,
 "open_total": 163.5,
 "ml_away": 320,
-"ml_home": -420,
+"ml_home": -425,
 "final": null
 },
 {
@@ -1345,13 +1366,13 @@
 "status": "scheduled",
 "away": "Alabama St",
 "home": "West Florida",
-"home_spread": -4.5,
-"home_spread_odds": -111,
+"home_spread": -3.5,
+"home_spread_odds": -115,
 "open_home_spread": -5.5,
-"total": 141.5,
+"total": 140.5,
 "open_total": 141.5,
-"ml_away": 150,
-"ml_home": -180,
+"ml_away": 153,
+"ml_home": -185,
 "final": null
 },
 {
@@ -1399,7 +1420,7 @@
 "total": 131.5,
 "open_total": 131.5,
 "ml_away": 900,
-"ml_home": -1779,
+"ml_home": -1600,
 "final": null
 },
 {
@@ -1410,7 +1431,7 @@
 "away": "Oral Roberts",
 "home": "OK State",
 "home_spread": -24.5,
-"home_spread_odds": -110,
+"home_spread_odds": -109,
 "open_home_spread": -24.5,
 "total": 154.5,
 "open_total": 153.5,
@@ -1431,7 +1452,7 @@
 "total": 158.5,
 "open_total": 159.5,
 "ml_away": 225,
-"ml_home": -282,
+"ml_home": -285,
 "final": null
 },
 {
@@ -1442,7 +1463,7 @@
 "away": "Morehead St",
 "home": "Tennessee",
 "home_spread": -31.5,
-"home_spread_odds": -114,
+"home_spread_odds": -115,
 "open_home_spread": -31.5,
 "total": 143.5,
 "open_total": 143.5,
@@ -1458,12 +1479,12 @@
 "away": "UL Monroe",
 "home": "Louisiana",
 "home_spread": -8.5,
-"home_spread_odds": -116,
+"home_spread_odds": -113,
 "open_home_spread": -9.5,
-"total": 135.5,
+"total": 134.5,
 "open_total": 135.5,
-"ml_away": 350,
-"ml_home": -450,
+"ml_away": 332,
+"ml_home": -425,
 "final": null
 },
 {
@@ -1522,12 +1543,12 @@
 "away": "LA Tech",
 "home": "Troy",
 "home_spread": 2.5,
-"home_spread_odds": -109,
+"home_spread_odds": -110,
 "open_home_spread": 1.5,
-"total": 135.5,
+"total": 134.5,
 "open_total": 134.5,
 "ml_away": -140,
-"ml_home": 114,
+"ml_home": 115,
 "final": null
 },
 {
@@ -1543,7 +1564,7 @@
 "total": 137.5,
 "open_total": 137.5,
 "ml_away": 315,
-"ml_home": -416,
+"ml_home": -400,
 "final": null
 },
 {
@@ -1554,7 +1575,7 @@
 "away": "Portland",
 "home": "Utah",
 "home_spread": -11.5,
-"home_spread_odds": -109,
+"home_spread_odds": -106,
 "open_home_spread": -9.5,
 "total": 149.5,
 "open_total": 147.5,
@@ -1569,8 +1590,8 @@
 "status": "scheduled",
 "away": "Utah Valley",
 "home": "Boise State",
-"home_spread": -17.5,
-"home_spread_odds": -109,
+"home_spread": -16.5,
+"home_spread_odds": -114,
 "open_home_spread": -14.5,
 "total": 161.5,
 "open_total": 159.5,
@@ -1585,8 +1606,8 @@
 "status": "scheduled",
 "away": "Long Island",
 "home": "Louisville",
-"home_spread": -32.5,
-"home_spread_odds": -106,
+"home_spread": -33,
+"home_spread_odds": -112,
 "open_home_spread": -34.5,
 "total": 151.5,
 "open_total": 151.5,
@@ -1602,7 +1623,7 @@
 "away": "Memphis",
 "home": "Texas",
 "home_spread": -15.5,
-"home_spread_odds": -111,
+"home_spread_odds": -113,
 "open_home_spread": -15.5,
 "total": 161.5,
 "open_total": 160.5,
@@ -1634,7 +1655,7 @@
 "away": "Southern U",
 "home": "Oregon",
 "home_spread": -27.5,
-"home_spread_odds": -110,
+"home_spread_odds": -109,
 "open_home_spread": -27.5,
 "total": 155.5,
 "open_total": 155.5,
@@ -1905,12 +1926,12 @@
 "status": "inprogress",
 "away": "Buffalo",
 "home": "North Texas",
-"home_spread": -15.5,
-"home_spread_odds": -108,
+"home_spread": -3.5,
+"home_spread_odds": -115,
 "open_home_spread": -8.5,
 "total": 56.5,
 "open_total": 54.5,
-"ml_away": 802,
+"ml_away": 165,
 "ml_home": -500,
 "final": null
 },
@@ -1974,7 +1995,7 @@
 "open_home_spread": 2.5,
 "total": 44.5,
 "open_total": 42.5,
-"ml_away": -110,
+"ml_away": -109,
 "ml_home": -110,
 "final": null
 },
@@ -2023,7 +2044,7 @@
 "total": 62.5,
 "open_total": 63.5,
 "ml_away": 270,
-"ml_home": -335,
+"ml_home": -330,
 "final": null
 },
 {
@@ -2263,7 +2284,7 @@
 "total": 48.5,
 "open_total": 50.5,
 "ml_away": -155,
-"ml_home": 130,
+"ml_home": 128,
 "final": null
 },
 {
@@ -2295,7 +2316,7 @@
 "total": 49.5,
 "open_total": 50.5,
 "ml_away": 136,
-"ml_home": -166,
+"ml_home": -165,
 "final": null
 },
 {
@@ -2562,12 +2583,12 @@
 "away": "Bears",
 "home": "Bills",
 "home_spread": -2.5,
-"home_spread_odds": -118,
+"home_spread_odds": -114,
 "open_home_spread": -3.5,
 "total": 56.5,
 "open_total": 51.5,
-"ml_away": 124,
-"ml_home": -148,
+"ml_away": 125,
+"ml_home": -150,
 "final": null
 },
 {
@@ -2599,7 +2620,7 @@
 "total": 41.5,
 "open_total": 40.5,
 "ml_away": 130,
-"ml_home": -155,
+"ml_home": -154,
 "final": null
 },
 {
