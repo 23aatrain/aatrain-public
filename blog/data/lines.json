@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T09:56:05Z",
+"updated": "2026-12-16T10:54:49Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -766,7 +766,7 @@
 "total": 147.5,
 "open_total": 146.5,
 "ml_away": 280,
-"ml_home": -350,
+"ml_home": -351,
 "final": null
 },
 {
@@ -779,7 +779,7 @@
 "home_spread": -21.5,
 "home_spread_odds": -110,
 "open_home_spread": -22.5,
-"total": 162.5,
+"total": 161.5,
 "open_total": 161.5,
 "ml_away": 1900,
 "ml_home": -10000,
@@ -825,7 +825,7 @@
 "away": "Dartmouth",
 "home": "Temple",
 "home_spread": -10.5,
-"home_spread_odds": -107,
+"home_spread_odds": -110,
 "open_home_spread": -9.5,
 "total": 150.5,
 "open_total": 151.5,
@@ -1017,12 +1017,12 @@
 "away": "Longwood",
 "home": "Elon",
 "home_spread": -1.5,
-"home_spread_odds": -111,
+"home_spread_odds": -115,
 "open_home_spread": -5.5,
 "total": 156.5,
 "open_total": 155.5,
-"ml_away": 105,
-"ml_home": -130,
+"ml_away": 110,
+"ml_home": -133,
 "final": null
 },
 {
@@ -1225,7 +1225,7 @@
 "away": "Oral Roberts",
 "home": "OK State",
 "home_spread": -24.5,
-"home_spread_odds": -115,
+"home_spread_odds": -113,
 "open_home_spread": -24.5,
 "total": 154.5,
 "open_total": 153.5,
@@ -1257,7 +1257,7 @@
 "away": "Morehead St",
 "home": "Tennessee",
 "home_spread": -31.5,
-"home_spread_odds": -114,
+"home_spread_odds": -112,
 "open_home_spread": -31.5,
 "total": 142.5,
 "open_total": 143.5,
@@ -1341,7 +1341,7 @@
 "open_home_spread": 1.5,
 "total": 134.5,
 "open_total": 134.5,
-"ml_away": -143,
+"ml_away": -145,
 "ml_home": 120,
 "final": null
 },
@@ -2958,7 +2958,7 @@
 "total": 41.5,
 "open_total": 40.5,
 "ml_away": 130,
-"ml_home": -154,
+"ml_home": -155,
 "final": null
 },
 {
@@ -3099,7 +3099,7 @@
 "home_spread": 6.5,
 "home_spread_odds": -110,
 "open_home_spread": 4.5,
-"total": 44.5,
+"total": 45,
 "open_total": 41.5,
 "ml_away": -275,
 "ml_home": 225,
