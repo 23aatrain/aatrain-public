@@ -2,6 +2,115 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-16-ncaab-preview",
+   "title": "Wednesday hoops: four Overs and Toledo at plus money",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "preview",
+   "date": "2026-12-16",
+   "published": "2026-12-16T17:29:28Z",
+   "summary": "AAtrain has five bets tonight, led by Dartmouth/Temple Over 149.5 with the model at 157.6 and Toledo -5.5 at +108, and no total on the board fits the rule at its current number.",
+   "games": [
+    "Dartmouth @ Temple",
+    "Akron @ Buffalo",
+    "Oakland @ Toledo",
+    "Georgia State @ James Madison",
+    "San Francisco @ Texas State",
+    "Lipscomb @ Western Kentucky",
+    "Ohio @ Ball State",
+    "Coastal Carolina @ Georgia Southern",
+    "LIU @ Louisville",
+    "Louisiana Tech @ Troy",
+    "UT Martin @ Penn State",
+    "Alabama @ South Florida",
+    "Memphis @ Texas"
+   ],
+   "aatrain_bets": [
+    "Dartmouth/Temple Over 149.5 -115",
+    "Akron/Buffalo Over 140.5 -110",
+    "Toledo -5.5 +108",
+    "Georgia State/James Madison Over 147.5 -110",
+    "San Francisco/Texas State Over 137.5 -100"
+   ],
+   "day_bets": [
+    "akron at buffalo|over|140.5|total",
+    "dartmouth at temple|over|149.5|total",
+    "georgia state at james madison|over|147.5|total",
+    "san francisco at texas state|over|137.5|total",
+    "toledo|toledo|-5.5|spread"
+   ]
+  },
+  {
+   "slug": "2026-12-16-ncaab-recap",
+   "title": "CBB recap: Monmouth loses by one, +7.5 cashes",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "recap",
+   "date": "2026-12-16",
+   "published": "2026-12-16T17:29:28Z",
+   "summary": "Siena beat Monmouth 78-77, so Monmouth +7.5 won for +1.00u and the card is 14-10, +3.23u.",
+   "games": [
+    "Siena @ Monmouth"
+   ],
+   "aatrain_bets": [
+    "Monmouth +7.5 -107"
+   ]
+  },
+  {
+   "slug": "2026-12-16-nfl-preview",
+   "title": "NFL Week 15 by the numbers: Broncos -6.5, and a Jaguars flag on hold",
+   "writer": "vic",
+   "sport": "nfl",
+   "kind": "preview",
+   "date": "2026-12-16",
+   "published": "2026-12-16T17:29:28Z",
+   "summary": "Denver -6.5 is the one clean spread play, Jaguars +3.5 waits on Trevor Lawrence's concussion protocol, and Ravens +8.5 is the teaser leg still at its number.",
+   "games": [
+    "SF @ LAC",
+    "SEA @ PHI",
+    "CHI @ BUF",
+    "BAL @ PIT",
+    "CLE @ NYG",
+    "CIN @ CAR",
+    "ATL @ WAS",
+    "NO @ TB",
+    "MIA @ GB",
+    "JAX @ HOU",
+    "IND @ TEN",
+    "NYJ @ ARI",
+    "DAL @ LA",
+    "DEN @ LV",
+    "DET @ MIN",
+    "NE @ KC"
+   ],
+   "aatrain_bets": []
+  },
+  {
+   "slug": "2026-12-16-ncaaf-preview",
+   "title": "Bowls and the playoff: big gaps, new coaches, zero plays",
+   "writer": "penny",
+   "sport": "ncaaf",
+   "kind": "preview",
+   "date": "2026-12-16",
+   "published": "2026-12-16T17:29:28Z",
+   "summary": "The model likes Alabama by 22 and FAU outright, but its bowl numbers are information only and opt-outs and coaching changes explain most of the gaps.",
+   "games": [
+    "Fresno State vs South Alabama",
+    "UConn @ Florida Atlantic",
+    "Cincinnati vs Alabama",
+    "Indiana @ BYU",
+    "Iowa @ Tennessee",
+    "Boise State @ Texas",
+    "Texas Tech @ Miami",
+    "App State vs Middle Tennessee",
+    "Western Michigan vs Texas State",
+    "Kennesaw State vs Tulsa"
+   ],
+   "aatrain_bets": [
+    "Kennesaw State +7 -108"
+   ]
+  },
+  {
    "slug": "2026-12-15-ncaab-preview",
    "title": "Tuesday hoops: Monmouth +7.5, and one Under fits the rule",
    "writer": "tess",
