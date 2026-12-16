@@ -29,12 +29,12 @@ EDITS = {
         ("desc: 'Best price across the books you pick, Novig and Kalshi' }", "desc: 'Best price across the books you pick, Novig and Kalshi' },\n      { href: 'tracker.html', label: 'My tracker', desc: 'Track your own bets: record, units, ROI and CLV' }"),
     ],
     'lines.html': [
-        ("const AN_BOOKS = {69:'FanDuel', 75:'BetMGM', 49:'Caesars', 2988:'Fanatics'};", "const AN_BOOKS = window.publicBooks ? window.publicBooks() : {69:'FanDuel', 75:'BetMGM', 49:'Caesars', 2988:'Fanatics'};   // public edition: the visitor's own books (public.js)"),
+        # patterns, not exact text: the main site's book list changes (Dec 12 2026 it grew to 8 and the visitors' picks silently stopped applying)
+        (re.compile(r"const AN_BOOKS = (\{69:'FanDuel'[^}]*\});"), r"const AN_BOOKS = window.publicBooks ? window.publicBooks() : \1;   // public edition: the visitor's own books (public.js)"),
         ("const PER_BOOKS = Object.assign({}, AN_BOOKS, {4616:'theScore'});", "const PER_BOOKS = Object.assign({}, AN_BOOKS);"),
-        ("const UFC_FALLBACK = { 69: [69, 1006], 75: [75], 49: [49, 123, 1005, 3120], 2988: [2988], 4616: [4616] };", "const UFC_FALLBACK = window.publicUfcFallback ? window.publicUfcFallback(AN_BOOKS) : { 69: [69, 1006], 75: [75], 49: [49, 123, 1005, 3120], 2988: [2988] };"),
-        ("'69,75,49,2988,4616'", "Object.keys(AN_BOOKS).join(',')"),
+        (re.compile(r"const UFC_FALLBACK = (\{ 69: \[69[^}]*\});"), r"const UFC_FALLBACK = window.publicUfcFallback ? window.publicUfcFallback(AN_BOOKS) : \1;"),
         ("sl: tx(a.querySelector('.sl')).replace(/^SportsLine:\\s*/, '')", "sl: ''"),
-        ("FanDuel, BetMGM, Caesars and Fanatics (from Action Network's public odds)", "the sportsbooks you pick under My books (from Action Network's public odds)"),
+        (re.compile(r"FanDuel, [A-Za-z0-9, ]+ and [A-Za-z ]+ \(from Action Network's public odds\)"), "the sportsbooks you pick under My books (from Action Network's public odds)"),
     ],
 }
 SL_COLS = re.compile(r"\n[ \t]*\{k:'sl(?:_s)?',h:'SportsLine',[^\n]*\},[ \t]*(?=\n)")   # SportsLine's own lines: paid data, not shown here

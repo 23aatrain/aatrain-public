@@ -76,7 +76,7 @@
   }
   // UFC: some books post a fight in another state's feed (FanDuel NY; Caesars NJ, NY, NC), as on the main site.
   window.publicUfcFallback = function (books) {
-    var F = { 69: [69, 1006], 49: [49, 123, 1005, 3120] }, o = {};
+    var F = { 69: [69, 1006], 49: [49, 123, 1005, 3120], 79: [79, 2161], 71: [71, 972] }, o = {};
     Object.keys(books).forEach(function (id) { o[id] = F[id] || [+id]; }); return o;
   };
 
