@@ -3,7 +3,7 @@
 // bet's exact market at every book and fills <div class="blx" data-gid data-i> under the bet: best playable price first. "Playable"
 // = still meets the grade (the page's "playable to" number). Places nothing; read-only public prices.
 (function(){
-  const BOOKS = {69:'FanDuel', 75:'BetMGM', 49:'Caesars', 2988:'Fanatics', 68:'DraftKings', 79:'bet365', 71:'BetRivers', 2724:'Hard Rock'};
+  const BOOKS = window.publicBooks ? window.publicBooks() : {69:'FanDuel', 75:'BetMGM', 49:'Caesars', 2988:'Fanatics', 68:'DraftKings', 79:'bet365', 71:'BetRivers', 2724:'Hard Rock'};
   const norm = s => String(s || '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
   const etDate = k => { const p = new Intl.DateTimeFormat('en-CA', {timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit'}).formatToParts(new Date(Date.now() + k*864e5));
     const g = t => p.find(x => x.type === t).value; return g('year') + g('month') + g('day'); };
@@ -52,11 +52,11 @@
       of.sort((x, y) => (y.ok - x.ok) || (lv(y) - lv(x)) || (y.d - x.d));
       const seen = new Set(), top = of.filter(o => { const k = o.book; if (seen.has(k)) return false; seen.add(k); return true; });
       const ln = o => b.k === 'ml' ? '' : (b.k === 'spread' ? (o.line > 0 ? '+' : '') + o.line : o.line) + ' ';
-      if (!top.length){ s.innerHTML = '<span class="blno">Best line: no sportsbook price posted yet</span>'; continue; }
+      if (!top.length){ s.innerHTML = '<span class="blno">Best line: no price posted at your books yet</span>'; continue; }
       const best = top[0];
       s.innerHTML = best.ok
         ? `<span class="blbest">Best line: ${esc(best.book)} ${esc(ln(best))}${odd(best.odds)}</span>${top.length > 1 ? `<span class="blrest"> · ${top.slice(1, 4).map(o => `<span class="${o.ok ? '' : 'blno'}">${esc(o.book)} ${esc(ln(o))}${odd(o.odds)}</span>`).join(' · ')}</span>` : ''}`
-        : `<span class="blno">No book is at a playable price right now (best: ${esc(best.book)} ${esc(ln(best))}${odd(best.odds)})</span>`;
+        : `<span class="blno">None of your books is at a playable price right now (best: ${esc(best.book)} ${esc(ln(best))}${odd(best.odds)})</span>`;
     }
   };
 })();
