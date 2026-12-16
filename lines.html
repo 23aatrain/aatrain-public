@@ -156,7 +156,7 @@ details.grp>summary{color:inherit;font-size:15px;padding:2px 0} details.grp[open
   <header>
     <div class="eyebrow">Weekend bets · best price</div>
     <h1>Line Shop</h1>
-    <p class="sub">Type the bets you're thinking about and see every book's line and price side by side: FanDuel, DraftKings, BetMGM, Caesars, Fanatics, bet365, BetRivers and Hard Rock (from Action Network's public odds), plus Novig and Kalshi (their public market data, every alt line). Game lines: spread, total, moneyline and team totals (UFC: fighter moneyline, total rounds and method, with your UFC model's win %, fair price and edge from the Octagon Edge Sheet, plus a matchup panel). NFL also has player props (Novig and Kalshi). Nothing is ever placed.</p>
+    <p class="sub">Type the bets you're thinking about and see every book's line and price side by side: the sportsbooks you pick under My books (from Action Network's public odds), plus Novig and Kalshi (their public market data, every alt line). Game lines: spread, total, moneyline and team totals (UFC: fighter moneyline, total rounds and method, with your UFC model's win %, fair price and edge from the Octagon Edge Sheet, plus a matchup panel). NFL also has player props (Novig and Kalshi). Nothing is ever placed.</p>
   </header>
 
   <section class="card" aria-label="Add bets">
@@ -199,12 +199,12 @@ details.grp>summary{color:inherit;font-size:15px;padding:2px 0} details.grp[open
 <script src="https://23aatrain.github.io/prop-card/experts.js"></script>
 <script>
 'use strict';
-const AN_BOOKS = {69:'FanDuel', 75:'BetMGM', 49:'Caesars', 2988:'Fanatics', 68:'DraftKings', 79:'bet365', 71:'BetRivers', 2724:'Hard Rock'};
+const AN_BOOKS = window.publicBooks ? window.publicBooks() : {69:'FanDuel', 75:'BetMGM', 49:'Caesars', 2988:'Fanatics', 68:'DraftKings', 79:'bet365', 71:'BetRivers', 2724:'Hard Rock'};   // public edition: the visitor's own books (public.js)
 // public feed. Bally Bet (MA 3882) posts the same Kambi prices as BetRivers, and DraftKings Predictions / FanDuel Predicts mirror their sportsbooks, so they're left out.
 // first half / first quarter lines also include theScore Bet (Massachusetts feed, 4616); Caesars has no first quarter lines on Action Network
 const PER_BOOKS = Object.assign({}, AN_BOOKS);
 // there takes that book's other state feed (FanDuel NY; Caesars NJ, NY, NC). theScore (MA) posts UFC total rounds only; Fanatics posts no UFC odds there.
-const UFC_FALLBACK = { 69: [69, 1006], 75: [75], 49: [49, 123, 1005, 3120], 2988: [2988], 68: [68], 79: [79, 2161], 71: [71, 972], 2724: [2724], 4616: [4616] };
+const UFC_FALLBACK = window.publicUfcFallback ? window.publicUfcFallback(AN_BOOKS) : { 69: [69, 1006], 75: [75], 49: [49, 123, 1005, 3120], 2988: [2988], 68: [68], 79: [79, 2161], 71: [71, 972], 2724: [2724], 4616: [4616] };
 const UFC_BOOK_IDS = [...new Set(Object.values(UFC_FALLBACK).flat())].join(',');
 const NOVIG_LEAGUE = {ncaaf:'NCAAF', nfl:'NFL', ncaab:'NCAAB', nba:'NBA', nhl:'NHL', ufc:'UFC'};
 const LEAGUE_NAME = {ncaaf:'CFB', nfl:'NFL', ncaab:'CBB', nba:'NBA', nhl:'NHL', ufc:'UFC'};
