@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T05:47:58Z",
+"updated": "2026-12-17T06:59:36Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -880,17 +880,20 @@
 "id": 302494,
 "league": "ncaab",
 "start": "2026-12-17T03:30:00.000Z",
-"status": "inprogress",
+"status": "complete",
 "away": "Southern U",
 "home": "Oregon",
-"home_spread": -20.5,
-"home_spread_odds": -125,
+"home_spread": -27.5,
+"home_spread_odds": -110,
 "open_home_spread": -27.5,
-"total": 182.5,
+"total": 155.5,
 "open_total": 155.5,
 "ml_away": 3200,
 "ml_home": -10000,
-"final": null
+"final": [
+85,
+100
+]
 },
 {
 "id": 301817,
@@ -915,8 +918,8 @@
 "status": "scheduled",
 "away": "Holy Cross",
 "home": "Texas A&M",
-"home_spread": -41.5,
-"home_spread_odds": -110,
+"home_spread": -42,
+"home_spread_odds": -107,
 "open_home_spread": -41.5,
 "total": 161.5,
 "open_total": 161.5,
@@ -964,12 +967,12 @@
 "away": "Manhattan",
 "home": "Wagner",
 "home_spread": -1.5,
-"home_spread_odds": -110,
+"home_spread_odds": -103,
 "open_home_spread": -2.5,
 "total": 137.5,
 "open_total": 136.5,
-"ml_away": 105,
-"ml_home": -125,
+"ml_away": -100,
+"ml_home": -120,
 "final": null
 },
 {
@@ -980,12 +983,12 @@
 "away": "Middle Tenn",
 "home": "UAB",
 "home_spread": -5.5,
-"home_spread_odds": -115,
+"home_spread_odds": -110,
 "open_home_spread": -4.5,
 "total": 148.5,
 "open_total": 148.5,
-"ml_away": 183,
-"ml_home": -223,
+"ml_away": 175,
+"ml_home": -215,
 "final": null
 },
 {
@@ -1027,13 +1030,13 @@
 "status": "scheduled",
 "away": "NC A&T",
 "home": "Howard",
-"home_spread": -6.5,
-"home_spread_odds": -110,
+"home_spread": -5.5,
+"home_spread_odds": -111,
 "open_home_spread": -5.5,
 "total": 145.5,
 "open_total": 146.5,
-"ml_away": 230,
-"ml_home": -275,
+"ml_away": 235,
+"ml_home": -290,
 "final": null
 },
 {
@@ -1048,7 +1051,7 @@
 "open_home_spread": -8.5,
 "total": 143.5,
 "open_total": 143.5,
-"ml_away": 346,
+"ml_away": 350,
 "ml_home": -450,
 "final": null
 },
@@ -1140,11 +1143,11 @@
 "away": "Cleveland St",
 "home": "Oregon St",
 "home_spread": -22.5,
-"home_spread_odds": -105,
+"home_spread_odds": -107,
 "open_home_spread": -23.5,
-"total": 156.5,
+"total": 157.5,
 "open_total": 156.5,
-"ml_away": 1822,
+"ml_away": 1849,
 "ml_home": -10000,
 "final": null
 },
@@ -3202,7 +3205,7 @@
 "total": 36.5,
 "open_total": 38.5,
 "ml_away": 165,
-"ml_home": -205,
+"ml_home": -200,
 "final": null
 },
 {
@@ -3233,8 +3236,8 @@
 "open_home_spread": -6.5,
 "total": 62.5,
 "open_total": 63.5,
-"ml_away": 270,
-"ml_home": -340,
+"ml_away": 275,
+"ml_home": -350,
 "final": null
 },
 {
@@ -3842,7 +3845,7 @@
 "total": 42.5,
 "open_total": 45.5,
 "ml_away": 240,
-"ml_home": -305,
+"ml_home": -310,
 "final": null
 },
 {
@@ -3869,7 +3872,7 @@
 "away": "Jaguars",
 "home": "Texans",
 "home_spread": -3,
-"home_spread_odds": -102,
+"home_spread_odds": -105,
 "open_home_spread": -3,
 "total": 42.5,
 "open_total": 43.5,
@@ -3901,7 +3904,7 @@
 "away": "Jets",
 "home": "Cardinals",
 "home_spread": 4.5,
-"home_spread_odds": -105,
+"home_spread_odds": -111,
 "open_home_spread": -1.5,
 "total": 43.5,
 "open_total": 41.5,
@@ -3917,7 +3920,7 @@
 "away": "Cowboys",
 "home": "Rams",
 "home_spread": -3.5,
-"home_spread_odds": -104,
+"home_spread_odds": -105,
 "open_home_spread": -6,
 "total": 51.5,
 "open_total": 52.5,
@@ -3933,11 +3936,11 @@
 "away": "Broncos",
 "home": "Raiders",
 "home_spread": 6.5,
-"home_spread_odds": -103,
+"home_spread_odds": 101,
 "open_home_spread": 4.5,
 "total": 45,
 "open_total": 41.5,
-"ml_away": -323,
+"ml_away": -322,
 "ml_home": 260,
 "final": null
 },
