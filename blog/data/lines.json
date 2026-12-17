@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T08:55:27Z",
+"updated": "2026-12-17T09:52:35Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -1127,7 +1127,7 @@
 "away": "Idaho State",
 "home": "UC Davis",
 "home_spread": -5,
-"home_spread_odds": -109,
+"home_spread_odds": -111,
 "open_home_spread": -5.5,
 "total": 146.5,
 "open_total": 146.5,
@@ -3541,7 +3541,7 @@
 "total": 51.5,
 "open_total": 49.5,
 "ml_away": 110,
-"ml_home": -132,
+"ml_home": -131,
 "final": null
 },
 {
@@ -3940,7 +3940,7 @@
 "open_home_spread": 4.5,
 "total": 45,
 "open_total": 41.5,
-"ml_away": -322,
+"ml_away": -323,
 "ml_home": 260,
 "final": null
 },
