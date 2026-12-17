@@ -2,6 +2,92 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-17-all-edges",
+   "title": "The week's edges: two teaser dogs, a quarterback question and a lonely Over",
+   "writer": "desk",
+   "sport": "all",
+   "kind": "edges",
+   "date": "2026-12-17",
+   "published": "2026-12-17T17:25:17Z",
+   "summary": "AAtrain's one open bet is Manhattan/Wagner Over 136.5; the NFL board flags Ravens +8.5 and Titans +7.5 as teaser legs, and the big bowl gaps are information only.",
+   "games": [
+    "Manhattan @ Wagner",
+    "Ravens @ Steelers",
+    "Colts @ Titans",
+    "Jaguars @ Texans",
+    "Broncos @ Raiders",
+    "Lions @ Vikings",
+    "Jets @ Cardinals",
+    "49ers @ Chargers",
+    "UConn @ Florida Atlantic",
+    "Cincinnati vs Alabama",
+    "Western Michigan vs Texas State",
+    "Grambling @ Duke",
+    "Nicholls @ Houston Christian",
+    "Bethune-Cookman @ Iowa",
+    "Rodriguez vs Garcia"
+   ],
+   "aatrain_bets": [
+    "Manhattan/Wagner Over 136.5 -110"
+   ]
+  },
+  {
+   "slug": "2026-12-17-ncaab-preview",
+   "title": "Thursday hoops: one Over, and Wagner has to help",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "preview",
+   "date": "2026-12-17",
+   "published": "2026-12-17T17:25:17Z",
+   "summary": "AAtrain's one bet is Manhattan/Wagner Over 136.5, where the model's edge runs from 1.2 to 4.2 points depending on the version, and nothing else fits the totals rule.",
+   "games": [
+    "Manhattan @ Wagner",
+    "Grambling @ Duke",
+    "Nicholls @ Houston Christian",
+    "Holy Cross @ Texas A&M",
+    "Bethune-Cookman @ Iowa",
+    "Jackson State @ Oklahoma",
+    "Idaho State @ UC Davis",
+    "Green Bay @ North Dakota",
+    "Illinois State @ Murray State",
+    "Mount St. Mary's @ Nebraska",
+    "Coppin State @ Liberty",
+    "Middle Tennessee @ UAB",
+    "North Carolina A&T @ Howard",
+    "Cleveland State @ Oregon State"
+   ],
+   "aatrain_bets": [
+    "Manhattan/Wagner Over 136.5 -110"
+   ],
+   "day_bets": [
+    "manhattan at wagner|over|136.5|total"
+   ]
+  },
+  {
+   "slug": "2026-12-17-ncaab-recap",
+   "title": "CBB recap: Akron delivers, the other four don't",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "recap",
+   "date": "2026-12-17",
+   "published": "2026-12-17T17:25:17Z",
+   "summary": "AAtrain went 1-4 on Wednesday for -3.25u, with Akron/Buffalo Over the lone winner, and the card is 15-14, -0.02u.",
+   "games": [
+    "Akron @ Buffalo",
+    "Dartmouth @ Temple",
+    "Oakland @ Toledo",
+    "Georgia State @ James Madison",
+    "San Francisco @ Texas State"
+   ],
+   "aatrain_bets": [
+    "Akron/Buffalo Over 140.5 -110",
+    "Dartmouth/Temple Over 149.5 -115",
+    "Toledo -5.5 +108",
+    "Georgia State/James Madison Over 147.5 -110",
+    "San Francisco/Texas State Over 137.5 -100"
+   ]
+  },
+  {
    "slug": "2026-12-16-ncaab-preview",
    "title": "Wednesday hoops: four Overs and Toledo at plus money",
    "writer": "tess",
