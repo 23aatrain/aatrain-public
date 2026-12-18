@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T09:51:40Z",
+"updated": "2026-12-18T10:47:56Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -462,8 +462,8 @@
 "open_home_spread": -2.5,
 "total": 140.5,
 "open_total": 138.5,
-"ml_away": 104,
-"ml_home": -120,
+"ml_away": 105,
+"ml_home": -122,
 "final": null
 },
 {
@@ -554,12 +554,12 @@
 "away": "Campbell",
 "home": "E. Carolina",
 "home_spread": -1.5,
-"home_spread_odds": 100,
+"home_spread_odds": -100,
 "open_home_spread": -1.5,
 "total": 148.5,
 "open_total": 147.5,
-"ml_away": -107,
-"ml_home": -112,
+"ml_away": -106,
+"ml_home": -113,
 "final": null
 },
 {
@@ -666,12 +666,12 @@
 "away": "High Point",
 "home": "LSU",
 "home_spread": -7.5,
-"home_spread_odds": -105,
+"home_spread_odds": -110,
 "open_home_spread": -9.5,
 "total": 154.5,
 "open_total": 154.5,
-"ml_away": 291,
-"ml_home": -382,
+"ml_away": 270,
+"ml_home": -340,
 "final": null
 },
 {
@@ -2872,7 +2872,7 @@
 "total": 68.5,
 "open_total": 65.5,
 "ml_away": -124,
-"ml_home": -100,
+"ml_home": 104,
 "final": null
 },
 {
@@ -3515,7 +3515,7 @@
 "total": 41.5,
 "open_total": 40.5,
 "ml_away": 130,
-"ml_home": -157,
+"ml_home": -155,
 "final": null
 },
 {
@@ -3547,7 +3547,7 @@
 "total": 41.5,
 "open_total": 46.5,
 "ml_away": 207,
-"ml_home": -250,
+"ml_home": -251,
 "final": null
 },
 {
@@ -3658,7 +3658,7 @@
 "open_home_spread": 4.5,
 "total": 45,
 "open_total": 41.5,
-"ml_away": -305,
+"ml_away": -304,
 "ml_home": 250,
 "final": null
 },
