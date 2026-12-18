@@ -2,6 +2,69 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-18-ncaab-preview",
+   "title": "Friday hoops: one desert Over and four one-point near misses",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "preview",
+   "date": "2026-12-18",
+   "published": "2026-12-18T17:26:52Z",
+   "summary": "AAtrain's one bet is Utah Tech/UC Riverside Over 154.5, where the model's edge is 0.9 to 3.6 points depending on the version, and no total fits the rule today.",
+   "games": [
+    "Utah Tech @ UC Riverside",
+    "SIU-Edwardsville @ Valparaiso",
+    "Loyola Chicago vs FAU",
+    "Northern Iowa @ Southern Illinois",
+    "South Dakota State @ Eastern Kentucky",
+    "Iona @ Saint Mary's",
+    "Iowa State @ Missouri State",
+    "William & Mary @ Richmond",
+    "New Mexico @ UC Irvine",
+    "Missouri @ Indiana",
+    "Charlotte @ UIC",
+    "Colorado State @ Nevada",
+    "Southern Indiana @ Vanderbilt",
+    "Grand Canyon @ Florida",
+    "Binghamton @ Niagara",
+    "New Haven @ Stony Brook",
+    "Northern Colorado @ Charleston",
+    "Le Moyne @ Saint Peter's",
+    "Georgia State @ Pittsburgh",
+    "Campbell @ East Carolina",
+    "Fairleigh Dickinson @ Loyola Maryland",
+    "Mississippi Valley State @ Tulane",
+    "Belmont @ Bradley",
+    "Little Rock @ Kansas State",
+    "High Point @ LSU",
+    "Alabama State @ Air Force",
+    "Pepperdine @ Montana",
+    "San José State @ Stanford",
+    "Southern @ Pacific"
+   ],
+   "aatrain_bets": [
+    "Utah Tech/UC Riverside Over 154.5 -110"
+   ],
+   "day_bets": [
+    "utah tech at uc riverside|over|154.5|total"
+   ]
+  },
+  {
+   "slug": "2026-12-18-ncaab-recap",
+   "title": "CBB recap: Manhattan/Wagner Over cashes in overtime",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "recap",
+   "date": "2026-12-18",
+   "published": "2026-12-18T17:26:52Z",
+   "summary": "AAtrain's Manhattan/Wagner Over 136.5 won by 15.5 after an overtime finish, +1.00u, and the CBB card is 16-14, +0.98u.",
+   "games": [
+    "Manhattan @ Wagner"
+   ],
+   "aatrain_bets": [
+    "Manhattan/Wagner Over 136.5 -110"
+   ]
+  },
+  {
    "slug": "2026-12-17-all-edges",
    "title": "The week's edges: two teaser dogs, a quarterback question and a lonely Over",
    "writer": "desk",
