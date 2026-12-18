@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T08:57:13Z",
+"updated": "2026-12-18T09:51:40Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -462,8 +462,8 @@
 "open_home_spread": -2.5,
 "total": 140.5,
 "open_total": 138.5,
-"ml_away": 105,
-"ml_home": -122,
+"ml_away": 104,
+"ml_home": -120,
 "final": null
 },
 {
@@ -634,12 +634,12 @@
 "away": "MS Valley St",
 "home": "Tulane",
 "home_spread": -14.5,
-"home_spread_odds": -110,
+"home_spread_odds": -112,
 "open_home_spread": -14.5,
 "total": 146.5,
 "open_total": 145.5,
 "ml_away": 888,
-"ml_home": -1664,
+"ml_home": -1589,
 "final": null
 },
 {
@@ -665,13 +665,13 @@
 "status": "scheduled",
 "away": "High Point",
 "home": "LSU",
-"home_spread": -8.5,
+"home_spread": -7.5,
 "home_spread_odds": -105,
 "open_home_spread": -9.5,
 "total": 154.5,
 "open_total": 154.5,
-"ml_away": 317,
-"ml_home": -399,
+"ml_away": 291,
+"ml_home": -382,
 "final": null
 },
 {
@@ -714,12 +714,12 @@
 "away": "Belmont",
 "home": "Bradley",
 "home_spread": 2.5,
-"home_spread_odds": -106,
+"home_spread_odds": -109,
 "open_home_spread": 3.5,
 "total": 130.5,
 "open_total": 130.5,
-"ml_away": -150,
-"ml_home": 125,
+"ml_away": -147,
+"ml_home": 121,
 "final": null
 },
 {
@@ -2866,8 +2866,8 @@
 "status": "scheduled",
 "away": "UConn",
 "home": "FL Atlantic",
-"home_spread": 2,
-"home_spread_odds": -110,
+"home_spread": 1.5,
+"home_spread_odds": -108,
 "open_home_spread": 6.5,
 "total": 68.5,
 "open_total": 65.5,
@@ -3515,7 +3515,7 @@
 "total": 41.5,
 "open_total": 40.5,
 "ml_away": 130,
-"ml_home": -155,
+"ml_home": -157,
 "final": null
 },
 {
@@ -3547,7 +3547,7 @@
 "total": 41.5,
 "open_total": 46.5,
 "ml_away": 207,
-"ml_home": -251,
+"ml_home": -250,
 "final": null
 },
 {
