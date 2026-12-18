@@ -11,7 +11,8 @@ import glob, json, os, re, shutil, sys, unicodedata
 
 SRC, OUT = sys.argv[1], sys.argv[2]
 SKIP_TOP = {'.git', 'x', '.github', 'tools', 'README.md', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'maker.html', 'golf-data', 'golfers',   # golf data and photos load live from the main site (public.js)
-            'experts.json', 'experts.js', 'blog-requests', 'blog-it.js', 'blog-drafts', 'blog-editor.html'}
+            'experts.json', 'experts.js', 'blog-requests', 'blog-it.js', 'blog-drafts', 'blog-editor.html',
+            'wcbb-bets.html'}   # paper tests stay on the main site only (Dec 18 2026)
 OWN = {'x', 'public.js', 'public-names.js', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'tools', '.github', '.git', 'README.md', '.nojekyll'}   # this repo's own files
 SKIP_FILES = ['nfl-data/expert_props_log.csv']
 SITE = 'https://aatrainsports.aatrain.workers.dev/'
@@ -20,6 +21,7 @@ EDITS = {
     'site-nav.js': [
         (re.compile(r",?\s*\{ href: 'blog-editor\.html'[^}]*\}"), ''),   # private blog editor (Dec 9 2026)
         (re.compile(r",?\s*\{ href: 'maker\.html'[^}]*\}"), ''),
+        (re.compile(r",?\s*\{ href: 'wcbb-bets\.html'[^}]*\}"), ''),   # WCBB Potential bets is a paper test (Dec 18 2026)
         ("desc: 'Best price across your books, Novig and Kalshi'", "desc: 'Best price across the books you pick, Novig and Kalshi'"),
         ("desc: 'Your graded NFL bets by week'", "desc: \"AAtrain's graded NFL bets by week\""),
         ("desc: 'Your graded CFB bets by week'", "desc: \"AAtrain's graded CFB bets by week\""),
@@ -57,6 +59,9 @@ EDITS['cfb-week.html'] += [
     ("const AN_BOOKS = [69, 75, 49, 2988];", "const AN_BOOKS = window.publicBooks ? Object.keys(window.publicBooks()).map(Number) : [69, 75, 49, 2988];   // the visitor's books"),
     ("the most common line at FanDuel, BetMGM, Caesars and Fanatics, the same one the Line Shop shows", "the most common line at the books you picked in the Line Shop"),
 ]
+# Paper tests are not shown on the public site (Dec 18 2026); public.js hides the sections themselves
+EDITS['arb.html'] = [("Everything on this page, the paper test included, uses", "Everything on this page uses")]
+EDITS['cbb-grades.html'].append((" The live record is under Tracked totals below.", ""))
 EDITS['cfb-week.html'] += [
     (", <b>SportsLine</b> theirs (green when they agree)", ''),
     (" SportsLine is green when it agrees.", ''),

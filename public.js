@@ -123,7 +123,8 @@
   // ---------- hide anything that writes to the owner's sheets or alerts ----------
   var css = document.createElement('style');
   css.textContent = '#cfbSet,#cfbOn,#alertsBox,.alertbox,.addcfb,.addbet,.addform,button.addcard,button.cancelcard,button.savecard,' +
-    '#syncBox,#ghBox,[data-owner-only],section#analysts{display:none!important}' +
+    '#syncBox,#ghBox,[data-owner-only],section#analysts,' +
+    '#v2t,#injwatch,#h1unders,#papertotals,#paperovers,.pub-paper{display:none!important}' +   // paper tests: main site only (Dec 18 2026)
     (PAGE === 'ufc-edge.html' ? 'p.sl,.pub-hide{display:none!important}' : '') +
     '.pub-bar{background:#14152b;color:#c9cde0;border-bottom:1px solid #2c2e52;font:500 13px/1.4 "Barlow",system-ui,sans-serif;padding:7px 14px;text-align:center}' +
     '.pub-bar b{color:#ff8a3d}' +
@@ -384,10 +385,20 @@
     });
   }
 
+  // ---------- paper tests stay on the main site (Dec 18 2026) ----------
+  // NHL grades: the "Paper test" heading and everything after it in that block; Arb finder: the Paper test card
+  function dropPaper() {
+    [].forEach.call(document.querySelectorAll('h2'), function (h) {
+      if (!/^\s*Paper tests?\b/i.test(h.textContent || '') || h.classList.contains('pub-paper')) return;
+      var sec = h.closest('section.card');
+      if (sec && sec.querySelector('h2') === h) { sec.classList.add('pub-paper'); return; }
+      for (var n = h; n; n = n.nextElementSibling) n.classList.add('pub-paper');
+    });
+  }
   var queued = [], timer = 0;
-  function flush() { timer = 0; var q = queued; queued = []; q.forEach(function (n) { if (n.isConnected !== false) scrub(n); }); }
+  function flush() { timer = 0; var q = queued; queued = []; q.forEach(function (n) { if (n.isConnected !== false) scrub(n); }); dropPaper(); }
   function start() {
-    furniture(); scrub(document.body);
+    furniture(); scrub(document.body); dropPaper();
     new MutationObserver(function (ms) {
       ms.forEach(function (m) {
         if (m.type === 'characterData') queued.push(m.target);
