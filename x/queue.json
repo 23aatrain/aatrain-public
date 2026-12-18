@@ -2,6 +2,20 @@
   "note": "Drafts for the AAtrain Sports X account, newest first. Written by scheduled Claude runs; see x/README.md. Nothing here is posted until Aidan presses Post on the review page linked in Discord.",
   "drafts": [
     {
+      "id": "2026-12-18-pm",
+      "kind": "play",
+      "title": "Play: Utah Tech/UC Riverside Over 154.5 -110 (CBB)",
+      "created": "2026-12-18T21:24:36Z",
+      "posts": [
+        "Tonight's play 🏀\n\nUtah Tech/UC Riverside Over 154.5 (-110)\nUtah Tech at UC Riverside, 8:00 PM ET\n\nTwo defenses that leak and one of the faster paces on tonight's board. AAtrain grabbed the opener.\n\n#CBB #GamblingX",
+        "Why: the model had 158.1 vs the 154.5 open (a later run sits at 155.4, so it's a thin edge). It projects ~73 possessions. Utah Tech's last 3 D-I games all went 158+, and UCR just gave up 90 to Cal. The worry: Utah Tech is 0-5 on the road.",
+        "AAtrain's CBB record this season: 16-14, +0.98u."
+      ],
+      "bets": [
+        "Utah Tech/UC Riverside Over 154.5 -110"
+      ]
+    },
+    {
       "id": "2026-12-18-am",
       "kind": "recap",
       "title": "Morning recap: season records + week's edges blog",
