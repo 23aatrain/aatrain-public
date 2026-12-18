@@ -72,6 +72,12 @@ Where they go:
   posts that show why it won or lost (the game-winner, the player's big play, the final), placed in that bet's section. Search
   with WebSearch limited to x.com, by team account, player and final score. If nothing official turns up for a game, leave it
   out and say nothing; never hold a recap for it.
+- **Search properly before giving up** (Dec 18 2026, Aidan: "in bet recaps for each sport check twitter for any relevant clips").
+  For each graded bet run at least three x.com searches (WebSearch with allowed_domains ["x.com"], mode "extended"): (1) both
+  team names plus the final score; (2) the key play or player in plain words ("<player> buzzer-beater", "<player> touchdown
+  <opponent>"); (3) the network or league account plus the matchup (ESPN, SportsCenter, NFL, CBS Sports, the conference,
+  UFC). Small-conference college games often have nothing; that's fine. Big plays (game-winners, buzzer-beaters, knockouts,
+  the play that decided a prop) almost always do on NFL, CFB and UFC nights, so look hardest there.
 - **Check that the post is from that game.** Search often returns old posts. The date is in the status id: in Python,
   `((id >> 22) + 1288834974657) / 1000` is its Unix time; it must fall between tip/kickoff and the recap, and its text must
   match the game. Skip posts from betting, picks or fan accounts.
@@ -103,6 +109,11 @@ AAtrain's bets are the ones in the sport's bet feed (the sheet the sport's bet c
   (injuries / QB out / opt-outs / weather / projected score), then a verdict.
 - **Recap** (the morning after AAtrain had graded bets): AAtrain's bets that settled, each with result and units,
   the updated record in units, and one honest line on what the model got right or wrong. No excuses, no gloating.
+  **Get the box score before writing** (Dec 18 2026): the score by period/half, shooting, and whether any player the
+  breakdown flagged actually played. If one page won't load, try the others before saying you can't confirm: the ESPN game
+  page and box score (espn.com/<sport>/game/_/gameId/<id> and /boxscore/_/gameId/<id>, id from a search), the school or team
+  site's recap and box score, and the AP wire story (ABC News, etc.). For a total or spread, always say whether it was settled
+  in regulation or only in overtime; a win that needed overtime is called that, not "cleared by plenty".
 - **UFC fight-by-fight recap** (Dec 14 2026, Aidan: always, after every UFC card): the morning after a card, alongside the
   UFC recap, Rex also posts `<date>-ufc-recap-fight-by-fight`, kind "recap", titled "<event> fight by fight: every result,
   every highlight". Match `blog/posts/2026-12-14-ufc-recap-fight-by-fight.md`: AAtrain's bets with results first, then the

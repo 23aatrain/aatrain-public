@@ -56,13 +56,14 @@
    "kind": "recap",
    "date": "2026-12-18",
    "published": "2026-12-18T17:26:52Z",
-   "summary": "AAtrain's Manhattan/Wagner Over 136.5 won by 15.5 after an overtime finish, +1.00u, and the CBB card is 16-14, +0.98u.",
+   "summary": "AAtrain's Manhattan/Wagner Over 136.5 won, +1.00u, but only because a buzzer-beater forced overtime: regulation ended 67-67, 134 points. The CBB card is 16-14, +0.98u.",
    "games": [
     "Manhattan @ Wagner"
    ],
    "aatrain_bets": [
     "Manhattan/Wagner Over 136.5 -110"
-   ]
+   ],
+   "updated": "2026-12-18T22:17:52Z"
   },
   {
    "slug": "2026-12-17-all-edges",
