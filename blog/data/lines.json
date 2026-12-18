@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T05:46:30Z",
+"updated": "2026-12-18T07:00:19Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -476,7 +476,7 @@
 "home_spread": -15.5,
 "home_spread_odds": -110,
 "open_home_spread": -14.5,
-"total": 128.5,
+"total": 127.5,
 "open_total": 128.5,
 "ml_away": 950,
 "ml_home": -2000,
@@ -527,7 +527,7 @@
 "total": 162.5,
 "open_total": 162.5,
 "ml_away": 220,
-"ml_home": -281,
+"ml_home": -276,
 "final": null
 },
 {
@@ -542,7 +542,7 @@
 "open_home_spread": 2.5,
 "total": 138.5,
 "open_total": 138.5,
-"ml_away": -150,
+"ml_away": -152,
 "ml_home": 125,
 "final": null
 },
@@ -636,7 +636,7 @@
 "home_spread": -15.5,
 "home_spread_odds": -107,
 "open_home_spread": -14.5,
-"total": 145.5,
+"total": 146.5,
 "open_total": 145.5,
 "ml_away": 902,
 "ml_home": -1779,
@@ -778,7 +778,7 @@
 "away": "Weber State",
 "home": "UCSB",
 "home_spread": -19.5,
-"home_spread_odds": -117,
+"home_spread_odds": -115,
 "open_home_spread": -19.5,
 "total": 148.5,
 "open_total": 147.5,
@@ -844,10 +844,10 @@
 "home_spread": 4.5,
 "home_spread_odds": -110,
 "open_home_spread": 4.5,
-"total": 152.5,
+"total": 151.5,
 "open_total": 151.5,
 "ml_away": -187,
-"ml_home": 154,
+"ml_home": 155,
 "final": null
 },
 {
@@ -2866,13 +2866,13 @@
 "status": "scheduled",
 "away": "UConn",
 "home": "FL Atlantic",
-"home_spread": 2,
-"home_spread_odds": -110,
+"home_spread": 1.5,
+"home_spread_odds": -108,
 "open_home_spread": 6.5,
 "total": 69.5,
 "open_total": 65.5,
-"ml_away": -125,
-"ml_home": 105,
+"ml_away": -124,
+"ml_home": 102,
 "final": null
 },
 {
@@ -3378,13 +3378,13 @@
 "status": "scheduled",
 "away": "Oklahoma",
 "home": "Wisconsin",
-"home_spread": 3,
+"home_spread": 3.5,
 "home_spread_odds": -108,
 "open_home_spread": 5.5,
 "total": 37.5,
 "open_total": 36.5,
-"ml_away": -165,
-"ml_home": 135,
+"ml_away": -170,
+"ml_home": 140,
 "final": null
 },
 {
@@ -3611,7 +3611,7 @@
 "total": 47.5,
 "open_total": 47.5,
 "ml_away": -120,
-"ml_home": -101,
+"ml_home": -102,
 "final": null
 },
 {
