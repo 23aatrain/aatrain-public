@@ -2,6 +2,25 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-18-ncaaf-bet-indiana-ml-tt-parlay",
+   "title": "Indiana ML + Indiana team total Over 20.5: one idea, two legs in Provo",
+   "writer": "penny",
+   "sport": "ncaaf",
+   "kind": "bet",
+   "date": "2026-12-18",
+   "published": "2026-12-18T23:05:28Z",
+   "summary": "Penny breaks down AAtrain's correlated Indiana parlay at BYU: the model has Indiana 24.3-22.2, but CFP games are information only.",
+   "games": [
+    "Indiana @ BYU"
+   ],
+   "aatrain_bets": [
+    "Parlay: Indiana ML + Indiana TT Over 20.5 +203"
+   ],
+   "requests": [
+    "ncaaf-indiana-byu-parlay"
+   ]
+  },
+  {
    "slug": "2026-12-18-ncaab-preview",
    "title": "Friday hoops: one desert Over and four one-point near misses",
    "writer": "tess",
