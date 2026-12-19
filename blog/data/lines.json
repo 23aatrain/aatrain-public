@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T10:38:17Z",
+"updated": "2026-12-19T11:37:47Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -675,11 +675,11 @@
 "away": "Providence",
 "home": "Syracuse",
 "home_spread": 3.5,
-"home_spread_odds": -114,
+"home_spread_odds": -111,
 "open_home_spread": 3.5,
 "total": 143.5,
 "open_total": 142.5,
-"ml_away": -160,
+"ml_away": -165,
 "ml_home": 135,
 "final": null
 },
@@ -691,12 +691,12 @@
 "away": "Mercyhurst",
 "home": "St. Bonaventure",
 "home_spread": -15.5,
-"home_spread_odds": -110,
+"home_spread_odds": -105,
 "open_home_spread": -15.5,
-"total": 133.5,
+"total": 134,
 "open_total": 136,
-"ml_away": 1000,
-"ml_home": -2000,
+"ml_away": 950,
+"ml_home": -1620,
 "final": null
 },
 {
@@ -835,11 +835,11 @@
 "away": "Stonehill",
 "home": "UMASS",
 "home_spread": -13.5,
-"home_spread_odds": -105,
+"home_spread_odds": -108,
 "open_home_spread": -12.5,
 "total": 143.5,
 "open_total": 142.5,
-"ml_away": 675,
+"ml_away": 700,
 "ml_home": -1100,
 "final": null
 },
@@ -867,7 +867,7 @@
 "away": "E. Michigan",
 "home": "Louisville",
 "home_spread": -24.5,
-"home_spread_odds": -114,
+"home_spread_odds": -112,
 "open_home_spread": -22.5,
 "total": 139.5,
 "open_total": 139.5,
@@ -1013,10 +1013,10 @@
 "home_spread": -3.5,
 "home_spread_odds": -118,
 "open_home_spread": -4.5,
-"total": 158.5,
+"total": 159.5,
 "open_total": 158.5,
-"ml_away": 150,
-"ml_home": -185,
+"ml_away": 153,
+"ml_home": -188,
 "final": null
 },
 {
@@ -1091,12 +1091,12 @@
 "away": "UNC",
 "home": "Kentucky",
 "home_spread": -1.5,
-"home_spread_odds": -105,
+"home_spread_odds": -103,
 "open_home_spread": -1.5,
 "total": 150.5,
 "open_total": 152.5,
-"ml_away": -104,
-"ml_home": -117,
+"ml_away": -105,
+"ml_home": -115,
 "final": null
 },
 {
@@ -1123,11 +1123,11 @@
 "away": "GA Southern",
 "home": "Arkansas St",
 "home_spread": -13.5,
-"home_spread_odds": -108,
+"home_spread_odds": -109,
 "open_home_spread": -12.5,
 "total": 177.5,
 "open_total": 176.5,
-"ml_away": 625,
+"ml_away": 637,
 "ml_home": -1000,
 "final": null
 },
@@ -1155,12 +1155,12 @@
 "away": "G Tech",
 "home": "Butler",
 "home_spread": -8.5,
-"home_spread_odds": -105,
+"home_spread_odds": -109,
 "open_home_spread": -9.5,
 "total": 163.5,
 "open_total": 164.5,
-"ml_away": 295,
-"ml_home": -377,
+"ml_away": 285,
+"ml_home": -360,
 "final": null
 },
 {
@@ -1208,7 +1208,7 @@
 "total": 148.5,
 "open_total": 149.5,
 "ml_away": 200,
-"ml_home": -237,
+"ml_home": -235,
 "final": null
 },
 {
@@ -1256,7 +1256,7 @@
 "total": 147.5,
 "open_total": 144.5,
 "ml_away": -115,
-"ml_home": -104,
+"ml_home": -105,
 "final": null
 },
 {
@@ -1591,8 +1591,8 @@
 "open_home_spread": -1.5,
 "total": 137.5,
 "open_total": 139.5,
-"ml_away": 105,
-"ml_home": -125,
+"ml_away": 103,
+"ml_home": -122,
 "final": null
 },
 {
@@ -1603,7 +1603,7 @@
 "away": "Nicholls St",
 "home": "Incarnate Word",
 "home_spread": -4.5,
-"home_spread_odds": -109,
+"home_spread_odds": -110,
 "open_home_spread": -4.5,
 "total": 138.5,
 "open_total": 137.5,
@@ -1683,7 +1683,7 @@
 "away": "Colorado",
 "home": "Purdue",
 "home_spread": -7.5,
-"home_spread_odds": -107,
+"home_spread_odds": -108,
 "open_home_spread": -5.5,
 "total": 140.5,
 "open_total": 139,
@@ -1975,8 +1975,8 @@
 "open_home_spread": -8.5,
 "total": 139.5,
 "open_total": 139.5,
-"ml_away": 275,
-"ml_home": -345,
+"ml_away": 278,
+"ml_home": -348,
 "final": null
 },
 {
@@ -4106,7 +4106,7 @@
 "home_spread": -3.5,
 "home_spread_odds": -102,
 "open_home_spread": -3.5,
-"total": 56,
+"total": 55.5,
 "open_total": 51.5,
 "ml_away": 149,
 "ml_home": -178,
@@ -4188,8 +4188,8 @@
 "open_home_spread": -3.5,
 "total": 42.5,
 "open_total": 45.5,
-"ml_away": 240,
-"ml_home": -300,
+"ml_away": 250,
+"ml_home": -301,
 "final": null
 },
 {
@@ -4204,7 +4204,7 @@
 "open_home_spread": -10.5,
 "total": 42.5,
 "open_total": 45.5,
-"ml_away": 650,
+"ml_away": 660,
 "ml_home": -1000,
 "final": null
 },
@@ -4237,7 +4237,7 @@
 "total": 47.5,
 "open_total": 47.5,
 "ml_away": -120,
-"ml_home": -100,
+"ml_home": 100,
 "final": null
 },
 {
@@ -4284,7 +4284,7 @@
 "open_home_spread": 4.5,
 "total": 45.5,
 "open_total": 41.5,
-"ml_away": -307,
+"ml_away": -306,
 "ml_home": 250,
 "final": null
 },
