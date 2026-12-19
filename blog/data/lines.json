@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T06:53:08Z",
+"updated": "2026-12-19T07:50:19Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -9,13 +9,13 @@
 "status": "complete",
 "away": "Charlotte",
 "home": "UIC",
-"home_spread": -1.5,
-"home_spread_odds": -110,
-"open_home_spread": -1.5,
-"total": 138.5,
-"open_total": 141.5,
-"ml_away": 103,
-"ml_home": -125,
+"home_spread": null,
+"home_spread_odds": null,
+"open_home_spread": null,
+"total": null,
+"open_total": null,
+"ml_away": null,
+"ml_home": null,
 "final": [
 67,
 63
@@ -675,12 +675,12 @@
 "away": "Providence",
 "home": "Syracuse",
 "home_spread": 3.5,
-"home_spread_odds": -115,
+"home_spread_odds": -114,
 "open_home_spread": 3.5,
 "total": 143.5,
 "open_total": 142.5,
-"ml_away": -158,
-"ml_home": 131,
+"ml_away": -155,
+"ml_home": 128,
 "final": null
 },
 {
@@ -741,7 +741,7 @@
 "home_spread": -8.5,
 "home_spread_odds": -112,
 "open_home_spread": -8.5,
-"total": 138.5,
+"total": 139,
 "open_total": 138.5,
 "ml_away": 295,
 "ml_home": -375,
@@ -867,7 +867,7 @@
 "away": "E. Michigan",
 "home": "Louisville",
 "home_spread": -24.5,
-"home_spread_odds": -116,
+"home_spread_odds": -114,
 "open_home_spread": -22.5,
 "total": 139.5,
 "open_total": 139.5,
@@ -981,7 +981,7 @@
 "home_spread": 2.5,
 "home_spread_odds": -110,
 "open_home_spread": 3.5,
-"total": 150,
+"total": 150.5,
 "open_total": 148.5,
 "ml_away": -155,
 "ml_home": 130,
@@ -994,8 +994,8 @@
 "status": "scheduled",
 "away": "Presbyterian",
 "home": "Navy",
-"home_spread": 3.5,
-"home_spread_odds": -100,
+"home_spread": 4,
+"home_spread_odds": -104,
 "open_home_spread": 4.5,
 "total": 134.5,
 "open_total": 134.5,
@@ -1576,7 +1576,7 @@
 "total": 146.5,
 "open_total": 148.5,
 "ml_away": 725,
-"ml_home": -1200,
+"ml_home": -1148,
 "final": null
 },
 {
@@ -1618,8 +1618,8 @@
 "status": "scheduled",
 "away": "Holy Cross",
 "home": "TCU",
-"home_spread": -35.5,
-"home_spread_odds": -110,
+"home_spread": -36.5,
+"home_spread_odds": -113,
 "open_home_spread": -36.5,
 "total": 150.5,
 "open_total": 150.5,
@@ -1698,8 +1698,8 @@
 "status": "scheduled",
 "away": "SFA",
 "home": "UT Grande Valley",
-"home_spread": 2.5,
-"home_spread_odds": -105,
+"home_spread": 3,
+"home_spread_odds": -107,
 "open_home_spread": 2.5,
 "total": 141.5,
 "open_total": 141.5,
@@ -1826,8 +1826,8 @@
 "status": "scheduled",
 "away": "Sam Houston",
 "home": "Utah",
-"home_spread": -5.5,
-"home_spread_odds": -105,
+"home_spread": -4.5,
+"home_spread_odds": -112,
 "open_home_spread": -5.5,
 "total": 149.5,
 "open_total": 147.5,
@@ -2019,12 +2019,12 @@
 "away": "BYU",
 "home": "San Diego State",
 "home_spread": 4.5,
-"home_spread_odds": -109,
+"home_spread_odds": -106,
 "open_home_spread": 4.5,
 "total": 157.5,
 "open_total": 156.5,
-"ml_away": -200,
-"ml_home": 165,
+"ml_away": -208,
+"ml_home": 169,
 "final": null
 },
 {
@@ -3530,7 +3530,7 @@
 "total": 36.5,
 "open_total": 38.5,
 "ml_away": 162,
-"ml_home": -200,
+"ml_home": -198,
 "final": null
 },
 {
@@ -3994,7 +3994,7 @@
 "total": 48.5,
 "open_total": 48.5,
 "ml_away": 625,
-"ml_home": -900,
+"ml_home": -950,
 "final": null
 },
 {
@@ -4140,8 +4140,8 @@
 "open_home_spread": -4.5,
 "total": 41.5,
 "open_total": 40.5,
-"ml_away": 132,
-"ml_home": -157,
+"ml_away": 130,
+"ml_home": -155,
 "final": null
 },
 {
@@ -4157,7 +4157,7 @@
 "total": 55.5,
 "open_total": 47.5,
 "ml_away": -190,
-"ml_home": 157,
+"ml_home": 155,
 "final": null
 },
 {
