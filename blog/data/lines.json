@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T10:38:19Z",
+"updated": "2026-12-20T11:37:39Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -1697,7 +1697,7 @@
 "total": 150.5,
 "open_total": 149.5,
 "ml_away": 1867,
-"ml_home": -8238,
+"ml_home": -8890,
 "final": null
 },
 {
@@ -2059,13 +2059,13 @@
 "status": "scheduled",
 "away": "Utah Tech",
 "home": "CS Fullerton",
-"home_spread": -8.5,
-"home_spread_odds": -115,
+"home_spread": -9.5,
+"home_spread_odds": -114,
 "open_home_spread": -7.5,
-"total": 166.5,
+"total": 167.5,
 "open_total": 168.5,
-"ml_away": 320,
-"ml_home": -425,
+"ml_away": 340,
+"ml_home": -450,
 "final": null
 },
 {
@@ -2155,8 +2155,8 @@
 "status": "scheduled",
 "away": "Nevada",
 "home": "Loyola (IL)",
-"home_spread": 8.5,
-"home_spread_odds": -118,
+"home_spread": 7.5,
+"home_spread_odds": -105,
 "open_home_spread": 8.5,
 "total": 141.5,
 "open_total": 142.5,
@@ -5060,7 +5060,7 @@
 "open_home_spread": 2.5,
 "total": 55.5,
 "open_total": 47.5,
-"ml_away": -175,
+"ml_away": -178,
 "ml_home": 145,
 "final": null
 },
@@ -5074,7 +5074,7 @@
 "home_spread": -5.5,
 "home_spread_odds": -108,
 "open_home_spread": -3.5,
-"total": 43,
+"total": 43.5,
 "open_total": 46.5,
 "ml_away": 210,
 "ml_home": -250,
@@ -5093,7 +5093,7 @@
 "total": 42.5,
 "open_total": 45.5,
 "ml_away": 255,
-"ml_home": -326,
+"ml_home": -325,
 "final": null
 },
 {
@@ -5108,7 +5108,7 @@
 "open_home_spread": -10.5,
 "total": 43.5,
 "open_total": 45.5,
-"ml_away": 630,
+"ml_away": 625,
 "ml_home": -1000,
 "final": null
 },
@@ -5125,7 +5125,7 @@
 "total": 40.5,
 "open_total": 43.5,
 "ml_away": 170,
-"ml_home": -210,
+"ml_home": -205,
 "final": null
 },
 {
@@ -5140,7 +5140,7 @@
 "open_home_spread": 1.5,
 "total": 46.5,
 "open_total": 47.5,
-"ml_away": -115,
+"ml_away": -112,
 "ml_home": -108,
 "final": null
 },
@@ -5156,8 +5156,8 @@
 "open_home_spread": -1.5,
 "total": 43.5,
 "open_total": 41.5,
-"ml_away": -227,
-"ml_home": 185,
+"ml_away": -249,
+"ml_home": 195,
 "final": null
 },
 {
@@ -5172,7 +5172,7 @@
 "open_home_spread": -6,
 "total": 51.5,
 "open_total": 52.5,
-"ml_away": 175,
+"ml_away": 172,
 "ml_home": -210,
 "final": null
 },
