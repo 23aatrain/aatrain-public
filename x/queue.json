@@ -1,156 +1,170 @@
 {
-  "note": "Drafts for the AAtrain Sports X account, newest first. Written by scheduled Claude runs; see x/README.md. Nothing here is posted until Aidan presses Post on the review page linked in Discord.",
-  "drafts": [
-    {
-      "id": "2026-12-20-am",
-      "kind": "recap",
-      "title": "Morning recap: season records + Saturday hoops blog",
-      "created": "2026-12-20T13:48:31Z",
-      "posts": [
-        "Sunday check-in ☕ AAtrain's season so far:\n\n🏀 CBB: 17-14, +1.98u\n🏈 NFL: 21-23, -1.37u\n🏈 CFB: 61-61, -11u\n\nSaturday's card (5 CBB, 4 CFB, Saquon Barkley (PHI) rush yds Under 45.5) isn't graded yet, so it's not in here.\n\n#CBB #CFB #GamblingX",
-        "On the blog: Tess breaks down Saturday's hoops card: Stetson +3.5 and four Overs.\n\nNew Orleans/Houston Christian Over 151.5 fit the rule at his number, and Old Dominion/South Alabama Over 127.5 had the slate's biggest model gap.\n\nFull breakdown on the blog, link in bio."
-      ],
-      "bets": [
-        "Stetson +3.5",
-        "New Orleans/Houston Christian Over 151.5",
-        "Old Dominion/South Alabama Over 127.5"
-      ]
-    },
-    {
-      "id": "2026-12-19-pm",
-      "kind": "play",
-      "title": "Play: Old Dominion/South Alabama Over 127.5 -110 (CBB)",
-      "created": "2026-12-19T21:24:59Z",
-      "posts": [
-        "Play of the day 🏀\n\nOld Dominion/South Alabama Over 127.5 (-110)\nODU at South Alabama, 5:30 PM ET\n\nThe model flagged this total as too low at the open, and the market has already moved our way. #CBB #GamblingX",
-        "Why the over: the model makes this 131.6 against the 127.5 opener, a 4.1-point edge, and the total has since climbed to 131. Both teams' scoring and points-allowed averages add up well past 127.5. South Alabama's Jalen Langsy scores 20+ a game. Slow pace, low bar.",
-        "CBB season record: 17-14, +1.98 units."
-      ],
-      "bets": [
-        "Old Dominion/South Alabama Over 127.5 -110"
-      ]
-    },
-    {
-      "id": "2026-12-19-am",
-      "kind": "recap",
-      "title": "Morning recap: season records + Indiana parlay blog",
-      "created": "2026-12-19T13:48:42Z",
-      "posts": [
-        "Saturday check-in ☕ AAtrain's season so far:\n\n🏀 CBB: 16-14, +0.98u\n🏈 NFL: 21-23, -1.37u\n🏈 CFB: 61-61, -11u\n\nLast night's Utah Tech/UC Riverside Over and the Indiana at BYU bets aren't graded on the card yet, so they're not in here.\n\n#CBB #CFB #GamblingX",
-        "On the blog: Penny on AAtrain's Indiana ML + Indiana TT Over 20.5 parlay (+203) at BYU.\n\nOne idea, two legs: if Indiana wins on the road, it likely clears 21. Model had Indiana 24-22, but she flags that CFP games are info only.\n\nFull breakdown on the blog, link in bio."
-      ],
-      "bets": [
-        "Parlay: Indiana ML + Indiana TT Over 20.5 +203"
-      ]
-    },
-    {
-      "id": "2026-12-18-pm",
-      "kind": "play",
-      "title": "Play: Utah Tech/UC Riverside Over 154.5 -110 (CBB)",
-      "created": "2026-12-18T21:24:36Z",
-      "posts": [
-        "Tonight's play 🏀\n\nUtah Tech/UC Riverside Over 154.5 (-110)\nUtah Tech at UC Riverside, 8:00 PM ET\n\nTwo defenses that leak and one of the faster paces on tonight's board. AAtrain grabbed the opener.\n\n#CBB #GamblingX",
-        "Why: the model had 158.1 vs the 154.5 open (a later run sits at 155.4, so it's a thin edge). It projects ~73 possessions. Utah Tech's last 3 D-I games all went 158+, and UCR just gave up 90 to Cal. The worry: Utah Tech is 0-5 on the road.",
-        "AAtrain's CBB record this season: 16-14, +0.98u."
-      ],
-      "bets": [
-        "Utah Tech/UC Riverside Over 154.5 -110"
-      ]
-    },
-    {
-      "id": "2026-12-18-am",
-      "kind": "recap",
-      "title": "Morning recap: season records + week's edges blog",
-      "created": "2026-12-18T13:48:39Z",
-      "posts": [
-        "Friday check-in ☕ AAtrain's season so far:\n\n🏀 CBB: 15-14, -0.02u\n🏈 NFL: 21-23, -1.37u\n🏈 CFB: 61-61, -11u\n\nHoops gave back its whole cushion this week. Last night's Manhattan/Wagner Over isn't graded on the card yet, so it's not in here.\n\n#CBB #GamblingX",
-        "On the blog: the AAtrain desk puts the week on one page.\n\nHis one open bet was Manhattan/Wagner Over 136.5 (-110). The catch: a newer model run had 137.7, short of the 4-point rule. Plus which bowl gaps to leave alone.\n\nFull breakdown on the blog, link in bio."
-      ],
-      "bets": [
-        "Manhattan/Wagner Over 136.5 -110"
-      ]
-    },
-    {
-      "id": "2026-12-17-pm",
-      "kind": "play",
-      "title": "Play: Manhattan/Wagner Over 136.5 -110 (CBB)",
-      "created": "2026-12-17T21:24:22Z",
-      "posts": [
-        "Play of the day 🏀\n\nManhattan/Wagner Over 136.5 (-110)\nManhattan at Wagner, 7:00 PM ET\n\nTen of Manhattan's 11 games against D-I teams have landed on 137 or more. One more, please.\n\n#CBB #GamblingX",
-        "Why: the model on AAtrain's ticket had 140.7, 4.2 over his number. Manhattan is 346th at keeping teams off the offensive glass, and Ben Pearce (11.1 ppg) may be back.\n\nThe catch: a newer model run says 137.7, and Wagner averages just 52 against D-I teams.",
-        "AAtrain's CBB card this season: 15-14, -0.02u. Wednesday went 1-4 and wiped out the profit. Basically back to even."
-      ],
-      "bets": [
-        "Manhattan/Wagner Over 136.5 -110"
-      ]
-    },
-    {
-      "id": "2026-12-17-am",
-      "kind": "recap",
-      "title": "Morning recap: season records + Monmouth +7.5 blog",
-      "created": "2026-12-17T13:48:18Z",
-      "posts": [
-        "Thursday check-in ☕ AAtrain's season so far:\n\n🏀 CBB: 14-10, +3.23u\n🏈 NFL: 21-23, -1.37u\n🏈 CFB: 61-61, -11u\n\nHoops is carrying the group project. Last night's five CBB bets aren't graded on the card yet, so they're not in here.\n\n#CBB #GamblingX",
-        "On the blog: Tess recaps AAtrain's Monmouth +7.5 (-107) from Tuesday.\n\nSiena won 78-77. The bet won, +1u. The model had Siena by 2. It also never mentioned the guy who scored 33, and she owns that one.\n\nFull breakdown on the blog, link in bio."
-      ],
-      "bets": [
-        "Monmouth +7.5 -107"
-      ]
-    },
-    {
-      "id": "2026-12-16-pm",
-      "kind": "play",
-      "title": "Play: Dartmouth/Temple Over 149.5 -115 (CBB)",
-      "created": "2026-12-16T21:24:48Z",
-      "posts": [
-        "Play of the day 🏀\n\nDartmouth/Temple Over 149.5 (-115)\nDartmouth at Temple, 6:30 PM ET\n\nTemple ranks 47th in the country on offense and 318th on defense. That's what you want from an Over.\n\n#CBB #GamblingX",
-        "Why: the model had 155.5 when AAtrain bet it, 6 points over his number. Dartmouth just hit 12 of 20 threes at New Hampshire, and Temple shoots 37.6% from deep.\n\nThe catch: the total opened at 151.5 and dropped, and Temple's Jordan Marsh may be questionable.",
-        "AAtrain's CBB card this season: 14-10, +3.23u."
-      ],
-      "bets": [
-        "Dartmouth/Temple Over 149.5 -115"
-      ]
-    },
-    {
-      "id": "2026-12-16-am",
-      "kind": "recap",
-      "title": "Morning recap: season records + Monday CBB blog",
-      "created": "2026-12-16T13:48:22Z",
-      "posts": [
-        "Wednesday check-in ☕ AAtrain's season so far:\n\n🏀 CBB: 13-10, +2.23u\n🏈 NFL: 21-23, -1.37u\n🏈 CFB: 61-61, -11u\n\nOne sport up, two down. Tuesday's two bets (Monmouth +7.5 and Kennesaw State +7) aren't graded on the card yet, so they're not in here.\n\n#CBB #GamblingX",
-        "On the blog: Tess goes back over AAtrain's two home dogs from Monday.\n\nOregon State ML +115 won on a layup with two seconds left. Howard ML +111 lost by 29. She gets into what the model nailed and what it badly missed.\n\nFull breakdown on the blog, link in bio."
-      ],
-      "bets": [
-        "Oregon State ML +115",
-        "Howard ML +111"
-      ]
-    },
-    {
-      "id": "2026-12-15-pm",
-      "kind": "play",
-      "title": "Play: Monmouth +7.5 -107 (CBB)",
-      "created": "2026-12-15T21:24:43Z",
-      "posts": [
-        "Play of the day 🏀\n\nMonmouth +7.5 (-107)\nSiena at Monmouth, 5:00 PM ET\n\nMonmouth is 1-10 and we're taking them anyway. The model has Siena winning by just 2.\n\n#CBB #GamblingX",
-        "Why: the model says Siena by 2, the line says 7.5. That's a 5.5-point gap.\n\nMonmouth is 11th nationally in 3-point defense, and Stefanos Spartalis has four straight double-doubles.\n\nThe catch: Siena is 9-3, and the line moved their way from 6.5.",
-        "AAtrain's CBB card this season: 13-10, +2.23u."
-      ],
-      "bets": [
-        "Monmouth +7.5 -107"
-      ]
-    },
-    {
-      "id": "2026-12-15-am",
-      "kind": "recap",
-      "title": "Morning recap: season records + Howard ML blog",
-      "created": "2026-12-15T13:56:45Z",
-      "posts": [
-        "Tuesday check-in ☕ AAtrain's season so far, wins and warts:\n\n🏀 CBB: 12-9, +2.1u\n🏈 NFL: 17-21, -3.18u (through Thursday)\n🏈 CFB: 61-61, -11u\n\nMonday's bets aren't graded on the card yet, so they're not in here.\n\n#CBB #GamblingX",
-        "On the blog: Tess took apart AAtrain's Howard ML +111 vs Towson before tip.\n\nThe market had Howard as a home dog. The model had them winning by 2.5. She covers why the gap was there, and what could go wrong.\n\nFull breakdown on the blog, link in bio."
-      ],
-      "bets": [
-        "Howard ML +111"
-      ]
-    }
-  ]
+ "note": "Drafts for the AAtrain Sports X account, newest first. Written by scheduled Claude runs; see x/README.md. Nothing here is posted until Aidan presses Post on the review page linked in Discord.",
+ "drafts": [
+  {
+   "id": "2026-12-20-pm",
+   "kind": "play",
+   "title": "Play: Javonte Williams (DAL) Under 59.5 rush yds -113 (NFL)",
+   "created": "2026-12-20T21:24:11Z",
+   "posts": [
+    "Play of the day 🏈\n\nJavonte Williams (DAL) Under 59.5 rushing yards -113\n\nDAL @ LA, 4:25 PM ET\n\nThe model wants this one under the number, not over it. #NFL #GamblingX",
+    "Why: the model projects Williams for 58.8 rushing yards, under the 59.5 line, and gives the Under a 57.4% chance to hit. At -113 the break-even is about 53%, so that's real room on a half-point number.",
+    "NFL props this season: 21-23, -1.37u. Not where we want it, and we'll keep posting it straight either way."
+   ],
+   "bets": [
+    "Javonte Williams (DAL) Under 59.5 Rushing Yards -113"
+   ]
+  },
+  {
+   "id": "2026-12-20-am",
+   "kind": "recap",
+   "title": "Morning recap: season records + Saturday hoops blog",
+   "created": "2026-12-20T13:48:31Z",
+   "posts": [
+    "Sunday check-in ☕ AAtrain's season so far:\n\n🏀 CBB: 17-14, +1.98u\n🏈 NFL: 21-23, -1.37u\n🏈 CFB: 61-61, -11u\n\nSaturday's card (5 CBB, 4 CFB, Saquon Barkley (PHI) rush yds Under 45.5) isn't graded yet, so it's not in here.\n\n#CBB #CFB #GamblingX",
+    "On the blog: Tess breaks down Saturday's hoops card: Stetson +3.5 and four Overs.\n\nNew Orleans/Houston Christian Over 151.5 fit the rule at his number, and Old Dominion/South Alabama Over 127.5 had the slate's biggest model gap.\n\nFull breakdown on the blog, link in bio."
+   ],
+   "bets": [
+    "Stetson +3.5",
+    "New Orleans/Houston Christian Over 151.5",
+    "Old Dominion/South Alabama Over 127.5"
+   ]
+  },
+  {
+   "id": "2026-12-19-pm",
+   "kind": "play",
+   "title": "Play: Old Dominion/South Alabama Over 127.5 -110 (CBB)",
+   "created": "2026-12-19T21:24:59Z",
+   "posts": [
+    "Play of the day 🏀\n\nOld Dominion/South Alabama Over 127.5 (-110)\nODU at South Alabama, 5:30 PM ET\n\nThe model flagged this total as too low at the open, and the market has already moved our way. #CBB #GamblingX",
+    "Why the over: the model makes this 131.6 against the 127.5 opener, a 4.1-point edge, and the total has since climbed to 131. Both teams' scoring and points-allowed averages add up well past 127.5. South Alabama's Jalen Langsy scores 20+ a game. Slow pace, low bar.",
+    "CBB season record: 17-14, +1.98 units."
+   ],
+   "bets": [
+    "Old Dominion/South Alabama Over 127.5 -110"
+   ]
+  },
+  {
+   "id": "2026-12-19-am",
+   "kind": "recap",
+   "title": "Morning recap: season records + Indiana parlay blog",
+   "created": "2026-12-19T13:48:42Z",
+   "posts": [
+    "Saturday check-in ☕ AAtrain's season so far:\n\n🏀 CBB: 16-14, +0.98u\n🏈 NFL: 21-23, -1.37u\n🏈 CFB: 61-61, -11u\n\nLast night's Utah Tech/UC Riverside Over and the Indiana at BYU bets aren't graded on the card yet, so they're not in here.\n\n#CBB #CFB #GamblingX",
+    "On the blog: Penny on AAtrain's Indiana ML + Indiana TT Over 20.5 parlay (+203) at BYU.\n\nOne idea, two legs: if Indiana wins on the road, it likely clears 21. Model had Indiana 24-22, but she flags that CFP games are info only.\n\nFull breakdown on the blog, link in bio."
+   ],
+   "bets": [
+    "Parlay: Indiana ML + Indiana TT Over 20.5 +203"
+   ]
+  },
+  {
+   "id": "2026-12-18-pm",
+   "kind": "play",
+   "title": "Play: Utah Tech/UC Riverside Over 154.5 -110 (CBB)",
+   "created": "2026-12-18T21:24:36Z",
+   "posts": [
+    "Tonight's play 🏀\n\nUtah Tech/UC Riverside Over 154.5 (-110)\nUtah Tech at UC Riverside, 8:00 PM ET\n\nTwo defenses that leak and one of the faster paces on tonight's board. AAtrain grabbed the opener.\n\n#CBB #GamblingX",
+    "Why: the model had 158.1 vs the 154.5 open (a later run sits at 155.4, so it's a thin edge). It projects ~73 possessions. Utah Tech's last 3 D-I games all went 158+, and UCR just gave up 90 to Cal. The worry: Utah Tech is 0-5 on the road.",
+    "AAtrain's CBB record this season: 16-14, +0.98u."
+   ],
+   "bets": [
+    "Utah Tech/UC Riverside Over 154.5 -110"
+   ]
+  },
+  {
+   "id": "2026-12-18-am",
+   "kind": "recap",
+   "title": "Morning recap: season records + week's edges blog",
+   "created": "2026-12-18T13:48:39Z",
+   "posts": [
+    "Friday check-in ☕ AAtrain's season so far:\n\n🏀 CBB: 15-14, -0.02u\n🏈 NFL: 21-23, -1.37u\n🏈 CFB: 61-61, -11u\n\nHoops gave back its whole cushion this week. Last night's Manhattan/Wagner Over isn't graded on the card yet, so it's not in here.\n\n#CBB #GamblingX",
+    "On the blog: the AAtrain desk puts the week on one page.\n\nHis one open bet was Manhattan/Wagner Over 136.5 (-110). The catch: a newer model run had 137.7, short of the 4-point rule. Plus which bowl gaps to leave alone.\n\nFull breakdown on the blog, link in bio."
+   ],
+   "bets": [
+    "Manhattan/Wagner Over 136.5 -110"
+   ]
+  },
+  {
+   "id": "2026-12-17-pm",
+   "kind": "play",
+   "title": "Play: Manhattan/Wagner Over 136.5 -110 (CBB)",
+   "created": "2026-12-17T21:24:22Z",
+   "posts": [
+    "Play of the day 🏀\n\nManhattan/Wagner Over 136.5 (-110)\nManhattan at Wagner, 7:00 PM ET\n\nTen of Manhattan's 11 games against D-I teams have landed on 137 or more. One more, please.\n\n#CBB #GamblingX",
+    "Why: the model on AAtrain's ticket had 140.7, 4.2 over his number. Manhattan is 346th at keeping teams off the offensive glass, and Ben Pearce (11.1 ppg) may be back.\n\nThe catch: a newer model run says 137.7, and Wagner averages just 52 against D-I teams.",
+    "AAtrain's CBB card this season: 15-14, -0.02u. Wednesday went 1-4 and wiped out the profit. Basically back to even."
+   ],
+   "bets": [
+    "Manhattan/Wagner Over 136.5 -110"
+   ]
+  },
+  {
+   "id": "2026-12-17-am",
+   "kind": "recap",
+   "title": "Morning recap: season records + Monmouth +7.5 blog",
+   "created": "2026-12-17T13:48:18Z",
+   "posts": [
+    "Thursday check-in ☕ AAtrain's season so far:\n\n🏀 CBB: 14-10, +3.23u\n🏈 NFL: 21-23, -1.37u\n🏈 CFB: 61-61, -11u\n\nHoops is carrying the group project. Last night's five CBB bets aren't graded on the card yet, so they're not in here.\n\n#CBB #GamblingX",
+    "On the blog: Tess recaps AAtrain's Monmouth +7.5 (-107) from Tuesday.\n\nSiena won 78-77. The bet won, +1u. The model had Siena by 2. It also never mentioned the guy who scored 33, and she owns that one.\n\nFull breakdown on the blog, link in bio."
+   ],
+   "bets": [
+    "Monmouth +7.5 -107"
+   ]
+  },
+  {
+   "id": "2026-12-16-pm",
+   "kind": "play",
+   "title": "Play: Dartmouth/Temple Over 149.5 -115 (CBB)",
+   "created": "2026-12-16T21:24:48Z",
+   "posts": [
+    "Play of the day 🏀\n\nDartmouth/Temple Over 149.5 (-115)\nDartmouth at Temple, 6:30 PM ET\n\nTemple ranks 47th in the country on offense and 318th on defense. That's what you want from an Over.\n\n#CBB #GamblingX",
+    "Why: the model had 155.5 when AAtrain bet it, 6 points over his number. Dartmouth just hit 12 of 20 threes at New Hampshire, and Temple shoots 37.6% from deep.\n\nThe catch: the total opened at 151.5 and dropped, and Temple's Jordan Marsh may be questionable.",
+    "AAtrain's CBB card this season: 14-10, +3.23u."
+   ],
+   "bets": [
+    "Dartmouth/Temple Over 149.5 -115"
+   ]
+  },
+  {
+   "id": "2026-12-16-am",
+   "kind": "recap",
+   "title": "Morning recap: season records + Monday CBB blog",
+   "created": "2026-12-16T13:48:22Z",
+   "posts": [
+    "Wednesday check-in ☕ AAtrain's season so far:\n\n🏀 CBB: 13-10, +2.23u\n🏈 NFL: 21-23, -1.37u\n🏈 CFB: 61-61, -11u\n\nOne sport up, two down. Tuesday's two bets (Monmouth +7.5 and Kennesaw State +7) aren't graded on the card yet, so they're not in here.\n\n#CBB #GamblingX",
+    "On the blog: Tess goes back over AAtrain's two home dogs from Monday.\n\nOregon State ML +115 won on a layup with two seconds left. Howard ML +111 lost by 29. She gets into what the model nailed and what it badly missed.\n\nFull breakdown on the blog, link in bio."
+   ],
+   "bets": [
+    "Oregon State ML +115",
+    "Howard ML +111"
+   ]
+  },
+  {
+   "id": "2026-12-15-pm",
+   "kind": "play",
+   "title": "Play: Monmouth +7.5 -107 (CBB)",
+   "created": "2026-12-15T21:24:43Z",
+   "posts": [
+    "Play of the day 🏀\n\nMonmouth +7.5 (-107)\nSiena at Monmouth, 5:00 PM ET\n\nMonmouth is 1-10 and we're taking them anyway. The model has Siena winning by just 2.\n\n#CBB #GamblingX",
+    "Why: the model says Siena by 2, the line says 7.5. That's a 5.5-point gap.\n\nMonmouth is 11th nationally in 3-point defense, and Stefanos Spartalis has four straight double-doubles.\n\nThe catch: Siena is 9-3, and the line moved their way from 6.5.",
+    "AAtrain's CBB card this season: 13-10, +2.23u."
+   ],
+   "bets": [
+    "Monmouth +7.5 -107"
+   ]
+  },
+  {
+   "id": "2026-12-15-am",
+   "kind": "recap",
+   "title": "Morning recap: season records + Howard ML blog",
+   "created": "2026-12-15T13:56:45Z",
+   "posts": [
+    "Tuesday check-in ☕ AAtrain's season so far, wins and warts:\n\n🏀 CBB: 12-9, +2.1u\n🏈 NFL: 17-21, -3.18u (through Thursday)\n🏈 CFB: 61-61, -11u\n\nMonday's bets aren't graded on the card yet, so they're not in here.\n\n#CBB #GamblingX",
+    "On the blog: Tess took apart AAtrain's Howard ML +111 vs Towson before tip.\n\nThe market had Howard as a home dog. The model had them winning by 2.5. She covers why the gap was there, and what could go wrong.\n\nFull breakdown on the blog, link in bio."
+   ],
+   "bets": [
+    "Howard ML +111"
+   ]
+  }
+ ]
 }
