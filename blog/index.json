@@ -2,6 +2,87 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-20-ncaab-preview",
+   "title": "Sunday hoops: a dog without its star, an Over and an Under, and one rule fit",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "preview",
+   "date": "2026-12-20",
+   "published": "2026-12-20T17:29:50Z",
+   "summary": "AAtrain has Colgate +4.5, Manhattan/New Hampshire Over 142.5 and Houston/Florida State Under 150.5, none on the rule and each with a loud tire check, while Marist/Tennessee Under 131.5 is the one total that fits the rule.",
+   "games": [
+    "Siena @ Colgate",
+    "Manhattan @ New Hampshire",
+    "Houston vs Florida State",
+    "Marist @ Tennessee",
+    "New Haven @ Boston College",
+    "Army @ Rutgers",
+    "Northwestern vs Oklahoma State",
+    "Delaware @ Bryant",
+    "Boston University @ UMass Lowell",
+    "Gardner-Webb @ Georgia",
+    "Alcorn State @ Minnesota",
+    "Central Connecticut @ Fordham",
+    "Sacred Heart @ Dartmouth",
+    "Idaho State @ North Dakota State",
+    "Niagara @ Duquesne",
+    "Lehigh @ Florida International",
+    "Vermont @ Robert Morris",
+    "Jackson State @ Saint Louis",
+    "Southern @ California",
+    "Virginia vs UConn",
+    "Fairleigh Dickinson @ Nebraska",
+    "Northern Kentucky @ Harvard",
+    "Bethune-Cookman @ North Texas",
+    "Portland State @ Oregon",
+    "Utah Tech @ Cal State Fullerton",
+    "North Dakota @ Montana State",
+    "Florida Atlantic vs Colorado State",
+    "San Diego @ Arizona State",
+    "Kent State vs Omaha",
+    "Illinois vs Missouri",
+    "Nevada vs Loyola Chicago",
+    "Howard @ UTEP",
+    "UC Irvine @ Hawai'i"
+   ],
+   "aatrain_bets": [
+    "Colgate +4.5 -110",
+    "Manhattan/New Hampshire Over 142.5 -110",
+    "Houston/Florida State Under 150.5 -110"
+   ],
+   "day_bets": [
+    "colgate|colgate|+4.5|spread",
+    "houston vs florida state|under|150.5|total",
+    "manhattan at new hampshire|over|142.5|total"
+   ]
+  },
+  {
+   "slug": "2026-12-20-ncaab-recap",
+   "title": "CBB recap: four up, two down, and both overtimes were already cashed",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "recap",
+   "date": "2026-12-20",
+   "published": "2026-12-20T17:29:50Z",
+   "summary": "AAtrain went 4-2 on Friday and Saturday for +1.79u, with Stetson, Old Dominion/South Alabama, New Orleans/Houston Christian and Utah Tech/UC Riverside winning, and the CBB card is 20-16, +2.77u.",
+   "games": [
+    "Utah Tech @ UC Riverside",
+    "Abilene Christian @ Stetson",
+    "New Orleans @ Houston Christian",
+    "Old Dominion @ South Alabama",
+    "Western Carolina @ Furman",
+    "Xavier @ Marquette"
+   ],
+   "aatrain_bets": [
+    "Utah Tech/UC Riverside Over 154.5 -110",
+    "Stetson +3.5 -110",
+    "New Orleans/Houston Christian Over 151.5 -110",
+    "Old Dominion/South Alabama Over 127.5 -110",
+    "Western Carolina/Furman Over 149.5 -110",
+    "Xavier/Marquette Over 148.5 -111"
+   ]
+  },
+  {
    "slug": "2026-12-19-ncaab-preview",
    "title": "Saturday hoops: five AAtrain bets, one rule fit at his number, and a slow Over the market chased",
    "writer": "tess",
