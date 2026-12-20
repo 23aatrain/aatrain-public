@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T07:53:06Z",
+"updated": "2026-12-20T08:46:46Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -1724,7 +1724,7 @@
 "away": "Houston",
 "home": "Florida St",
 "home_spread": 12.5,
-"home_spread_odds": -109,
+"home_spread_odds": -108,
 "open_home_spread": 11.5,
 "total": 149.5,
 "open_total": 150.5,
@@ -1820,7 +1820,7 @@
 "away": "Central Conn",
 "home": "Fordham",
 "home_spread": -17.5,
-"home_spread_odds": -105,
+"home_spread_odds": -110,
 "open_home_spread": -17.5,
 "total": 135.5,
 "open_total": 135.5,
@@ -1852,7 +1852,7 @@
 "away": "Idaho State",
 "home": "NDSU",
 "home_spread": -7.5,
-"home_spread_odds": -117,
+"home_spread_odds": -116,
 "open_home_spread": -8.5,
 "total": 153.5,
 "open_total": 152.5,
@@ -1884,7 +1884,7 @@
 "away": "Niagara",
 "home": "Duquesne",
 "home_spread": -16.5,
-"home_spread_odds": -113,
+"home_spread_odds": -116,
 "open_home_spread": -17.5,
 "total": 141.5,
 "open_total": 141.5,
@@ -1920,8 +1920,8 @@
 "open_home_spread": 1.5,
 "total": 133.5,
 "open_total": 132.5,
-"ml_away": -126,
-"ml_home": 105,
+"ml_away": -120,
+"ml_home": -102,
 "final": null
 },
 {
@@ -1932,7 +1932,7 @@
 "away": "Jackson St",
 "home": "Saint Louis",
 "home_spread": -30.5,
-"home_spread_odds": -107,
+"home_spread_odds": -108,
 "open_home_spread": -30.5,
 "total": 159.5,
 "open_total": 160.5,
@@ -1964,12 +1964,12 @@
 "away": "Virginia",
 "home": "UConn",
 "home_spread": -3.5,
-"home_spread_odds": -111,
+"home_spread_odds": -110,
 "open_home_spread": -2.5,
 "total": 143.5,
 "open_total": 145.5,
 "ml_away": 135,
-"ml_home": -160,
+"ml_home": -161,
 "final": null
 },
 {
@@ -2076,7 +2076,7 @@
 "away": "North Dakota",
 "home": "Montana St",
 "home_spread": -10.5,
-"home_spread_odds": -115,
+"home_spread_odds": -116,
 "open_home_spread": -9.5,
 "total": 149.5,
 "open_total": 150.5,
@@ -2188,12 +2188,12 @@
 "away": "UC Irvine",
 "home": "Hawaii",
 "home_spread": 1.5,
-"home_spread_odds": -119,
+"home_spread_odds": -120,
 "open_home_spread": 1.5,
 "total": 142.5,
 "open_total": 140.5,
 "ml_away": -114,
-"ml_home": -106,
+"ml_home": -105,
 "final": null
 },
 {
@@ -4780,7 +4780,7 @@
 "total": 59.5,
 "open_total": 59.5,
 "ml_away": -120,
-"ml_home": -104,
+"ml_home": -101,
 "final": null
 },
 {
@@ -4860,7 +4860,7 @@
 "total": 43.5,
 "open_total": 43.5,
 "ml_away": 310,
-"ml_home": -410,
+"ml_home": -400,
 "final": null
 },
 {
@@ -5026,7 +5026,7 @@
 "home_spread": -2.5,
 "home_spread_odds": -115,
 "open_home_spread": 2.5,
-"total": 40.5,
+"total": 39.5,
 "open_total": 46.5,
 "ml_away": 120,
 "ml_home": -145,
@@ -5045,7 +5045,7 @@
 "total": 41.5,
 "open_total": 40.5,
 "ml_away": 125,
-"ml_home": -152,
+"ml_home": -150,
 "final": null
 },
 {
@@ -5074,10 +5074,10 @@
 "home_spread": -5.5,
 "home_spread_odds": -110,
 "open_home_spread": -3.5,
-"total": 41.5,
+"total": 43,
 "open_total": 46.5,
 "ml_away": 207,
-"ml_home": -251,
+"ml_home": -250,
 "final": null
 },
 {
@@ -5138,9 +5138,9 @@
 "home_spread": 1.5,
 "home_spread_odds": -120,
 "open_home_spread": 1.5,
-"total": 47.5,
+"total": 46.5,
 "open_total": 47.5,
-"ml_away": -112,
+"ml_away": -115,
 "ml_home": -108,
 "final": null
 },
