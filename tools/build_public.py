@@ -21,7 +21,7 @@ EDITS = {
     'site-nav.js': [
         (re.compile(r",?\s*\{ href: 'blog-editor\.html'[^}]*\}"), ''),   # private blog editor (Dec 9 2026)
         (re.compile(r",?\s*\{ href: 'maker\.html'[^}]*\}"), ''),
-        (re.compile(r",?\s*\{ href: 'wcbb-bets\.html'[^}]*\}"), ''),   # WCBB Potential bets is a paper test (Dec 18 2026)
+        (re.compile(r"(?<=\[)\s*\{ href: 'wcbb-bets\.html'[^}]*\},|,?\s*\{ href: 'wcbb-bets\.html'[^}]*\}"), ''),   # WCBB Potential bets is a paper test (Dec 18 2026)
         ("desc: 'Best price across your books, Novig and Kalshi'", "desc: 'Best price across the books you pick, Novig and Kalshi'"),
         ("desc: 'Your graded NFL bets by week'", "desc: \"AAtrain's graded NFL bets by week\""),
         ("desc: 'Your graded CFB bets by week'", "desc: \"AAtrain's graded CFB bets by week\""),
