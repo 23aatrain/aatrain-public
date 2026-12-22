@@ -2,6 +2,76 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-22-nfl-recap",
+   "title": "Week 15 graded: 4-3, +0.36u, three unders on low volume and a one-point Denver win",
+   "writer": "vic",
+   "sport": "nfl",
+   "kind": "recap",
+   "date": "2026-12-22",
+   "published": "2026-12-22T17:37:04Z",
+   "summary": "AAtrain's Week 15 NFL card went 4-3 for +0.36u: the Barkley, Henry and Brissett unders and the IND/BAL teaser won; Tuten's attempts under, Javonte Williams' under and DEN -6.5 lost.",
+   "games": [
+    "SEA @ PHI",
+    "BAL @ PIT",
+    "IND @ TEN",
+    "JAX @ HOU",
+    "DAL @ LA",
+    "DEN @ LV"
+   ],
+   "aatrain_bets": [
+    "Saquon Barkley Under 45.5 Rushing Yards +100",
+    "Derrick Henry Under 60.5 Rushing Yards +100",
+    "Jacoby Brissett Under 3.5 Rushing Yards -113",
+    "2-leg parlay: IND +7.5 + BAL +8.5 -120",
+    "Bhayshul Tuten Under 16.5 Rush Attempts +100",
+    "Javonte Williams Under 59.5 Rushing Yards -113",
+    "DEN -6.5 -108"
+   ]
+  },
+  {
+   "slug": "2026-12-22-ncaaf-recap",
+   "title": "Bowls and the first round graded: 4-4, two Overs saved by double overtime",
+   "writer": "penny",
+   "sport": "ncaaf",
+   "kind": "recap",
+   "date": "2026-12-22",
+   "published": "2026-12-22T17:37:04Z",
+   "summary": "AAtrain's eight college football tickets since the last recap went 4-4 (card record 65-65, -11.18u): Kennesaw State +7, Texas 1H -9.5 and two Texas Tech/Miami Overs won; the Indiana and Tennessee tickets lost.",
+   "games": [
+    "Kennesaw State @ Tulsa",
+    "Indiana @ BYU",
+    "Boise State @ Texas",
+    "Iowa @ Tennessee",
+    "Texas Tech @ Miami"
+   ],
+   "aatrain_bets": [
+    "Kennesaw State +7 -108",
+    "Parlay: Indiana ML + Indiana TT Over 20.5 +203",
+    "Indiana ML +151",
+    "1H Texas -9.5 -115",
+    "Parlay: 1H Under 21.5 + Tennessee ML +125",
+    "Tennessee ML +183",
+    "Texas Tech/Miami Over 46.5 +115",
+    "Texas Tech/Miami Over 44.5 -115"
+   ]
+  },
+  {
+   "slug": "2026-12-22-ncaab-recap",
+   "title": "Monday graded: Hofstra -6.5 loses outright without its leading scorer",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "recap",
+   "date": "2026-12-22",
+   "published": "2026-12-22T17:37:04Z",
+   "summary": "AAtrain's Hofstra -6.5 lost as Bucknell won 72-68 with Hofstra's Justin Moore out injured; the CBB card is 21-19, +0.46u.",
+   "games": [
+    "Bucknell @ Hofstra"
+   ],
+   "aatrain_bets": [
+    "Hofstra -6.5 -111"
+   ]
+  },
+  {
    "slug": "2026-12-22-ncaab-preview",
    "title": "Tuesday hoops: AAtrain's four totals, from a Fairfield Over to a VCU Under, plus two rule fits",
    "writer": "tess",
