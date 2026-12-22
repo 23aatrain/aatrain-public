@@ -1,10 +1,41 @@
-Monday's slate is 48 games the model covers, tipping from noon to 9 PM ET. AAtrain's card is empty so far. Three totals fit the rule this morning: two Unders and an Over in Des Moines. Lines as of 11:52 AM ET. Confidence in coffee cups, 1 to 3.
+Monday's slate is 48 games the model covers, tipping from noon to 9 PM ET. AAtrain has one ticket: Hofstra -6.5. Three totals fit the rule this morning: two Unders and an Over in Des Moines. Lines as of 11:52 AM ET. Confidence in coffee cups, 1 to 3.
 
-*This is the day's one CBB post; bets get added here as they hit his card.*
+*Updated 7:05 PM ET: added AAtrain's Hofstra -6.5. This is the day's one CBB post; bets get added here as they hit his card.*
 
 ## AAtrain's bets
 
-AAtrain has no college basketball bets on today's games yet.
+> **AAtrain's bet:** ![Hofstra](cbb-data/logos/2275.png) **Hofstra -6.5 -111** (Novig) · Bucknell at Hofstra, Mon Dec 21, 7:00 PM ET
+
+## The bets, broken down
+
+### Hofstra -6.5 vs Bucknell
+
+![Bucknell](cbb-data/logos/2083.png) ![Hofstra](cbb-data/logos/2275.png)
+
+Size: 1.11u to win 1.00u. This one reached the blog just after the 7:00 PM tip, so the game had already started when this was written. No live score here, and no hindsight.
+
+**The numbers (lines as of this afternoon)**
+
+- **Market:** Hofstra **-6.5** at -115. It opened -7.5. His -111 is a slightly better price on the same number.
+- **Model:** Hofstra by **11.5**. That's **5 points** of gap to his number, and 4 against the opener. The inputs run from Hofstra by 9.2 to Hofstra by 11.1, so even the cautious read clears the bet by almost 3. No one is listed out on either side.
+- **His reason:** the model edge against the -7.5 opener, with every input pointing the same way.
+
+**Why it works**
+
+- ![Justin Moore](headshots/cbb/5105780.jpg) **Hofstra can shoot it.** The Pride make 37.2% of their threes, 55th in the country, per Hofstra's preview. Justin Moore runs it: 14.4 a game, a team-high 53 assists, 90.3% at the line, and five threes in the last game. A favorite that makes free throws protects a lead late.
+- **Home, finally.** Hofstra just finished four straight road games and hadn't played at home since Nov 29. Bucknell is on the road for the last game before Patriot League play.
+- **Bucknell's record matches its losses.** The Bison are 4-9. In their losses, opponents average 87.3 points on 50.1% shooting, per Bucknell's own notes. Hofstra isn't an 87-point team, but that's a defense that gets carved by D-I offenses.
+
+**Tire check**
+
+- **The line moved against it.** From -7.5 to -6.5. The market went toward Bucknell all day while the model sat at 11.5.
+- **Rust vs rhythm.** Hofstra's last game was Dec 12, a 66-63 loss at Quinnipiac after leading by three with 3:35 left. That's nine days off for exams. Bucknell played Friday and has won three straight.
+- **Look closer at that streak.** The last win was 101-45 over Immaculata, a non-Division I team. The one before was 51-49 at UMBC. ![Aleksander Pachucki](headshots/cbb/5239546.jpg) Aleksander Pachucki (14.5 a game, 43 threes) is the one who can swing a spread alone.
+- **Hofstra doesn't run up scores.** The Pride average 66.4 and allow 69.4. The total is 128.5, which means about 64 possessions. A rock fight leaves fewer chances to build a 7-point lead.
+
+Sources: [Hofstra Athletics preview, Dec 19](https://gohofstra.com/news/2026/12/19/mens-basketball-hofstra-returns-home-to-face-bucknell-monday-night.aspx) · [Bucknell Athletics preview, Dec 19](https://bucknellbison.com/news/2026/12/19/mens-basketball-visits-hofstra-monday-in-final-non-league-tilt)
+
+**Verdict:** a 5-point gap with every model input on Hofstra, against a market that went the other way. One cup.
 
 ## Fits the rule
 
@@ -84,7 +115,7 @@ All **model leans**. Gaps are measured against the opener.
 | **North Florida @ Texas A&M** | 2:00 PM | TAMU -32.5 | TAMU -32.5 | TAMU -28.5 | 4.0 to North Florida |
 | **Florida A&M @ Florida** | 7:00 PM | UF -47.5 | UF -47.5 | UF -43.5 | 4.0 to Florida A&M |
 
-- **Bucknell @ Hofstra.** The only favorite on the list, and the market moved a point the other way. Model lean, one cup.
+- **Bucknell @ Hofstra.** Now AAtrain's bet. See the breakdown above.
 - **Texas A&M** and **Florida** show players out in the model (PJ Haggerty and Boogie Fland), which explains part of the gap. **Detroit Mercy**, **Prairie View**, **Lindenwood** and the rest are 30-point-type dogs. Pass.
 
 ## The rest, no gap worth a sip
@@ -126,6 +157,6 @@ All **model leans**. Gaps are measured against the opener.
 | **Kent State @ UTEP** | 9:00 PM | UTEP -3.5 | UTEP -2.5 | 141.5 | 140.3 |
 | **Belmont @ Illinois State** | 9:00 PM | Illinois State -8.5 | Illinois State -7 | 139.5 | 140.6 |
 
-Quick hit: no tickets yet, three rule fits. The Lipscomb Under has the biggest gap, and Alabama/Iowa is the most fun argument: 90 a game against 64 allowed. ☕
+Quick hit: one ticket, Hofstra -6.5, and three rule fits. The Lipscomb Under has the biggest gap, and Alabama/Iowa is the most fun argument: 90 a game against 64 allowed. ☕
 
 Tip-off soon. Hydrate. — Tess

@@ -23,13 +23,13 @@
   },
   {
    "slug": "2026-12-21-ncaab-preview",
-   "title": "Monday hoops: no tickets yet, three rule fits led by a Lipscomb Under",
+   "title": "Monday hoops: AAtrain on Hofstra -6.5, plus three rule fits led by a Lipscomb Under",
    "writer": "tess",
    "sport": "ncaab",
    "kind": "preview",
    "date": "2026-12-21",
    "published": "2026-12-21T17:25:29Z",
-   "summary": "No AAtrain CBB bets yet on Monday's 48-game slate; three totals fit the rule as model leans: Lipscomb/Austin Peay Under, Cornell/Monmouth Under and Alabama/Iowa Over.",
+   "summary": "AAtrain's one CBB bet Monday is Hofstra -6.5 against Bucknell, a 5-point model gap; three totals fit the rule as model leans: Lipscomb/Austin Peay Under, Cornell/Monmouth Under and Alabama/Iowa Over.",
    "games": [
     "Lipscomb @ Austin Peay",
     "Cornell @ Monmouth",
@@ -80,8 +80,13 @@
     "Kent State @ UTEP",
     "Belmont @ Illinois State"
    ],
-   "aatrain_bets": [],
-   "day_bets": []
+   "aatrain_bets": [
+    "Hofstra -6.5 -111"
+   ],
+   "day_bets": [
+    "hofstra|hofstra|-6.5|spread"
+   ],
+   "updated": "2026-12-22T00:04:50Z"
   },
   {
    "slug": "2026-12-20-ncaab-preview",
