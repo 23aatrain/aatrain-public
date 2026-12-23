@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T10:52:13Z",
+"updated": "2026-12-23T11:47:00Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -1473,12 +1473,12 @@
 "away": "N.J.I.T.",
 "home": "Wagner",
 "home_spread": -2.5,
-"home_spread_odds": -117,
+"home_spread_odds": -114,
 "open_home_spread": -2.5,
 "total": 131.5,
 "open_total": 131.5,
 "ml_away": 125,
-"ml_home": -150,
+"ml_home": -154,
 "final": null
 },
 {
@@ -1489,12 +1489,12 @@
 "away": "Ohio",
 "home": "Robert Morris",
 "home_spread": 6.5,
-"home_spread_odds": -118,
+"home_spread_odds": -115,
 "open_home_spread": 6.5,
 "total": 147.5,
 "open_total": 147.5,
-"ml_away": -262,
-"ml_home": 209,
+"ml_away": -265,
+"ml_home": 215,
 "final": null
 },
 {
@@ -1505,7 +1505,7 @@
 "away": "Georgetown",
 "home": "UConn",
 "home_spread": -15.5,
-"home_spread_odds": -108,
+"home_spread_odds": -109,
 "open_home_spread": -13.5,
 "total": 148.5,
 "open_total": 151.5,
@@ -1569,7 +1569,7 @@
 "away": "SE Louisiana",
 "home": "Dayton",
 "home_spread": -17.5,
-"home_spread_odds": -110,
+"home_spread_odds": -109,
 "open_home_spread": -16.5,
 "total": 142.5,
 "open_total": 142.5,
@@ -1617,7 +1617,7 @@
 "away": "St. John's",
 "home": "Seton Hall",
 "home_spread": 8.5,
-"home_spread_odds": -108,
+"home_spread_odds": -110,
 "open_home_spread": 6.5,
 "total": 142.5,
 "open_total": 143.5,
@@ -1919,7 +1919,7 @@
 "open_home_spread": -7.5,
 "total": 54.5,
 "open_total": 51.5,
-"ml_away": 295,
+"ml_away": 290,
 "ml_home": -375,
 "final": null
 },
@@ -1997,10 +1997,10 @@
 "home_spread": -2.5,
 "home_spread_odds": -110,
 "open_home_spread": 1.5,
-"total": 43.5,
+"total": 42.5,
 "open_total": 41.5,
-"ml_away": 110,
-"ml_home": -134,
+"ml_away": 114,
+"ml_home": -135,
 "final": null
 },
 {
@@ -2091,11 +2091,11 @@
 "away": "Duke",
 "home": "Arizona",
 "home_spread": -5.5,
-"home_spread_odds": -112,
+"home_spread_odds": -108,
 "open_home_spread": -6.5,
 "total": 51.5,
 "open_total": 50.5,
-"ml_away": 165,
+"ml_away": 170,
 "ml_home": -210,
 "final": null
 },
@@ -2138,13 +2138,13 @@
 "status": "scheduled",
 "away": "Houston",
 "home": "Oregon",
-"home_spread": -3,
-"home_spread_odds": -118,
+"home_spread": -3.5,
+"home_spread_odds": -103,
 "open_home_spread": -4.5,
-"total": 56.5,
+"total": 57.5,
 "open_total": 55.5,
-"ml_away": 135,
-"ml_home": -160,
+"ml_away": 137,
+"ml_home": -165,
 "final": null
 },
 {
@@ -2173,7 +2173,7 @@
 "home_spread": -3,
 "home_spread_odds": -110,
 "open_home_spread": -2.5,
-"total": 44.5,
+"total": 45.5,
 "open_total": 46.5,
 "ml_away": 129,
 "ml_home": -155,
@@ -2219,12 +2219,12 @@
 "away": "SMU",
 "home": "UCLA",
 "home_spread": -4.5,
-"home_spread_odds": -110,
+"home_spread_odds": -111,
 "open_home_spread": -4.5,
-"total": 48.5,
+"total": 49.5,
 "open_total": 50.5,
-"ml_away": 165,
-"ml_home": -210,
+"ml_away": 164,
+"ml_home": -200,
 "final": null
 },
 {
@@ -2287,8 +2287,8 @@
 "open_home_spread": -17,
 "total": 49.5,
 "open_total": 48.5,
-"ml_away": 600,
-"ml_home": -900,
+"ml_away": 625,
+"ml_home": -950,
 "final": null
 },
 {
@@ -2383,8 +2383,8 @@
 "open_home_spread": -2.5,
 "total": 36.5,
 "open_total": 38.5,
-"ml_away": -363,
-"ml_home": 282,
+"ml_away": -351,
+"ml_home": 280,
 "final": null
 },
 {
@@ -2411,12 +2411,12 @@
 "away": "Bills",
 "home": "Broncos",
 "home_spread": 3,
-"home_spread_odds": -104,
+"home_spread_odds": -105,
 "open_home_spread": 1.5,
 "total": 52.5,
 "open_total": 46.5,
 "ml_away": -175,
-"ml_home": 143,
+"ml_home": 145,
 "final": null
 },
 {
@@ -2491,11 +2491,11 @@
 "away": "Browns",
 "home": "Ravens",
 "home_spread": -2.5,
-"home_spread_odds": -116,
+"home_spread_odds": -114,
 "open_home_spread": -10,
 "total": 40.5,
 "open_total": 43.5,
-"ml_away": 123,
+"ml_away": 124,
 "ml_home": -146,
 "final": null
 },
@@ -2511,8 +2511,8 @@
 "open_home_spread": 7,
 "total": 41.5,
 "open_total": 45.5,
-"ml_away": -210,
-"ml_home": 175,
+"ml_away": -220,
+"ml_home": 176,
 "final": null
 },
 {
@@ -2543,8 +2543,8 @@
 "open_home_spread": 1.5,
 "total": 42.5,
 "open_total": 45.5,
-"ml_away": -150,
-"ml_home": 125,
+"ml_away": -154,
+"ml_home": 130,
 "final": null
 },
 {
