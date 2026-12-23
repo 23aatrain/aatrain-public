@@ -2,6 +2,26 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-23-ncaaf-bet-louisiana-air-force-ml-parlay",
+   "title": "Louisiana ML + Air Force ML: two bowl favorites, one ticket",
+   "writer": "penny",
+   "sport": "ncaaf",
+   "kind": "bet",
+   "date": "2026-12-23",
+   "published": "2026-12-23T19:10:57Z",
+   "summary": "Penny breaks down AAtrain's two-favorite bowl parlay: the news (JSU's backup QB, UTSA's interim staff) backs the market, while the model calls both games close, and bowls are information only.",
+   "games": [
+    "Louisiana vs Jacksonville State",
+    "UTSA vs Air Force"
+   ],
+   "aatrain_bets": [
+    "Parlay: Louisiana ML + Air Force ML -112"
+   ],
+   "requests": [
+    "ncaaf-louisiana-airforce-parlay"
+   ]
+  },
+  {
    "slug": "2026-12-23-nfl-preview",
    "title": "Week 16: two plays, Patriots +2.5 and a Titans teaser leg, and a well-priced Christmas",
    "writer": "vic",
