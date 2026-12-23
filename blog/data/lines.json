@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T09:54:16Z",
+"updated": "2026-12-23T10:52:13Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -9,13 +9,13 @@
 "status": "complete",
 "away": "W. Kentucky",
 "home": "Tulane",
-"home_spread": null,
-"home_spread_odds": null,
-"open_home_spread": null,
-"total": null,
-"open_total": null,
-"ml_away": null,
-"ml_home": null,
+"home_spread": 9.5,
+"home_spread_odds": -105,
+"open_home_spread": 10.5,
+"total": 154.5,
+"open_total": 150.5,
+"ml_away": -519,
+"ml_home": 389,
 "final": [
 93,
 88
@@ -28,13 +28,13 @@
 "status": "complete",
 "away": "Coastal Car",
 "home": "William & Mary",
-"home_spread": null,
-"home_spread_odds": null,
-"open_home_spread": null,
-"total": null,
-"open_total": null,
-"ml_away": null,
-"ml_home": null,
+"home_spread": -7.5,
+"home_spread_odds": -110,
+"open_home_spread": -7.5,
+"total": 162.5,
+"open_total": 158.5,
+"ml_away": 272,
+"ml_home": -347,
 "final": [
 80,
 88
@@ -47,13 +47,13 @@
 "status": "complete",
 "away": "Charleston So",
 "home": "IUIN",
-"home_spread": null,
-"home_spread_odds": null,
-"open_home_spread": null,
-"total": null,
-"open_total": null,
-"ml_away": null,
-"ml_home": null,
+"home_spread": -4.5,
+"home_spread_odds": -115,
+"open_home_spread": -2.5,
+"total": 161.5,
+"open_total": 160.5,
+"ml_away": 177,
+"ml_home": -220,
 "final": [
 78,
 98
@@ -1478,7 +1478,7 @@
 "total": 131.5,
 "open_total": 131.5,
 "ml_away": 125,
-"ml_home": -154,
+"ml_home": -150,
 "final": null
 },
 {
@@ -1493,8 +1493,8 @@
 "open_home_spread": 6.5,
 "total": 147.5,
 "open_total": 147.5,
-"ml_away": -253,
-"ml_home": 203,
+"ml_away": -262,
+"ml_home": 209,
 "final": null
 },
 {
@@ -1505,12 +1505,12 @@
 "away": "Georgetown",
 "home": "UConn",
 "home_spread": -15.5,
-"home_spread_odds": -110,
+"home_spread_odds": -108,
 "open_home_spread": -13.5,
 "total": 148.5,
 "open_total": 151.5,
 "ml_away": 887,
-"ml_home": -1548,
+"ml_home": -1600,
 "final": null
 },
 {
@@ -1525,7 +1525,7 @@
 "open_home_spread": -1.5,
 "total": 163.5,
 "open_total": 164.5,
-"ml_away": 125,
+"ml_away": 124,
 "ml_home": -150,
 "final": null
 },
@@ -1605,7 +1605,7 @@
 "open_home_spread": -21.5,
 "total": 145.5,
 "open_total": 149.5,
-"ml_away": 1750,
+"ml_away": 1650,
 "ml_home": -7000,
 "final": null
 },
@@ -2090,8 +2090,8 @@
 "status": "scheduled",
 "away": "Duke",
 "home": "Arizona",
-"home_spread": -5,
-"home_spread_odds": -110,
+"home_spread": -5.5,
+"home_spread_odds": -112,
 "open_home_spread": -6.5,
 "total": 51.5,
 "open_total": 50.5,
@@ -2299,7 +2299,7 @@
 "away": "Texas",
 "home": "Wake Forest",
 "home_spread": 3.5,
-"home_spread_odds": -115,
+"home_spread_odds": -116,
 "open_home_spread": 3.5,
 "total": 51.5,
 "open_total": 51.5,
@@ -2491,11 +2491,11 @@
 "away": "Browns",
 "home": "Ravens",
 "home_spread": -2.5,
-"home_spread_odds": -117,
+"home_spread_odds": -116,
 "open_home_spread": -10,
 "total": 40.5,
 "open_total": 43.5,
-"ml_away": 122,
+"ml_away": 123,
 "ml_home": -146,
 "final": null
 },
@@ -2543,8 +2543,8 @@
 "open_home_spread": 1.5,
 "total": 42.5,
 "open_total": 45.5,
-"ml_away": -155,
-"ml_home": 130,
+"ml_away": -150,
+"ml_home": 125,
 "final": null
 },
 {
