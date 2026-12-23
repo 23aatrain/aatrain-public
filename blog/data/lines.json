@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T07:06:13Z",
+"updated": "2026-12-23T08:16:08Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -1459,7 +1459,7 @@
 "total": 137.5,
 "open_total": 165.5,
 "ml_away": 2000,
-"ml_home": -13344,
+"ml_home": -6600,
 "final": [
 67,
 79
@@ -1488,12 +1488,12 @@
 "status": "scheduled",
 "away": "Ohio",
 "home": "Robert Morris",
-"home_spread": 5.5,
-"home_spread_odds": -106,
+"home_spread": 6.5,
+"home_spread_odds": -118,
 "open_home_spread": 6.5,
 "total": 147.5,
 "open_total": 147.5,
-"ml_away": -255,
+"ml_away": -253,
 "ml_home": 203,
 "final": null
 },
@@ -1601,7 +1601,7 @@
 "away": "Idaho",
 "home": "Arizona St",
 "home_spread": -21.5,
-"home_spread_odds": -111,
+"home_spread_odds": -110,
 "open_home_spread": -21.5,
 "total": 145.5,
 "open_total": 149.5,
@@ -1617,7 +1617,7 @@
 "away": "St. John's",
 "home": "Seton Hall",
 "home_spread": 8.5,
-"home_spread_odds": -110,
+"home_spread_odds": -108,
 "open_home_spread": 6.5,
 "total": 142.5,
 "open_total": 143.5,
@@ -1898,13 +1898,13 @@
 "status": "scheduled",
 "away": "Louisiana",
 "home": "Jax State",
-"home_spread": 3,
-"home_spread_odds": -109,
+"home_spread": 3.5,
+"home_spread_odds": -115,
 "open_home_spread": 1.5,
 "total": 48.5,
 "open_total": 54.5,
 "ml_away": -165,
-"ml_home": 136,
+"ml_home": 138,
 "final": null
 },
 {
@@ -2075,7 +2075,7 @@
 "away": "Army",
 "home": "VA Tech",
 "home_spread": -2.5,
-"home_spread_odds": -113,
+"home_spread_odds": -111,
 "open_home_spread": -2.5,
 "total": 49.5,
 "open_total": 50.5,
