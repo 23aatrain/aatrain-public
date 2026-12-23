@@ -2,6 +2,30 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-23-ncaab-recap",
+   "title": "Tuesday graded: AAtrain's five totals go 3-2, +0.80u",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "recap",
+   "date": "2026-12-23",
+   "published": "2026-12-23T17:30:22Z",
+   "summary": "AAtrain's Tuesday CBB totals went 3-2 for +0.80u (Fairfield/UNH Over, Ole Miss Under and Furman/ETSU Over won; Buffalo/URI Over lost in overtime and Morgan State/VCU Under lost), taking the card to 24-21, +1.26u.",
+   "games": [
+    "Fairfield @ New Hampshire",
+    "Southern Miss vs Ole Miss",
+    "Buffalo @ Rhode Island",
+    "Morgan State @ VCU",
+    "Furman @ East Tennessee State"
+   ],
+   "aatrain_bets": [
+    "Fairfield/New Hampshire Over 135.5 -105",
+    "Southern Miss/Ole Miss Under 149.5 -110",
+    "Buffalo/Rhode Island Over 142.5 -115",
+    "Morgan State/VCU Under 153.5 -105",
+    "Furman/ETSU Over 145.5 -110"
+   ]
+  },
+  {
    "slug": "2026-12-23-ncaab-preview",
    "title": "Wednesday hoops: AAtrain's Wagner -2.5 leads a nine-game holiday board",
    "writer": "tess",
