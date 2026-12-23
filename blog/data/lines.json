@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T08:16:08Z",
+"updated": "2026-12-23T09:54:16Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -1505,7 +1505,7 @@
 "away": "Georgetown",
 "home": "UConn",
 "home_spread": -15.5,
-"home_spread_odds": -103,
+"home_spread_odds": -110,
 "open_home_spread": -13.5,
 "total": 148.5,
 "open_total": 151.5,
@@ -1525,7 +1525,7 @@
 "open_home_spread": -1.5,
 "total": 163.5,
 "open_total": 164.5,
-"ml_away": 124,
+"ml_away": 125,
 "ml_home": -150,
 "final": null
 },
@@ -1557,7 +1557,7 @@
 "open_home_spread": 6.5,
 "total": 146.5,
 "open_total": 143.5,
-"ml_away": -345,
+"ml_away": -350,
 "ml_home": 275,
 "final": null
 },
@@ -1915,11 +1915,11 @@
 "away": "UTSA",
 "home": "Air Force",
 "home_spread": -10,
-"home_spread_odds": -110,
+"home_spread_odds": -108,
 "open_home_spread": -7.5,
 "total": 54.5,
 "open_total": 51.5,
-"ml_away": 285,
+"ml_away": 295,
 "ml_home": -375,
 "final": null
 },
@@ -1949,7 +1949,7 @@
 "home_spread": 3.5,
 "home_spread_odds": -114,
 "open_home_spread": 3.5,
-"total": 44.5,
+"total": 43.5,
 "open_total": 40.5,
 "ml_away": -169,
 "ml_home": 140,
@@ -2383,8 +2383,8 @@
 "open_home_spread": -2.5,
 "total": 36.5,
 "open_total": 38.5,
-"ml_away": -364,
-"ml_home": 290,
+"ml_away": -363,
+"ml_home": 282,
 "final": null
 },
 {
@@ -2411,12 +2411,12 @@
 "away": "Bills",
 "home": "Broncos",
 "home_spread": 3,
-"home_spread_odds": -108,
+"home_spread_odds": -104,
 "open_home_spread": 1.5,
 "total": 52.5,
 "open_total": 46.5,
-"ml_away": -180,
-"ml_home": 150,
+"ml_away": -175,
+"ml_home": 143,
 "final": null
 },
 {
@@ -2491,7 +2491,7 @@
 "away": "Browns",
 "home": "Ravens",
 "home_spread": -2.5,
-"home_spread_odds": -118,
+"home_spread_odds": -117,
 "open_home_spread": -10,
 "total": 40.5,
 "open_total": 43.5,
@@ -2511,8 +2511,8 @@
 "open_home_spread": 7,
 "total": 41.5,
 "open_total": 45.5,
-"ml_away": -220,
-"ml_home": 176,
+"ml_away": -210,
+"ml_home": 175,
 "final": null
 },
 {
