@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T11:47:00Z",
+"updated": "2026-12-23T12:59:36Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -1473,9 +1473,9 @@
 "away": "N.J.I.T.",
 "home": "Wagner",
 "home_spread": -2.5,
-"home_spread_odds": -114,
+"home_spread_odds": -116,
 "open_home_spread": -2.5,
-"total": 131.5,
+"total": 131,
 "open_total": 131.5,
 "ml_away": 125,
 "ml_home": -154,
@@ -1489,12 +1489,12 @@
 "away": "Ohio",
 "home": "Robert Morris",
 "home_spread": 6.5,
-"home_spread_odds": -115,
+"home_spread_odds": -118,
 "open_home_spread": 6.5,
 "total": 147.5,
 "open_total": 147.5,
-"ml_away": -265,
-"ml_home": 215,
+"ml_away": -270,
+"ml_home": 217,
 "final": null
 },
 {
@@ -1541,8 +1541,8 @@
 "open_home_spread": -2.5,
 "total": 167.5,
 "open_total": 168.5,
-"ml_away": 115,
-"ml_home": -139,
+"ml_away": 118,
+"ml_home": -142,
 "final": null
 },
 {
@@ -1617,12 +1617,12 @@
 "away": "St. John's",
 "home": "Seton Hall",
 "home_spread": 8.5,
-"home_spread_odds": -110,
+"home_spread_odds": -111,
 "open_home_spread": 6.5,
 "total": 142.5,
 "open_total": 143.5,
-"ml_away": -350,
-"ml_home": 280,
+"ml_away": -375,
+"ml_home": 300,
 "final": null
 },
 {
@@ -1903,8 +1903,8 @@
 "open_home_spread": 1.5,
 "total": 48.5,
 "open_total": 54.5,
-"ml_away": -165,
-"ml_home": 138,
+"ml_away": -166,
+"ml_home": 140,
 "final": null
 },
 {
@@ -1915,12 +1915,12 @@
 "away": "UTSA",
 "home": "Air Force",
 "home_spread": -10,
-"home_spread_odds": -108,
+"home_spread_odds": -105,
 "open_home_spread": -7.5,
 "total": 54.5,
 "open_total": 51.5,
-"ml_away": 290,
-"ml_home": -375,
+"ml_away": 285,
+"ml_home": -360,
 "final": null
 },
 {
@@ -1935,8 +1935,8 @@
 "open_home_spread": -1.5,
 "total": 64.5,
 "open_total": 60.5,
-"ml_away": 100,
-"ml_home": -120,
+"ml_away": -102,
+"ml_home": -118,
 "final": null
 },
 {
@@ -1949,7 +1949,7 @@
 "home_spread": 3.5,
 "home_spread_odds": -114,
 "open_home_spread": 3.5,
-"total": 43.5,
+"total": 44.5,
 "open_total": 40.5,
 "ml_away": -169,
 "ml_home": 140,
@@ -2080,7 +2080,7 @@
 "total": 49.5,
 "open_total": 50.5,
 "ml_away": 110,
-"ml_home": -130,
+"ml_home": -131,
 "final": null
 },
 {
@@ -2303,7 +2303,7 @@
 "open_home_spread": 3.5,
 "total": 51.5,
 "open_total": 51.5,
-"ml_away": -174,
+"ml_away": -172,
 "ml_home": 140,
 "final": null
 },
@@ -2400,7 +2400,7 @@
 "total": 48.5,
 "open_total": 47.5,
 "ml_away": 150,
-"ml_home": -180,
+"ml_home": -184,
 "final": null
 },
 {
@@ -2495,7 +2495,7 @@
 "open_home_spread": -10,
 "total": 40.5,
 "open_total": 43.5,
-"ml_away": 124,
+"ml_away": 123,
 "ml_home": -146,
 "final": null
 },
@@ -2591,8 +2591,8 @@
 "open_home_spread": -3,
 "total": 47.5,
 "open_total": 46.5,
-"ml_away": -181,
-"ml_home": 150,
+"ml_away": -182,
+"ml_home": 152,
 "final": null
 },
 {
