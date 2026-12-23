@@ -73,13 +73,13 @@
   },
   {
    "slug": "2026-12-22-ncaab-preview",
-   "title": "Tuesday hoops: AAtrain's four totals, from a Fairfield Over to a VCU Under, plus two rule fits",
+   "title": "Tuesday hoops: AAtrain's five totals, from a Fairfield Over to a Furman/ETSU Over, plus two rule fits",
    "writer": "tess",
    "sport": "ncaab",
    "kind": "preview",
    "date": "2026-12-22",
    "published": "2026-12-22T17:34:16Z",
-   "summary": "AAtrain has four CBB totals Tuesday (Fairfield/UNH Over, Southern Miss/Ole Miss Under, Buffalo/URI Over, Morgan State/VCU Under), each 3-3.6 points off the opener; Indiana State/Kansas Under and Oklahoma/SMU Over fit the rule as model leans.",
+   "summary": "AAtrain has five CBB totals Tuesday (Fairfield/UNH Over, Southern Miss/Ole Miss Under, Buffalo/URI Over, Morgan State/VCU Under, Furman/ETSU Over), each 2.5-3.6 points off the opener in the model; Indiana State/Kansas Under and Oklahoma/SMU Over fit the rule as model leans.",
    "games": [
     "Fairfield @ New Hampshire",
     "Southern Miss vs Ole Miss",
@@ -160,14 +160,17 @@
     "Fairfield/New Hampshire Over 135.5 -105",
     "Southern Miss/Ole Miss Under 149.5 -110",
     "Buffalo/Rhode Island Over 142.5 -115",
-    "Morgan State/VCU Under 153.5 -105"
+    "Morgan State/VCU Under 153.5 -105",
+    "Furman/ETSU Over 145.5 -110"
    ],
    "day_bets": [
     "buffalo at rhode island|over|142.5|total",
     "fairfield at new hampshire|over|135.5|total",
+    "furman at etsu|over|145.5|total",
     "morgan state at vcu|under|153.5|total",
     "southern miss vs ole miss|under|149.5|total"
-   ]
+   ],
+   "updated": "2026-12-23T00:05:44Z"
   },
   {
    "slug": "2026-12-21-ncaab-recap",

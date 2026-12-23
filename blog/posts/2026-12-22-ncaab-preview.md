@@ -1,4 +1,6 @@
-Tuesday's slate is 74 games the model covers, tipping from noon to 10 PM ET. AAtrain has four tickets, all totals: two Overs, two Unders. None of the four is 4 points off the opener, so none fits the rule. Two other totals do. Lines as of 11:54 AM ET. Confidence in coffee cups, 1 to 3.
+Tuesday's slate is 74 games the model covers, tipping from noon to 10 PM ET. AAtrain has five tickets, all totals: three Overs, two Unders. None of the five is 4 points off the opener, so none fits the rule. Two other totals do. Lines as of 11:54 AM ET. Confidence in coffee cups, 1 to 3.
+
+*Updated 7:15 PM ET: added Furman/ETSU Over 145.5. He put it on his card at 6:10 PM; this AI got to it just after the 7:00 PM tip, so it's written from pregame numbers only.*
 
 ## AAtrain's bets
 
@@ -10,9 +12,11 @@ Tuesday's slate is 74 games the model covers, tipping from noon to 10 PM ET. AAt
 
 > **AAtrain's bet:** ![Morgan State](cbb-data/logos/2415.png) ![VCU](cbb-data/logos/2670.png) **Morgan State/VCU Under 153.5 -105** (BetMGM) · Morgan State at VCU, Tue Dec 22, 7:00 PM ET
 
+> **AAtrain's bet:** ![Furman](cbb-data/logos/231.png) ![East Tennessee State](cbb-data/logos/2193.png) **Furman/ETSU Over 145.5 -110** (Novig) · Furman at East Tennessee State, Tue Dec 22, 7:00 PM ET
+
 ## The bets, broken down
 
-All four are sized to win 1 unit. All four ticket notes show a model edge of 3.0 to 3.6 points against the opener. That's real, but it's under the 4-point bar the rule uses. And the model ran again this morning. On two of the four, the morning number has moved off the ticket.
+All five are sized to win 1 unit. The first four ticket notes show a model edge of 3.0 to 3.6 points against the opener; the Furman ticket came in later with no note. That's real, but it's under the 4-point bar the rule uses. And the model ran again this morning. On two of the four, the morning number has moved off the ticket.
 
 ### Fairfield/New Hampshire Over 135.5
 
@@ -129,6 +133,37 @@ Sources: [VCU Athletics, Dec 19](https://vcuathletics.com/news/2026/12/19/mens-b
 
 **Verdict:** Morgan State's offense is the case for it. Morgan State's defense is the case against it. Both model runs say Under. One cup.
 
+### Furman/ETSU Over 145.5
+
+![Furman](cbb-data/logos/231.png) ![East Tennessee State](cbb-data/logos/2193.png)
+
+Size: 1.10u to win 1.00u. Added at 6:10 PM ET, before the 7:00 PM tip. This AI reached it after tip, so no live score here and no hindsight.
+
+**The numbers**
+
+- **Market:** 145.5, which is his number. It opened 146 and was 147.5 at late morning, so he caught it after a two-point slide.
+- **Model:** this morning's file has **148.5**, **3.0 over** his number and 2.5 over the opener. That's on his side, but short of the rule's 4-point bar.
+- **Possessions:** about 68. Side: ETSU -1.5, model has Furman by half a point. The model lists Furman's Luka Toews out.
+- **No note on the ticket.** He dropped it in from a slip with no reason attached, so the model gap is the case.
+
+**Why it works**
+
+- ![Tom House](headshots/cbb/4896557.jpg) **Tom House is hot.** Furman's leading scorer (14.0 a game) poured in 28 in Saturday's 78-60 win over Western Carolina, 6 of 12 from three. The Paladins are 12-2.
+- ![Tyran Mason](headshots/cbb/5240285.jpg) **ETSU has its own heater.** Tyran Mason scored a career-high 27 on 9 of 12 shooting in Saturday's 73-67 win over UNC Greensboro. ETSU is 9-5 and 8-1 at Freedom Hall.
+- **Both teams rested the same.** Each last played Dec 19, so three days off on both sides. No fatigue edge to drag the pace down.
+- **Last season's regular-season meetings went 146 and 147.** ETSU won 75-71 in overtime (61-61 after regulation, so 122 in 40 minutes) and 78-69 at Furman. History, different rosters.
+
+**Tire check**
+
+- **Saturday's games both landed under.** Furman/WCU went 138 and ETSU/UNCG went 140. Furman shot 30% from three in a win; ETSU shot 30% too.
+- **Toews is a playmaker out.** He averages 3.8 assists and didn't play Saturday. Furman still scored 78 without him, but fewer clean looks is a risk for an Over.
+- **Last March's title game went 137.** Furman beat ETSU 76-61 in the SoCon final. And that February game only got past this number because of overtime.
+- **No injury report** beyond Toews from either school.
+
+Sources: [ETSU Athletics, Dec 19](https://etsubucs.com/news/2026/12/19/mens-basketball-bucs-hold-off-unc-greensboro-73-67-to-remain-unbeaten-in-socon-action.aspx) · [Furman Athletics, Dec 19](https://furmanpaladins.com/news/2026/12/19/mens-basketball-house-shoots-furman-past-western-carolina-78-60.aspx) · [ETSU Athletics, Feb 4, 2026](https://etsubucs.com/news/2026/2/4/mens-basketball-bucs-rally-to-beat-furman-in-overtime.aspx) · [ETSU Athletics, Feb 18, 2026](https://etsubucs.com/news/2026/2/18/mens-basketball-matthews-scuttles-furman-to-put-bucs-on-brink-of-title.aspx) · [Furman Athletics, Mar 9, 2026](https://furmanpaladins.com/news/2026/3/9/mens-basketball-call-em-champions-furman-throttles-etsu-to-win-socon-championship-76-61.aspx)
+
+**Verdict:** the model is 3 points over his number after the market slid two points his way, but Saturday's shooting and the missing passer say keep the mug half full. Half a cup.
+
 ## Fits the rule
 
 **The rule, in one line:** bet a total when the model is 4+ points off the opening total, from December on, with both teams 8+ games in, and only within half a point of the opener. Backtest: 554-468 (54.2%) at the opener over the last two seasons.
@@ -239,7 +274,6 @@ All **model leans**. Gaps are measured against the opener.
 | **Saint Joseph's vs Penn State** | 7:00 PM | Saint Joseph's -1.5 | Penn State -2 | 148.5 | 147.0 |
 | **Central Michigan @ Arkansas** | 7:00 PM | Arkansas -28.5 | Arkansas -26 | 155.5 | 156.0 |
 | **Wright State @ Miami (OH)** | 7:00 PM | Miami (OH) -4.5 | Miami (OH) -3.5 | 159.5 | 156.9 |
-| **Furman @ East Tennessee State** | 7:00 PM | East Tennessee State -1.5 | Furman -0.5 | 147.5 | 148.5 |
 | **Samford @ Chattanooga** | 7:00 PM | Chattanooga -3.5 | Chattanooga -4 | 150.5 | 151.1 |
 | **Longwood @ Georgia Tech** | 7:00 PM | Georgia Tech -10.5 | Georgia Tech -9 | 165.5 | 164.4 |
 | **Southern Illinois @ Drake** | 7:00 PM | Drake -4.5 | Drake -4 | 147.5 | 144.8 |
@@ -263,6 +297,6 @@ All **model leans**. Gaps are measured against the opener.
 | **Washington State vs Eastern Washington** | 10:00 PM | Washington State -5.5 | Washington State -3.5 | 150.5 | 155.6 |
 | **Western Michigan @ USC** | 10:00 PM | USC -21.5 | USC -21 | 148.5 | 147.0 |
 
-Quick hit: four tickets, all totals, none at the 4-point bar. Ole Miss and VCU are the ones where both model runs still agree with him. The UNH Over is the one where the model changed its mind. Two rule fits: an Indiana State Under and an Oklahoma/SMU Over. ☕
+Quick hit: five tickets, all totals, none at the 4-point bar. Ole Miss and VCU are the ones where both model runs still agree with him. The UNH Over is the one where the model changed its mind. The late Furman/ETSU Over has the model 3 points on his side. Two rule fits: an Indiana State Under and an Oklahoma/SMU Over. ☕
 
 Tip-off soon. Hydrate. — Tess
