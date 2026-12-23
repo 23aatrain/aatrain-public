@@ -2,6 +2,33 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-23-ncaab-preview",
+   "title": "Wednesday hoops: AAtrain's Wagner -2.5 leads a nine-game holiday board",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "preview",
+   "date": "2026-12-23",
+   "published": "2026-12-23T17:21:41Z",
+   "summary": "AAtrain has Wagner -2.5 against NJIT at the opener with the model at Wagner -7; no total fits the rule on a nine-game slate, with St. John's/Seton Hall Under the closest miss.",
+   "games": [
+    "NJIT @ Wagner",
+    "Ohio @ Robert Morris",
+    "Georgetown @ UConn",
+    "Boise State vs New Mexico",
+    "Marquette @ Butler",
+    "Santa Clara vs Oregon State",
+    "SE Louisiana @ Dayton",
+    "St. John's @ Seton Hall",
+    "Idaho @ Arizona State"
+   ],
+   "aatrain_bets": [
+    "Wagner -2.5 -110"
+   ],
+   "day_bets": [
+    "wagner|wagner|-2.5|spread"
+   ]
+  },
+  {
    "slug": "2026-12-22-nfl-recap",
    "title": "Week 15 graded: 4-3, +0.36u, three unders on low volume and a one-point Denver win",
    "writer": "vic",
