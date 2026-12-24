@@ -2,6 +2,19 @@
   "note": "Drafts for the AAtrain Sports X account, newest first. Written by scheduled Claude runs; see x/README.md. Nothing here is posted until Aidan presses Post on the review page linked in Discord.",
   "drafts": [
     {
+      "id": "2026-12-24-am",
+      "kind": "recap",
+      "title": "Morning recap: season records + bowl parlay blog",
+      "created": "2026-12-24T13:49:35Z",
+      "posts": [
+        "Christmas Eve check-in ☕ AAtrain's season so far:\n\n🏀 CBB: 24-21, +1.26u\n🏈 NFL: 25-26, -1.01u\n🏈 CFB: 65-65, -11.18u\n\nYesterday's Wagner -2.5 and the Louisiana + Air Force ML parlay aren't graded yet, so they're not in here.\n\n#CBB #CFB #GamblingX",
+        "On the blog: Penny breaks down AAtrain's two-favorite bowl parlay, Louisiana ML + Air Force ML (-112). The news backs the market with JSU's backup QB and UTSA's interim staff, but the model calls both games close to coin flips.\n\nFull breakdown on the blog, link in bio."
+      ],
+      "bets": [
+        "Parlay: Louisiana ML + Air Force ML -112"
+      ]
+    },
+    {
       "id": "2026-12-23-am",
       "kind": "recap",
       "title": "Morning recap: season records + NFL Week 15 blog",
