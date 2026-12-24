@@ -1,0 +1,228 @@
+{
+"updated": "2026-12-23T23:53:22.308025+00:00",
+"edge": 1.0,
+"season_check": {
+"games": 822,
+"through": "2026-12-22",
+"at_open": {
+"w": 72,
+"l": 66,
+"p": 0,
+"pct": 52.2
+},
+"vs_close": {
+"w": 62,
+"l": 76,
+"p": 0,
+"pct": 44.9
+},
+"clv_avg": 1.21,
+"clv_beat": 97,
+"clv_against": 18,
+"n": 138,
+"split": {
+"agree": {
+"at_open": {
+"w": 52,
+"l": 43,
+"p": 0,
+"pct": 54.7
+},
+"vs_close": {
+"w": 43,
+"l": 52,
+"p": 0,
+"pct": 45.3
+},
+"clv_avg": 1.61,
+"clv_beat": 75,
+"clv_against": 6,
+"n": 95
+},
+"disagree": {
+"at_open": {
+"w": 18,
+"l": 22,
+"p": 0,
+"pct": 45.0
+},
+"vs_close": {
+"w": 17,
+"l": 23,
+"p": 0,
+"pct": 42.5
+},
+"clv_avg": 0.39,
+"clv_beat": 21,
+"clv_against": 11,
+"n": 40
+},
+"agree2": {
+"at_open": {
+"w": 26,
+"l": 17,
+"p": 0,
+"pct": 60.5
+},
+"vs_close": {
+"w": 18,
+"l": 25,
+"p": 0,
+"pct": 41.9
+},
+"clv_avg": 1.9,
+"clv_beat": 36,
+"clv_against": 0,
+"n": 43
+},
+"agree4": {
+"at_open": {
+"w": 12,
+"l": 5,
+"p": 0,
+"pct": 70.6
+},
+"vs_close": {
+"w": 8,
+"l": 9,
+"p": 0,
+"pct": 47.1
+},
+"clv_avg": 2.21,
+"clv_beat": 15,
+"clv_against": 0,
+"n": 17
+},
+"disagree2": {
+"at_open": {
+"w": 5,
+"l": 8,
+"p": 0,
+"pct": 38.5
+},
+"vs_close": {
+"w": 4,
+"l": 9,
+"p": 0,
+"pct": 30.8
+},
+"clv_avg": -0.19,
+"clv_beat": 6,
+"clv_against": 5,
+"n": 13
+},
+"cur4": {
+"at_open": {
+"w": 19,
+"l": 20,
+"p": 0,
+"pct": 48.7
+},
+"vs_close": {
+"w": 17,
+"l": 21,
+"p": 1,
+"pct": 44.7
+},
+"clv_avg": 0.58,
+"clv_beat": 16,
+"clv_against": 7,
+"n": 39
+}
+}
+},
+"games": [
+{
+"date": "2026-12-23",
+"start": "2026-12-24T00:00Z",
+"home": "Marshall",
+"away": "WVU Tech",
+"neutral": false,
+"ok": false,
+"v2": {
+"p_mkt": 12.3093,
+"p_pts": 24.9529,
+"p_luck": 22.3969,
+"p_fast": 21.4967,
+"site": 1.0,
+"ats3": 2.5,
+"ats10": 2.5714,
+"last": 1.1014,
+"lk": 4.9335,
+"rest": -6.0,
+"g7": 2.0,
+"away_run": 0.0,
+"gp": 1.0
+}
+},
+{
+"date": "2026-12-23",
+"start": "2026-12-24T00:00Z",
+"home": "Dayton",
+"away": "SE Louisiana",
+"neutral": false,
+"ok": true,
+"v2": {
+"p_mkt": 17.1789,
+"p_pts": 12.0592,
+"p_luck": 10.5719,
+"p_fast": 12.6229,
+"site": 1.0,
+"ats3": 2.6667,
+"ats10": -0.5714,
+"last": 2.2159,
+"lk": -1.2488,
+"rest": 2.0,
+"g7": -1.0,
+"away_run": -3.0,
+"gp": 13.0
+}
+},
+{
+"date": "2026-12-23",
+"start": "2026-12-24T01:00Z",
+"home": "Seton Hall",
+"away": "St. John's",
+"neutral": false,
+"ok": true,
+"v2": {
+"p_mkt": -7.6894,
+"p_pts": -0.5115,
+"p_luck": -3.48,
+"p_fast": 3.9139,
+"site": 1.0,
+"ats3": 8.1667,
+"ats10": 2.6786,
+"last": 0.5922,
+"lk": 11.823,
+"rest": 0.0,
+"g7": 0.0,
+"away_run": 1.0,
+"gp": 13.0
+}
+},
+{
+"date": "2026-12-23",
+"start": "2026-12-24T01:00Z",
+"home": "Arizona State",
+"away": "Idaho",
+"neutral": false,
+"ok": true,
+"v2": {
+"p_mkt": 19.0191,
+"p_pts": 13.1805,
+"p_luck": 11.6401,
+"p_fast": 10.1316,
+"site": 1.0,
+"ats3": -6.6667,
+"ats10": -3.011,
+"last": -1.2135,
+"lk": -0.6885,
+"rest": -2.0,
+"g7": 0.0,
+"away_run": 0.0,
+"gp": 12.0
+}
+}
+]
+}
