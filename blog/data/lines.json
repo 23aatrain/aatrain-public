@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T22:47:45Z",
+"updated": "2026-12-24T23:42:39Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -538,17 +538,20 @@
 "id": 310350,
 "league": "ncaaf",
 "start": "2026-12-24T19:30:00.000Z",
-"status": "inprogress",
+"status": "complete",
 "away": "Wyoming",
 "home": "Tulane",
 "home_spread": 1.5,
 "home_spread_odds": -108,
 "open_home_spread": 3.5,
-"total": 60.5,
+"total": 45.5,
 "open_total": 44.5,
-"ml_away": -8200,
-"ml_home": 1700,
-"final": null
+"ml_away": -122,
+"ml_home": 102,
+"final": [
+34,
+26
+]
 },
 {
 "id": 310334,
@@ -557,13 +560,13 @@
 "status": "scheduled",
 "away": "San Diego St",
 "home": "UNLV",
-"home_spread": -6.5,
-"home_spread_odds": -108,
+"home_spread": -7,
+"home_spread_odds": -110,
 "open_home_spread": -2.5,
 "total": 50.5,
 "open_total": 52.5,
-"ml_away": 190,
-"ml_home": -235,
+"ml_away": 220,
+"ml_home": -270,
 "final": null
 },
 {
@@ -574,7 +577,7 @@
 "away": "Virginia",
 "home": "Northwestern",
 "home_spread": -2.5,
-"home_spread_odds": -112,
+"home_spread_odds": -110,
 "open_home_spread": 1.5,
 "total": 42.5,
 "open_total": 41.5,
@@ -606,12 +609,12 @@
 "away": "Illinois",
 "home": "UNC",
 "home_spread": -6.5,
-"home_spread_odds": -117,
+"home_spread_odds": -118,
 "open_home_spread": -2.5,
 "total": 47.5,
 "open_total": 49.5,
 "ml_away": 210,
-"ml_home": -250,
+"ml_home": -265,
 "final": null
 },
 {
@@ -626,8 +629,8 @@
 "open_home_spread": 2.5,
 "total": 45.5,
 "open_total": 50.5,
-"ml_away": -167,
-"ml_home": 140,
+"ml_away": -175,
+"ml_home": 144,
 "final": null
 },
 {
@@ -653,8 +656,8 @@
 "status": "scheduled",
 "away": "Army",
 "home": "VA Tech",
-"home_spread": -1.5,
-"home_spread_odds": -111,
+"home_spread": -2,
+"home_spread_odds": -110,
 "open_home_spread": -2.5,
 "total": 48.5,
 "open_total": 50.5,
@@ -958,12 +961,12 @@
 "away": "Texans",
 "home": "Eagles",
 "home_spread": 6.5,
-"home_spread_odds": -110,
+"home_spread_odds": -108,
 "open_home_spread": -2.5,
 "total": 35.5,
 "open_total": 38.5,
 "ml_away": -303,
-"ml_home": 243,
+"ml_home": 240,
 "final": null
 },
 {
@@ -979,7 +982,7 @@
 "total": 48.5,
 "open_total": 47.5,
 "ml_away": 150,
-"ml_home": -180,
+"ml_home": -179,
 "final": null
 },
 {
@@ -1042,7 +1045,7 @@
 "open_home_spread": -2.5,
 "total": 42.5,
 "open_total": 46.5,
-"ml_away": 260,
+"ml_away": 265,
 "ml_home": -330,
 "final": null
 },
@@ -1102,7 +1105,7 @@
 "away": "Cardinals",
 "home": "Saints",
 "home_spread": -6.5,
-"home_spread_odds": -105,
+"home_spread_odds": -107,
 "open_home_spread": -5.5,
 "total": 44.5,
 "open_total": 44.5,
