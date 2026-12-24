@@ -66,7 +66,7 @@ EDITS['cbb-grades.html'] += [
     ("<h2>Future edges</h2>", "<h2>AAtrain’s model picks (paper test)</h2>"),
     ("<b>It's still being proven:</b>", "<b>These are a paper test, not AAtrain's bets.</b> The rule is still being proven:"),
     ("Bets already on your card stay listed until tip.", "Bets on AAtrain's card stay listed until tip."),
-    (", and new picks are sent to Discord. Lines are", ", at the sportsbooks you picked in the Line Shop. Lines are"),
+    (" while this page is open, and new picks are sent to Discord.</p>", " while this page is open, at the sportsbooks you picked in the Line Shop.</p>"),
     ("a Future edges pick needs", "an AAtrain’s model pick needs"),
     ("connect this device in the Line Shop to add</span>", "–</span>"),
 ]
