@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T09:55:11Z",
+"updated": "2026-12-24T10:55:52Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -542,12 +542,12 @@
 "away": "Wyoming",
 "home": "Tulane",
 "home_spread": 1.5,
-"home_spread_odds": -110,
+"home_spread_odds": -114,
 "open_home_spread": 3.5,
 "total": 45.5,
 "open_total": 44.5,
-"ml_away": -120,
-"ml_home": -102,
+"ml_away": -118,
+"ml_home": -105,
 "final": null
 },
 {
@@ -962,8 +962,8 @@
 "open_home_spread": -2.5,
 "total": 35.5,
 "open_total": 38.5,
-"ml_away": -345,
-"ml_home": 272,
+"ml_away": -350,
+"ml_home": 275,
 "final": null
 },
 {
@@ -990,7 +990,7 @@
 "away": "Bills",
 "home": "Broncos",
 "home_spread": 3,
-"home_spread_odds": -106,
+"home_spread_odds": -107,
 "open_home_spread": 1.5,
 "total": 52.5,
 "open_total": 46.5,
