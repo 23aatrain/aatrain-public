@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T05:54:31Z",
+"updated": "2026-12-24T07:06:41Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -544,7 +544,7 @@
 "home_spread": 1.5,
 "home_spread_odds": -110,
 "open_home_spread": 3.5,
-"total": 45.5,
+"total": 46.5,
 "open_total": 44.5,
 "ml_away": -120,
 "ml_home": -102,
@@ -574,7 +574,7 @@
 "away": "Virginia",
 "home": "Northwestern",
 "home_spread": -2.5,
-"home_spread_odds": -112,
+"home_spread_odds": -111,
 "open_home_spread": 1.5,
 "total": 42.5,
 "open_total": 41.5,
@@ -846,7 +846,7 @@
 "away": "Iowa",
 "home": "Notre Dame",
 "home_spread": -9.5,
-"home_spread_odds": -113,
+"home_spread_odds": -112,
 "open_home_spread": -10.5,
 "total": 43.5,
 "open_total": 43.5,
@@ -974,7 +974,7 @@
 "away": "Packers",
 "home": "Bears",
 "home_spread": -3.5,
-"home_spread_odds": -105,
+"home_spread_odds": -104,
 "open_home_spread": -1.5,
 "total": 48.5,
 "open_total": 47.5,
@@ -994,8 +994,8 @@
 "open_home_spread": 1.5,
 "total": 52.5,
 "open_total": 46.5,
-"ml_away": -180,
-"ml_home": 148,
+"ml_away": -181,
+"ml_home": 149,
 "final": null
 },
 {
@@ -1022,12 +1022,12 @@
 "away": "Bengals",
 "home": "Colts",
 "home_spread": 7.5,
-"home_spread_odds": -113,
+"home_spread_odds": -112,
 "open_home_spread": 1.5,
 "total": 53.5,
 "open_total": 52.5,
 "ml_away": -375,
-"ml_home": 290,
+"ml_home": 300,
 "final": null
 },
 {
@@ -1042,7 +1042,7 @@
 "open_home_spread": -2.5,
 "total": 42.5,
 "open_total": 46.5,
-"ml_away": 270,
+"ml_away": 260,
 "ml_home": -325,
 "final": null
 },
@@ -1054,12 +1054,12 @@
 "away": "Patriots",
 "home": "Jets",
 "home_spread": -2.5,
-"home_spread_odds": -118,
+"home_spread_odds": -117,
 "open_home_spread": 6.5,
 "total": 41,
 "open_total": 40.5,
-"ml_away": 120,
-"ml_home": -145,
+"ml_away": 122,
+"ml_home": -146,
 "final": null
 },
 {
@@ -1138,7 +1138,7 @@
 "open_home_spread": -3.5,
 "total": 42.5,
 "open_total": 41.5,
-"ml_away": -161,
+"ml_away": -160,
 "ml_home": 135,
 "final": null
 },
@@ -1154,7 +1154,7 @@
 "open_home_spread": -1.5,
 "total": 51.5,
 "open_total": 42.5,
-"ml_away": 130,
+"ml_away": 129,
 "ml_home": -155,
 "final": null
 },
