@@ -62,6 +62,29 @@ EDITS['cfb-week.html'] += [
 # Paper tests are not shown on the public site (Dec 18 2026); public.js hides the sections themselves
 EDITS['arb.html'] = [("Everything on this page, the paper test included, uses", "Everything on this page uses")]
 EDITS['cbb-grades.html'].append((" The live record is under Tracked totals below.", ""))
+# AAtrain's model picks, the CBB spread trackers and the CBB half trackers are public since Dec 23 2026 (Aidan), labeled as paper tests
+EDITS['cbb-grades.html'] += [
+    ("<h2>Future edges</h2>", "<h2>AAtrain’s model picks (paper test)</h2>"),
+    ("<b>It's still being proven:</b>", "<b>These are a paper test, not AAtrain's bets.</b> The rule is still being proven:"),
+    ("Bets already on your card stay listed until tip.", "Bets on AAtrain's card stay listed until tip."),
+    (", and new picks are sent to Discord. Lines are", ", at the sportsbooks you picked in the Line Shop. Lines are"),
+    ("a Future edges pick needs", "an AAtrain’s model pick needs"),
+    ("connect this device in the Line Shop to add</span>", "–</span>"),
+]
+EDITS['cbb-spreads-v2.js'] = [
+    ("tag: 'Discord + Future edges'", "tag: 'Best in backtest'"),
+    ("The rule Future edges used until Dec 23 2026 (its opener half), tracked for comparison. It isn’t your bet record: that’s on the CBB bet card and Bet history.", "The older rule, tracked for comparison. It isn’t AAtrain’s bet record: that’s on the CBB bet card and Bet history."),
+    ("one of your books or Novig", "one of AAtrain’s sportsbooks or Novig"),
+    ("main: 'At your books'", "main: 'At AAtrain’s books'"),
+    ("Spread trackers (paper tracked)", "Spread trackers (paper tests, not bets)"),
+]
+EDITS['cbb-halves.js'] = [
+    (re.compile(r"<br><br><b>Discord:</b> a play is sent in the last 45 minutes before tip when ([^.]*?) and the number is bettable\. Those went"), r"<br><br>Plays where \1 in the last 45 minutes before tip went"),
+    ("main:'At your books'", "main:'At AAtrain’s books'"),
+    (" Two other messages are marked as not bets: an early look when a play first passes, and Fanatics-only plays near tip.", ""),
+    (" Moving-cutoff plays go to Discord near tip when bettable.", ""),
+    ("1st and 2nd half totals (paper tracked)", "1st and 2nd half totals (paper tests, not bets)"),
+]
 EDITS['cfb-week.html'] += [
     (", <b>SportsLine</b> theirs (green when they agree)", ''),
     (" SportsLine is green when it agrees.", ''),

@@ -124,7 +124,7 @@
   var css = document.createElement('style');
   css.textContent = '#cfbSet,#cfbOn,#alertsBox,.alertbox,.addcfb,.addbet,.addform,button.addcard,button.cancelcard,button.savecard,' +
     '#syncBox,#ghBox,[data-owner-only],section#analysts,' +
-    '#v2t,#injwatch,#h1unders,#papertotals,#paperovers,.pub-paper{display:none!important}' +   // paper tests: main site only (Dec 18 2026)
+    '#v2t,#injwatch,#papertotals,#paperovers,.pub-paper{display:none!important}' +   // paper tests: main site only (Dec 18 2026), except the CBB spread and half trackers (Aidan, Dec 23 2026)
     (PAGE === 'ufc-edge.html' ? 'p.sl,.pub-hide{display:none!important}' : '') +
     '.pub-bar{background:#14152b;color:#c9cde0;border-bottom:1px solid #2c2e52;font:500 13px/1.4 "Barlow",system-ui,sans-serif;padding:7px 14px;text-align:center}' +
     '.pub-bar b{color:#ff8a3d}' +
