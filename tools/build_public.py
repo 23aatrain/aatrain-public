@@ -86,7 +86,6 @@ EDITS['cbb-spreads-v2.js'] = [
 EDITS['cbb-halves.js'] = [
     (re.compile(r"<br><br><b>Discord:</b> a play is sent in the last 45 minutes before tip when ([^.]*?) and the number is bettable\. Those went"), r"<br><br>Plays where \1 in the last 45 minutes before tip went"),
     ("main:'At your books'", "main:'At AAtrain’s books'"),
-    (" Two other messages are marked as not bets: an early look when a play first passes, and Fanatics-only plays near tip.", ""),
     (" Moving-cutoff plays go to Discord near tip when bettable.", ""),
     ("1st and 2nd half totals (paper tracked)", "1st and 2nd half totals (paper tests, not bets)"),
 ]
