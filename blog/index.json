@@ -2,6 +2,56 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-24-all-edges",
+   "title": "The week's edges: Christmas week",
+   "writer": "desk",
+   "sport": "all",
+   "kind": "edges",
+   "date": "2026-12-24",
+   "published": "2026-12-24T17:24:01Z",
+   "summary": "No open AAtrain bets; the NFL board flags NE +2.5, the NE +8.5 teaser leg and TEN +3, while every bowl gap stays information only and hoops and UFC are on a holiday break.",
+   "games": [
+    "Patriots @ Jets",
+    "Titans @ Raiders",
+    "Illinois vs North Carolina",
+    "Virginia vs Northwestern"
+   ],
+   "aatrain_bets": []
+  },
+  {
+   "slug": "2026-12-24-ncaaf-recap",
+   "title": "Two favorites, one ticket: the bowl parlay cashes",
+   "writer": "penny",
+   "sport": "ncaaf",
+   "kind": "recap",
+   "date": "2026-12-24",
+   "published": "2026-12-24T17:24:01Z",
+   "summary": "AAtrain's Louisiana + Air Force moneyline parlay won (+2.00u), as the crowd's news read beat a model that called both bowls coin flips.",
+   "games": [
+    "Louisiana vs Jacksonville State",
+    "UTSA vs Air Force"
+   ],
+   "aatrain_bets": [
+    "Parlay: Louisiana ML + Air Force ML -112"
+   ]
+  },
+  {
+   "slug": "2026-12-24-ncaab-recap",
+   "title": "Wagner -2.5 loses by half a point at the line",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "recap",
+   "date": "2026-12-24",
+   "published": "2026-12-24T17:24:01Z",
+   "summary": "Wagner beat NJIT 71-69 but a free throw with two seconds left cost the -2.5 cover; AAtrain's CBB card is now 24-22, +0.16u.",
+   "games": [
+    "NJIT @ Wagner"
+   ],
+   "aatrain_bets": [
+    "Wagner -2.5 -110"
+   ]
+  },
+  {
    "slug": "2026-12-23-ncaaf-bet-louisiana-air-force-ml-parlay",
    "title": "Louisiana ML + Air Force ML: two bowl favorites, one ticket",
    "writer": "penny",
