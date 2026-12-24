@@ -26,12 +26,13 @@
       { href: 'cfb-history.html', label: 'Bet history', desc: "AAtrain's graded CFB bets by week" } ] },
     { id: 'cbb', label: 'College BB', icon: '\ud83c\udfc0', pages: [
       { href: 'cbb.html', label: 'Bet card', desc: 'Live CBB bets' },
-      { href: 'cbb-bets.html', label: 'Potential bets', desc: 'Future edges, totals and injury plays' },
+      { href: 'cbb-bets.html', label: 'Potential bets', desc: 'Model totals, plus spread and half paper tests' },
       { href: 'cbb-grades.html', label: 'Team grades', desc: 'Upcoming games, all D1 grades and team profiles' },
       { href: 'cbb-players.html', label: 'Player grades', desc: 'Every D1 player ranked at his position' },
       { href: 'cbb-bracket.html', label: 'Bracketology', desc: "The model's projected NCAA tournament field, updated every morning" },
       { href: 'cbb-history.html', label: 'Bet history', desc: "AAtrain's graded CBB bets by day" } ] },
     { id: 'wcbb', label: 'Women\'s BB', icon: '\ud83c\udfc0', pages: [
+      { href: 'wcbb-bets.html', label: 'Potential bets', desc: 'Over/unders on paper: model vs opening totals' },
       { href: 'wcbb-grades.html', label: 'Team grades', desc: 'All D1 women\'s teams graded, with team profiles' },
       { href: 'wcbb-players.html', label: 'Player grades', desc: 'Every D1 player ranked at her position' } ] },
     { id: 'nba', label: 'NBA', icon: '\u26f9\ufe0f', pages: [

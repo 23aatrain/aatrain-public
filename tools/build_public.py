@@ -11,8 +11,7 @@ import glob, json, os, re, shutil, sys, unicodedata
 
 SRC, OUT = sys.argv[1], sys.argv[2]
 SKIP_TOP = {'.git', 'x', '.github', 'tools', 'README.md', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'maker.html', 'golf-data', 'golfers',   # golf data and photos load live from the main site (public.js)
-            'experts.json', 'experts.js', 'blog-requests', 'blog-it.js', 'blog-drafts', 'blog-editor.html',
-            'wcbb-bets.html'}   # paper tests stay on the main site only (Dec 18 2026)
+            'experts.json', 'experts.js', 'blog-requests', 'blog-it.js', 'blog-drafts', 'blog-editor.html'}
 OWN = {'x', 'public.js', 'public-names.js', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'tools', '.github', '.git', 'README.md', '.nojekyll'}   # this repo's own files
 SKIP_FILES = ['nfl-data/expert_props_log.csv']
 SITE = 'https://aatrainsports.aatrain.workers.dev/'
@@ -21,7 +20,7 @@ EDITS = {
     'site-nav.js': [
         (re.compile(r",?\s*\{ href: 'blog-editor\.html'[^}]*\}"), ''),   # private blog editor (Dec 9 2026)
         (re.compile(r",?\s*\{ href: 'maker\.html'[^}]*\}"), ''),
-        (re.compile(r"(?<=\[)\s*\{ href: 'wcbb-bets\.html'[^}]*\},|,?\s*\{ href: 'wcbb-bets\.html'[^}]*\}"), ''),   # WCBB Potential bets is a paper test (Dec 18 2026)
+        ("desc: 'Future edges, totals and injury plays'", "desc: 'Model totals, plus spread and half paper tests'"),
         ("desc: 'Best price across your books, Novig and Kalshi'", "desc: 'Best price across the books you pick, Novig and Kalshi'"),
         ("desc: 'Your graded NFL bets by week'", "desc: \"AAtrain's graded NFL bets by week\""),
         ("desc: 'Your graded CFB bets by week'", "desc: \"AAtrain's graded CFB bets by week\""),
@@ -70,6 +69,12 @@ EDITS['cbb-grades.html'] += [
     (", and new picks are sent to Discord. Lines are", ", at the sportsbooks you picked in the Line Shop. Lines are"),
     ("a Future edges pick needs", "an AAtrain’s model pick needs"),
     ("connect this device in the Line Shop to add</span>", "–</span>"),
+]
+EDITS['wcbb-bets.html'] = [   # WCBB totals paper test: public since Dec 23 2026 (Aidan)
+    ("<b>Your books.</b>", "<b>AAtrain’s books.</b>"),
+    ("No playable number at your books right now", "No playable number at AAtrain’s books right now"),
+    ("main:'At your books'", "main:'At AAtrain’s books'"),
+    ("Paper only: these aren't bets yet.", "This is a paper test: AAtrain isn't betting these yet."),
 ]
 EDITS['cbb-spreads-v2.js'] = [
     ("tag: 'Discord + Future edges'", "tag: 'Best in backtest'"),
