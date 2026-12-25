@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T02:55:01Z",
+"updated": "2026-12-25T03:55:38Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -557,17 +557,20 @@
 "id": 310334,
 "league": "ncaaf",
 "start": "2026-12-25T00:00:00.000Z",
-"status": "inprogress",
+"status": "complete",
 "away": "San Diego St",
 "home": "UNLV",
-"home_spread": -15.5,
-"home_spread_odds": 120,
+"home_spread": -7.5,
+"home_spread_odds": -109,
 "open_home_spread": -2.5,
 "total": 50.5,
 "open_total": 52.5,
-"ml_away": 3500,
-"ml_home": -4809,
-"final": null
+"ml_away": 225,
+"ml_home": -275,
+"final": [
+25,
+47
+]
 },
 {
 "id": 310335,
@@ -960,13 +963,13 @@
 "status": "inprogress",
 "away": "Texans",
 "home": "Eagles",
-"home_spread": 6.5,
-"home_spread_odds": -110,
+"home_spread": -2.5,
+"home_spread_odds": -172,
 "open_home_spread": -2.5,
 "total": 35.5,
 "open_total": 38.5,
-"ml_away": -500,
-"ml_home": 245,
+"ml_away": 175,
+"ml_home": 240,
 "final": null
 },
 {
@@ -981,8 +984,8 @@
 "open_home_spread": -1.5,
 "total": 48,
 "open_total": 47.5,
-"ml_away": 148,
-"ml_home": -179,
+"ml_away": 146,
+"ml_home": -177,
 "final": null
 },
 {
@@ -997,8 +1000,8 @@
 "open_home_spread": 1.5,
 "total": 52.5,
 "open_total": 46.5,
-"ml_away": -180,
-"ml_home": 145,
+"ml_away": -177,
+"ml_home": 149,
 "final": null
 },
 {
@@ -1029,7 +1032,7 @@
 "open_home_spread": 1.5,
 "total": 53.5,
 "open_total": 52.5,
-"ml_away": -397,
+"ml_away": -396,
 "ml_home": 310,
 "final": null
 },
