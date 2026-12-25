@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T18:50:25Z",
+"updated": "2026-12-25T19:45:27Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -424,10 +424,10 @@
 "home_spread": 6,
 "home_spread_odds": -110,
 "open_home_spread": 3.5,
-"total": 51.5,
+"total": 50.5,
 "open_total": 53.5,
 "ml_away": -225,
-"ml_home": 184,
+"ml_home": 185,
 "final": null
 },
 {
@@ -454,7 +454,7 @@
 "away": "Marshall",
 "home": "C. Michigan",
 "home_spread": 3.5,
-"home_spread_odds": -110,
+"home_spread_odds": -108,
 "open_home_spread": 2.5,
 "total": 44.5,
 "open_total": 50.5,
@@ -474,8 +474,8 @@
 "open_home_spread": -1.5,
 "total": 41.5,
 "open_total": 42.5,
-"ml_away": 138,
-"ml_home": -167,
+"ml_away": 145,
+"ml_home": -175,
 "final": null
 },
 {
@@ -517,13 +517,13 @@
 "status": "scheduled",
 "away": "E. Carolina",
 "home": "S. Carolina",
-"home_spread": -15.5,
+"home_spread": -15,
 "home_spread_odds": -110,
 "open_home_spread": -12.5,
 "total": 46.5,
 "open_total": 44.5,
-"ml_away": 500,
-"ml_home": -700,
+"ml_away": 480,
+"ml_home": -650,
 "final": null
 },
 {
@@ -712,7 +712,7 @@
 "home_spread": 3.5,
 "home_spread_odds": -115,
 "open_home_spread": 3.5,
-"total": 51.5,
+"total": 50.5,
 "open_total": 51.5,
 "ml_away": -169,
 "ml_home": 140,
@@ -742,7 +742,7 @@
 "away": "Memphis",
 "home": "LA Tech",
 "home_spread": 8.5,
-"home_spread_odds": -111,
+"home_spread_odds": -110,
 "open_home_spread": -3.5,
 "total": 55.5,
 "open_total": 58.5,
@@ -808,13 +808,13 @@
 "status": "inprogress",
 "away": "Packers",
 "home": "Bears",
-"home_spread": -8.5,
-"home_spread_odds": -115,
+"home_spread": 1.5,
+"home_spread_odds": -120,
 "open_home_spread": -1.5,
 "total": 47.5,
 "open_total": 47.5,
 "ml_away": 150,
-"ml_home": -185,
+"ml_home": -182,
 "final": null
 },
 {
@@ -825,12 +825,12 @@
 "away": "Bills",
 "home": "Broncos",
 "home_spread": 3,
-"home_spread_odds": -107,
+"home_spread_odds": -108,
 "open_home_spread": 1.5,
 "total": 53,
 "open_total": 46.5,
-"ml_away": -175,
-"ml_home": 145,
+"ml_away": -172,
+"ml_home": 144,
 "final": null
 },
 {
@@ -845,8 +845,8 @@
 "open_home_spread": -1.5,
 "total": 38.5,
 "open_total": 46.5,
-"ml_away": 165,
-"ml_home": -200,
+"ml_away": 162,
+"ml_home": -198,
 "final": null
 },
 {
@@ -873,11 +873,11 @@
 "away": "Commanders",
 "home": "Vikings",
 "home_spread": -7,
-"home_spread_odds": -108,
+"home_spread_odds": -110,
 "open_home_spread": -2.5,
 "total": 42.5,
 "open_total": 46.5,
-"ml_away": 260,
+"ml_away": 265,
 "ml_home": -330,
 "final": null
 },
@@ -894,7 +894,7 @@
 "total": 41,
 "open_total": 40.5,
 "ml_away": 128,
-"ml_home": -155,
+"ml_home": -152,
 "final": null
 },
 {
@@ -937,12 +937,12 @@
 "away": "Cardinals",
 "home": "Saints",
 "home_spread": -6.5,
-"home_spread_odds": -108,
+"home_spread_odds": -107,
 "open_home_spread": -5.5,
 "total": 44.5,
 "open_total": 44.5,
-"ml_away": 230,
-"ml_home": -285,
+"ml_away": 225,
+"ml_home": -280,
 "final": null
 },
 {
@@ -968,8 +968,8 @@
 "status": "scheduled",
 "away": "Panthers",
 "home": "Steelers",
-"home_spread": 3,
-"home_spread_odds": -118,
+"home_spread": 2.5,
+"home_spread_odds": 102,
 "open_home_spread": -3.5,
 "total": 42.5,
 "open_total": 41.5,
@@ -1005,8 +1005,8 @@
 "open_home_spread": -3,
 "total": 47.5,
 "open_total": 46.5,
-"ml_away": -185,
-"ml_home": 150,
+"ml_away": -177,
+"ml_home": 148,
 "final": null
 },
 {
