@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T12:54:51Z",
+"updated": "2026-12-25T13:56:04Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -422,7 +422,7 @@
 "away": "JMU",
 "home": "Pittsburgh",
 "home_spread": 5.5,
-"home_spread_odds": -110,
+"home_spread_odds": -108,
 "open_home_spread": 3.5,
 "total": 51.5,
 "open_total": 53.5,
@@ -554,7 +554,7 @@
 "open_home_spread": -4.5,
 "total": 57.5,
 "open_total": 55.5,
-"ml_away": 135,
+"ml_away": 130,
 "ml_home": -160,
 "final": null
 },
@@ -809,12 +809,12 @@
 "away": "Packers",
 "home": "Bears",
 "home_spread": -3.5,
-"home_spread_odds": -103,
+"home_spread_odds": -104,
 "open_home_spread": -1.5,
 "total": 48,
 "open_total": 47.5,
-"ml_away": 150,
-"ml_home": -181,
+"ml_away": 152,
+"ml_home": -185,
 "final": null
 },
 {
@@ -824,13 +824,13 @@
 "status": "scheduled",
 "away": "Bills",
 "home": "Broncos",
-"home_spread": 3.5,
-"home_spread_odds": -120,
+"home_spread": 3,
+"home_spread_odds": -102,
 "open_home_spread": 1.5,
 "total": 52.5,
 "open_total": 46.5,
 "ml_away": -180,
-"ml_home": 149,
+"ml_home": 150,
 "final": null
 },
 {
@@ -841,12 +841,12 @@
 "away": "Rams",
 "home": "Seahawks",
 "home_spread": -3.5,
-"home_spread_odds": -112,
+"home_spread_odds": -110,
 "open_home_spread": -1.5,
 "total": 38.5,
 "open_total": 46.5,
-"ml_away": 165,
-"ml_home": -200,
+"ml_away": 162,
+"ml_home": -195,
 "final": null
 },
 {
@@ -856,13 +856,13 @@
 "status": "scheduled",
 "away": "Bengals",
 "home": "Colts",
-"home_spread": 7.5,
-"home_spread_odds": -109,
+"home_spread": 8,
+"home_spread_odds": -105,
 "open_home_spread": 1.5,
 "total": 53.5,
 "open_total": 52.5,
-"ml_away": -390,
-"ml_home": 310,
+"ml_away": -417,
+"ml_home": 315,
 "final": null
 },
 {
@@ -937,7 +937,7 @@
 "away": "Cardinals",
 "home": "Saints",
 "home_spread": -6.5,
-"home_spread_odds": -107,
+"home_spread_odds": -108,
 "open_home_spread": -5.5,
 "total": 44.5,
 "open_total": 44.5,
