@@ -1,147 +1,14 @@
 {
-"updated": "2026-12-25T04:59:14Z",
+"updated": "2026-12-25T05:56:40Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
-"id": 301835,
+"id": 302644,
 "league": "ncaab",
-"start": "2026-12-23T18:00:00.000Z",
-"status": "complete",
-"away": "N.J.I.T.",
-"home": "Wagner",
-"home_spread": -4.5,
-"home_spread_odds": -117,
-"open_home_spread": -2.5,
-"total": 131.5,
-"open_total": 131.5,
-"ml_away": 173,
-"ml_home": -211,
-"final": [
-69,
-71
-]
-},
-{
-"id": 303170,
-"league": "ncaab",
-"start": "2026-12-23T19:00:00.000Z",
-"status": "complete",
-"away": "Ohio",
-"home": "Robert Morris",
-"home_spread": 6.5,
-"home_spread_odds": -109,
-"open_home_spread": 6.5,
-"total": 149.5,
-"open_total": 147.5,
-"ml_away": -275,
-"ml_home": 225,
-"final": [
-92,
-74
-]
-},
-{
-"id": 301330,
-"league": "ncaab",
-"start": "2026-12-23T20:00:00.000Z",
-"status": "complete",
-"away": "Georgetown",
-"home": "UConn",
-"home_spread": -13.5,
-"home_spread_odds": -105,
-"open_home_spread": -13.5,
-"total": 144.5,
-"open_total": 151.5,
-"ml_away": 655,
-"ml_home": -974,
-"final": [
-63,
-87
-]
-},
-{
-"id": 298526,
-"league": "ncaab",
-"start": "2026-12-23T20:30:00.000Z",
-"status": "complete",
-"away": "Boise State",
-"home": "New Mexico",
-"home_spread": -3.5,
-"home_spread_odds": -104,
-"open_home_spread": -1.5,
-"total": 162.5,
-"open_total": 164.5,
-"ml_away": 131,
-"ml_home": -158,
-"final": [
-61,
-73
-]
-},
-{
-"id": 298527,
-"league": "ncaab",
-"start": "2026-12-23T23:00:00.000Z",
-"status": "complete",
-"away": "Santa Clara",
-"home": "Oregon St",
-"home_spread": -2.5,
-"home_spread_odds": -106,
-"open_home_spread": -2.5,
-"total": 168.5,
-"open_total": 168.5,
-"ml_away": 128,
-"ml_home": -154,
-"final": [
-100,
-85
-]
-},
-{
-"id": 301331,
-"league": "ncaab",
-"start": "2026-12-23T23:00:00.000Z",
-"status": "complete",
-"away": "Marquette",
-"home": "Butler",
-"home_spread": 7.5,
-"home_spread_odds": -110,
-"open_home_spread": 6.5,
-"total": 144.5,
-"open_total": 143.5,
-"ml_away": -345,
-"ml_home": 268,
-"final": [
-80,
-77
-]
-},
-{
-"id": 298524,
-"league": "ncaab",
-"start": "2026-12-24T00:00:00.000Z",
-"status": "complete",
-"away": "SE Louisiana",
-"home": "Dayton",
-"home_spread": -15.5,
-"home_spread_odds": -115,
-"open_home_spread": -16.5,
-"total": 142.5,
-"open_total": 142.5,
-"ml_away": 974,
-"ml_home": -1838,
-"final": [
-54,
-71
-]
-},
-{
-"id": 299860,
-"league": "ncaab",
-"start": "2026-12-24T00:00:00.000Z",
-"status": "complete",
-"away": "West Virginia Tech",
-"home": "Marshall",
+"start": "2026-12-27T20:30:00.000Z",
+"status": "scheduled",
+"away": "Our Lady of the Lake University",
+"home": "Sam Houston",
 "home_spread": null,
 "home_spread_odds": null,
 "open_home_spread": null,
@@ -149,48 +16,7 @@
 "open_total": null,
 "ml_away": null,
 "ml_home": null,
-"final": [
-60,
-105
-]
-},
-{
-"id": 298525,
-"league": "ncaab",
-"start": "2026-12-24T01:00:00.000Z",
-"status": "complete",
-"away": "Idaho",
-"home": "Arizona St",
-"home_spread": -22.5,
-"home_spread_odds": -109,
-"open_home_spread": -21.5,
-"total": 143.5,
-"open_total": 149.5,
-"ml_away": 2000,
-"ml_home": -7173,
-"final": [
-60,
-72
-]
-},
-{
-"id": 301332,
-"league": "ncaab",
-"start": "2026-12-24T01:00:00.000Z",
-"status": "complete",
-"away": "St. John's",
-"home": "Seton Hall",
-"home_spread": 8.5,
-"home_spread_odds": -119,
-"open_home_spread": 6.5,
-"total": 140.5,
-"open_total": 143.5,
-"ml_away": -334,
-"ml_home": 269,
-"final": [
-75,
-68
-]
+"final": null
 },
 {
 "id": 310341,
@@ -983,11 +809,11 @@
 "away": "Packers",
 "home": "Bears",
 "home_spread": -3.5,
-"home_spread_odds": -105,
+"home_spread_odds": -107,
 "open_home_spread": -1.5,
 "total": 48,
 "open_total": 47.5,
-"ml_away": 144,
+"ml_away": 146,
 "ml_home": -177,
 "final": null
 },
@@ -999,7 +825,7 @@
 "away": "Bills",
 "home": "Broncos",
 "home_spread": 3.5,
-"home_spread_odds": -118,
+"home_spread_odds": -120,
 "open_home_spread": 1.5,
 "total": 52.5,
 "open_total": 46.5,
@@ -1035,7 +861,7 @@
 "open_home_spread": 1.5,
 "total": 53.5,
 "open_total": 52.5,
-"ml_away": -396,
+"ml_away": -390,
 "ml_home": 310,
 "final": null
 },
@@ -1051,7 +877,7 @@
 "open_home_spread": -2.5,
 "total": 42.5,
 "open_total": 46.5,
-"ml_away": 265,
+"ml_away": 260,
 "ml_home": -330,
 "final": null
 },
