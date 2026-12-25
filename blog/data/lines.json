@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T05:56:40Z",
+"updated": "2026-12-25T07:09:05Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -406,7 +406,7 @@
 "away": "Virginia",
 "home": "Northwestern",
 "home_spread": -2.5,
-"home_spread_odds": -110,
+"home_spread_odds": -112,
 "open_home_spread": 1.5,
 "total": 42.5,
 "open_total": 41.5,
@@ -438,7 +438,7 @@
 "away": "Illinois",
 "home": "UNC",
 "home_spread": -6.5,
-"home_spread_odds": -120,
+"home_spread_odds": -118,
 "open_home_spread": -2.5,
 "total": 47.5,
 "open_total": 49.5,
