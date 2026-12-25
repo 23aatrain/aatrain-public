@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T11:43:29Z",
+"updated": "2026-12-25T12:54:51Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -426,7 +426,7 @@
 "open_home_spread": 3.5,
 "total": 51.5,
 "open_total": 53.5,
-"ml_away": -225,
+"ml_away": -220,
 "ml_home": 180,
 "final": null
 },
@@ -438,7 +438,7 @@
 "away": "Illinois",
 "home": "UNC",
 "home_spread": -6.5,
-"home_spread_odds": -118,
+"home_spread_odds": -120,
 "open_home_spread": -2.5,
 "total": 47.5,
 "open_total": 49.5,
@@ -454,7 +454,7 @@
 "away": "Marshall",
 "home": "C. Michigan",
 "home_spread": 3.5,
-"home_spread_odds": -110,
+"home_spread_odds": -112,
 "open_home_spread": 2.5,
 "total": 45.5,
 "open_total": 50.5,
@@ -555,7 +555,7 @@
 "total": 57.5,
 "open_total": 55.5,
 "ml_away": 135,
-"ml_home": -161,
+"ml_home": -160,
 "final": null
 },
 {
@@ -646,7 +646,7 @@
 "away": "USC",
 "home": "Ole Miss",
 "home_spread": 1.5,
-"home_spread_odds": -114,
+"home_spread_odds": -113,
 "open_home_spread": 2.5,
 "total": 62.5,
 "open_total": 57.5,
@@ -730,7 +730,7 @@
 "open_home_spread": 5.5,
 "total": 37.5,
 "open_total": 36.5,
-"ml_away": -155,
+"ml_away": -156,
 "ml_home": 130,
 "final": null
 },
@@ -809,12 +809,12 @@
 "away": "Packers",
 "home": "Bears",
 "home_spread": -3.5,
-"home_spread_odds": -101,
+"home_spread_odds": -103,
 "open_home_spread": -1.5,
 "total": 48,
 "open_total": 47.5,
 "ml_away": 150,
-"ml_home": -177,
+"ml_home": -181,
 "final": null
 },
 {
@@ -841,9 +841,9 @@
 "away": "Rams",
 "home": "Seahawks",
 "home_spread": -3.5,
-"home_spread_odds": -110,
+"home_spread_odds": -112,
 "open_home_spread": -1.5,
-"total": 39,
+"total": 38.5,
 "open_total": 46.5,
 "ml_away": 165,
 "ml_home": -200,
