@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T10:39:36Z",
+"updated": "2026-12-26T11:37:58Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -616,7 +616,7 @@
 "home_spread": -2.5,
 "home_spread_odds": -123,
 "open_home_spread": 1.5,
-"total": 42.5,
+"total": 43.5,
 "open_total": 41.5,
 "ml_away": 125,
 "ml_home": -150,
@@ -650,7 +650,7 @@
 "open_home_spread": -2.5,
 "total": 47.5,
 "open_total": 49.5,
-"ml_away": 225,
+"ml_away": 230,
 "ml_home": -278,
 "final": null
 },
@@ -885,7 +885,7 @@
 "status": "scheduled",
 "away": "Iowa",
 "home": "Notre Dame",
-"home_spread": -10,
+"home_spread": -9.5,
 "home_spread_odds": -112,
 "open_home_spread": -10.5,
 "total": 43.5,
@@ -1186,7 +1186,7 @@
 "away": "Panthers",
 "home": "Steelers",
 "home_spread": 3,
-"home_spread_odds": -115,
+"home_spread_odds": -112,
 "open_home_spread": -3.5,
 "total": 42.5,
 "open_total": 41.5,
