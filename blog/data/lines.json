@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T16:41:15Z",
+"updated": "2026-12-26T17:37:19Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -610,16 +610,16 @@
 "id": 310335,
 "league": "ncaaf",
 "start": "2026-12-26T17:00:00.000Z",
-"status": "scheduled",
+"status": "inprogress",
 "away": "Virginia",
 "home": "Northwestern",
-"home_spread": 1,
-"home_spread_odds": -113,
+"home_spread": -1.5,
+"home_spread_odds": -105,
 "open_home_spread": 1.5,
 "total": 46.5,
 "open_total": 41.5,
-"ml_away": -114,
-"ml_home": -106,
+"ml_away": -111,
+"ml_home": -129,
 "final": null
 },
 {
@@ -629,13 +629,13 @@
 "status": "scheduled",
 "away": "JMU",
 "home": "Pittsburgh",
-"home_spread": 9.5,
-"home_spread_odds": -105,
+"home_spread": 10,
+"home_spread_odds": -108,
 "open_home_spread": 3.5,
-"total": 49.5,
+"total": 48.5,
 "open_total": 53.5,
-"ml_away": -360,
-"ml_home": 280,
+"ml_away": -375,
+"ml_home": 300,
 "final": null
 },
 {
@@ -646,12 +646,12 @@
 "away": "Illinois",
 "home": "UNC",
 "home_spread": -7.5,
-"home_spread_odds": -112,
+"home_spread_odds": -110,
 "open_home_spread": -2.5,
 "total": 46.5,
 "open_total": 49.5,
 "ml_away": 245,
-"ml_home": -300,
+"ml_home": -305,
 "final": null
 },
 {
@@ -682,8 +682,8 @@
 "open_home_spread": -1.5,
 "total": 41.5,
 "open_total": 42.5,
-"ml_away": 154,
-"ml_home": -190,
+"ml_away": 152,
+"ml_home": -184,
 "final": null
 },
 {
@@ -714,8 +714,8 @@
 "open_home_spread": -6.5,
 "total": 51.5,
 "open_total": 50.5,
-"ml_away": 185,
-"ml_home": -225,
+"ml_away": 190,
+"ml_home": -235,
 "final": null
 },
 {
@@ -790,12 +790,12 @@
 "away": "Penn State",
 "home": "Kentucky",
 "home_spread": -3,
-"home_spread_odds": -115,
+"home_spread_odds": -118,
 "open_home_spread": -2.5,
 "total": 45.5,
 "open_total": 46.5,
 "ml_away": 135,
-"ml_home": -160,
+"ml_home": -163,
 "final": null
 },
 {
@@ -837,13 +837,13 @@
 "status": "scheduled",
 "away": "SMU",
 "home": "UCLA",
-"home_spread": -6,
+"home_spread": -6.5,
 "home_spread_odds": -110,
 "open_home_spread": -4.5,
-"total": 48.5,
+"total": 49.5,
 "open_total": 50.5,
-"ml_away": 188,
-"ml_home": -225,
+"ml_away": 190,
+"ml_home": -235,
 "final": null
 },
 {
@@ -859,7 +859,7 @@
 "total": 62.5,
 "open_total": 57.5,
 "ml_away": -118,
-"ml_home": -102,
+"ml_home": -105,
 "final": null
 },
 {
@@ -1074,12 +1074,12 @@
 "away": "Bengals",
 "home": "Colts",
 "home_spread": 9.5,
-"home_spread_odds": -110,
+"home_spread_odds": -108,
 "open_home_spread": 1.5,
-"total": 54.5,
+"total": 54,
 "open_total": 52.5,
 "ml_away": -476,
-"ml_home": 360,
+"ml_home": 363,
 "final": null
 },
 {
@@ -1095,7 +1095,7 @@
 "total": 42.5,
 "open_total": 46.5,
 "ml_away": 272,
-"ml_home": -346,
+"ml_home": -349,
 "final": null
 },
 {
@@ -1126,8 +1126,8 @@
 "open_home_spread": -10,
 "total": 41.5,
 "open_total": 43.5,
-"ml_away": 134,
-"ml_home": -162,
+"ml_away": 137,
+"ml_home": -164,
 "final": null
 },
 {
@@ -1158,7 +1158,7 @@
 "open_home_spread": -5.5,
 "total": 44.5,
 "open_total": 44.5,
-"ml_away": 225,
+"ml_away": 230,
 "ml_home": -275,
 "final": null
 },
@@ -1218,7 +1218,7 @@
 "away": "49ers",
 "home": "Chiefs",
 "home_spread": 2.5,
-"home_spread_odds": -103,
+"home_spread_odds": -105,
 "open_home_spread": -3,
 "total": 47.5,
 "open_total": 46.5,
