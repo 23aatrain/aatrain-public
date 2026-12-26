@@ -278,7 +278,7 @@
       "reason": "expected NFL draft opt-out",
       "source": "https://sports.yahoo.com/college-football/articles/gophers-football-ucf-speed-test-161500401.html",
       "first_seen": "2026-12-23T15:01:00Z",
-      "note": "On3 Dec 23: Fleck named him among potential opt-outs; Pioneer Press Dec 25: Gophers 'likely won't have' him, preparing for the NFL; not confirmed; Daytona Beach News-Journal Dec 26: roster 'potentially depleted by NFL draft opt-outs — including ... defensive lineman Anthony Smith'"
+      "note": "On3 Dec 23: Fleck named him among potential opt-outs; Pioneer Press Dec 25: Gophers 'likely won't have' him, preparing for the NFL; not confirmed; Daytona Beach News-Journal Dec 26: roster 'potentially depleted by NFL draft opt-outs — including ... defensive lineman Anthony Smith'; Field Level Media Dec 24: Gophers 'likely will be without' him, still not confirmed"
     },
     {
       "team": "Virginia",
@@ -3413,6 +3413,33 @@
       "first_seen": "2026-09-24T12:00:00Z",
       "out_since": "2026-09-24",
       "note": "LB/S; knee, out for the season (Louisville announced Sept 24); old news"
+    },
+    {
+      "team": "UCF",
+      "player": "Owen Spell",
+      "reason": "injury",
+      "source": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+      "first_seen": "2026-09-24T12:00:00Z",
+      "out_since": "2026-09-24",
+      "note": "offensive lineman (right guard per SBD), described as rotational, not a starter, by Roundtable Sep 24; plantar fasciitis, out since September (old news); SBD tracker (updated Dec 26): Frost ruled him out for the season"
+    },
+    {
+      "team": "Duke",
+      "player": "Elliott Schaper",
+      "reason": "injury",
+      "source": "https://www.si.com/college/duke/blue-devils-how-recent-football-key-injuries-impact-2026-season",
+      "first_seen": "2026-10-12T12:00:00Z",
+      "out_since": "2026-10-12",
+      "note": "linebacker, lower-leg injury in practice; ruled out for the rest of the season mid-October (old news); Ball Durham Dec 26: long-term injuries, 'will still be out' for the Holiday Bowl"
+    },
+    {
+      "team": "Duke",
+      "player": "Cosme Salas",
+      "reason": "injury",
+      "source": "https://www.si.com/college/duke/blue-devils-how-recent-football-key-injuries-impact-2026-season",
+      "first_seen": "2026-10-12T12:00:00Z",
+      "out_since": "2026-10-12",
+      "note": "starting kicker; ruled out for the rest of the season mid-October (old news); Ball Durham Dec 26: long-term injuries, 'will still be out' for the Holiday Bowl"
     }
   ]
 }
