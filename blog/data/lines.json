@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T08:47:43Z",
+"updated": "2026-12-26T09:41:15Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -629,13 +629,13 @@
 "status": "scheduled",
 "away": "JMU",
 "home": "Pittsburgh",
-"home_spread": 6.5,
-"home_spread_odds": -116,
+"home_spread": 7,
+"home_spread_odds": -105,
 "open_home_spread": 3.5,
 "total": 50.5,
 "open_total": 53.5,
-"ml_away": -275,
-"ml_home": 220,
+"ml_away": -278,
+"ml_home": 230,
 "final": null
 },
 {
@@ -646,12 +646,12 @@
 "away": "Illinois",
 "home": "UNC",
 "home_spread": -7.5,
-"home_spread_odds": -105,
+"home_spread_odds": -110,
 "open_home_spread": -2.5,
 "total": 47.5,
 "open_total": 49.5,
 "ml_away": 225,
-"ml_home": -278,
+"ml_home": -275,
 "final": null
 },
 {
@@ -1090,12 +1090,12 @@
 "away": "Commanders",
 "home": "Vikings",
 "home_spread": -7,
-"home_spread_odds": -108,
+"home_spread_odds": -112,
 "open_home_spread": -2.5,
 "total": 42.5,
 "open_total": 46.5,
-"ml_away": 267,
-"ml_home": -332,
+"ml_away": 272,
+"ml_home": -335,
 "final": null
 },
 {
