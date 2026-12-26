@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T05:45:02Z",
+"updated": "2026-12-26T06:57:47Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -634,7 +634,7 @@
 "open_home_spread": 3.5,
 "total": 50.5,
 "open_total": 53.5,
-"ml_away": -255,
+"ml_away": -263,
 "ml_home": 210,
 "final": null
 },
@@ -662,11 +662,11 @@
 "away": "Marshall",
 "home": "C. Michigan",
 "home_spread": 3.5,
-"home_spread_odds": -116,
+"home_spread_odds": -108,
 "open_home_spread": 2.5,
 "total": 44.5,
 "open_total": 50.5,
-"ml_away": -184,
+"ml_away": -182,
 "ml_home": 150,
 "final": null
 },
@@ -682,8 +682,8 @@
 "open_home_spread": -1.5,
 "total": 41.5,
 "open_total": 42.5,
-"ml_away": 140,
-"ml_home": -170,
+"ml_away": 145,
+"ml_home": -175,
 "final": null
 },
 {
@@ -1106,7 +1106,7 @@
 "away": "Patriots",
 "home": "Jets",
 "home_spread": -2.5,
-"home_spread_odds": -118,
+"home_spread_odds": -120,
 "open_home_spread": 6.5,
 "total": 41,
 "open_total": 40.5,
@@ -1218,7 +1218,7 @@
 "away": "49ers",
 "home": "Chiefs",
 "home_spread": 2.5,
-"home_spread_odds": 100,
+"home_spread_odds": -101,
 "open_home_spread": -3,
 "total": 47.5,
 "open_total": 46.5,
