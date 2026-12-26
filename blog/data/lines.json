@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T13:47:29Z",
+"updated": "2026-12-26T14:38:46Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -613,13 +613,13 @@
 "status": "scheduled",
 "away": "Virginia",
 "home": "Northwestern",
-"home_spread": -2.5,
-"home_spread_odds": -118,
+"home_spread": -1.5,
+"home_spread_odds": -110,
 "open_home_spread": 1.5,
-"total": 43.5,
+"total": 44.5,
 "open_total": 41.5,
-"ml_away": 123,
-"ml_home": -148,
+"ml_away": 105,
+"ml_home": -126,
 "final": null
 },
 {
@@ -630,12 +630,12 @@
 "away": "JMU",
 "home": "Pittsburgh",
 "home_spread": 7.5,
-"home_spread_odds": -115,
+"home_spread_odds": -125,
 "open_home_spread": 3.5,
-"total": 50.5,
+"total": 49.5,
 "open_total": 53.5,
-"ml_away": -278,
-"ml_home": 225,
+"ml_away": -300,
+"ml_home": 240,
 "final": null
 },
 {
@@ -648,10 +648,10 @@
 "home_spread": -7.5,
 "home_spread_odds": -110,
 "open_home_spread": -2.5,
-"total": 47.5,
+"total": 46.5,
 "open_total": 49.5,
 "ml_away": 230,
-"ml_home": -278,
+"ml_home": -285,
 "final": null
 },
 {
@@ -661,13 +661,13 @@
 "status": "scheduled",
 "away": "Marshall",
 "home": "C. Michigan",
-"home_spread": 4,
-"home_spread_odds": -108,
+"home_spread": 4.5,
+"home_spread_odds": -110,
 "open_home_spread": 2.5,
 "total": 43.5,
 "open_total": 50.5,
-"ml_away": -188,
-"ml_home": 155,
+"ml_away": -196,
+"ml_home": 160,
 "final": null
 },
 {
@@ -694,7 +694,7 @@
 "away": "Army",
 "home": "VA Tech",
 "home_spread": -1.5,
-"home_spread_odds": -111,
+"home_spread_odds": -113,
 "open_home_spread": -2.5,
 "total": 48.5,
 "open_total": 50.5,
@@ -1074,12 +1074,12 @@
 "away": "Bengals",
 "home": "Colts",
 "home_spread": 9.5,
-"home_spread_odds": -110,
+"home_spread_odds": -111,
 "open_home_spread": 1.5,
-"total": 53.5,
+"total": 54,
 "open_total": 52.5,
 "ml_away": -475,
-"ml_home": 358,
+"ml_home": 365,
 "final": null
 },
 {
@@ -1094,7 +1094,7 @@
 "open_home_spread": -2.5,
 "total": 42.5,
 "open_total": 46.5,
-"ml_away": 278,
+"ml_away": 272,
 "ml_home": -350,
 "final": null
 },
@@ -1106,12 +1106,12 @@
 "away": "Patriots",
 "home": "Jets",
 "home_spread": -2.5,
-"home_spread_odds": -118,
+"home_spread_odds": -116,
 "open_home_spread": 6.5,
 "total": 41,
 "open_total": 40.5,
 "ml_away": 125,
-"ml_home": -151,
+"ml_home": -150,
 "final": null
 },
 {
@@ -1218,7 +1218,7 @@
 "away": "49ers",
 "home": "Chiefs",
 "home_spread": 2.5,
-"home_spread_odds": -100,
+"home_spread_odds": -103,
 "open_home_spread": -3,
 "total": 47.5,
 "open_total": 46.5,
