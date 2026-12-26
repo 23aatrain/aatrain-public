@@ -2,6 +2,26 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-26-ncaaf-bet-jmu-ml-unc-illinois-under-parlay",
+   "title": "James Madison ML + Illinois-UNC Under 46.5: a bowl-day news parlay",
+   "writer": "penny",
+   "sport": "ncaaf",
+   "kind": "bet",
+   "date": "2026-12-26",
+   "published": "2026-12-26T19:06:06Z",
+   "summary": "Penny breaks down AAtrain's two-bowl parlay: Pitt's thinned roster and Illinois's first-time QB back the market's moves, while the model disagrees with both legs, and bowls are information only.",
+   "games": [
+    "James Madison vs Pittsburgh",
+    "Illinois vs North Carolina"
+   ],
+   "aatrain_bets": [
+    "Parlay: James Madison ML + Illinois-UNC Under 46.5 +145"
+   ],
+   "requests": [
+    "ncaaf-jmu-unc-parlay"
+   ]
+  },
+  {
    "slug": "2026-12-26-nfl-recap",
    "title": "Christmas sweep: Coleman and Barner stay under, Seattle lands in the window",
    "writer": "vic",
