@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T09:43:33Z",
+"updated": "2026-12-27T10:40:02Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -1541,13 +1541,13 @@
 "status": "complete",
 "away": "Virginia",
 "home": "Northwestern",
-"home_spread": null,
-"home_spread_odds": null,
-"open_home_spread": null,
-"total": null,
-"open_total": null,
-"ml_away": null,
-"ml_home": null,
+"home_spread": 1.5,
+"home_spread_odds": -108,
+"open_home_spread": 1.5,
+"total": 46.5,
+"open_total": 41.5,
+"ml_away": -120,
+"ml_home": 101,
 "final": [
 14,
 20
@@ -1671,7 +1671,7 @@
 "home_spread": -15,
 "home_spread_odds": -110,
 "open_home_spread": -12.5,
-"total": 47.5,
+"total": 46.5,
 "open_total": 44.5,
 "ml_away": 490,
 "ml_home": -675,
@@ -2055,7 +2055,7 @@
 "away": "Patriots",
 "home": "Jets",
 "home_spread": -2.5,
-"home_spread_odds": -116,
+"home_spread_odds": -118,
 "open_home_spread": 6.5,
 "total": 40.5,
 "open_total": 40.5,
@@ -2092,7 +2092,7 @@
 "total": 41.5,
 "open_total": 45.5,
 "ml_away": -220,
-"ml_home": 180,
+"ml_home": 184,
 "final": null
 },
 {
