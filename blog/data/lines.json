@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T08:48:28Z",
+"updated": "2026-12-27T09:43:33Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -1641,8 +1641,8 @@
 "open_home_spread": -2.5,
 "total": 45.5,
 "open_total": 50.5,
-"ml_away": -102,
-"ml_home": -118,
+"ml_away": -100,
+"ml_home": -119,
 "final": null
 },
 {
@@ -2119,11 +2119,11 @@
 "away": "Buccaneers",
 "home": "Falcons",
 "home_spread": 3.5,
-"home_spread_odds": -114,
+"home_spread_odds": -115,
 "open_home_spread": 1.5,
 "total": 41,
 "open_total": 45.5,
-"ml_away": -178,
+"ml_away": -183,
 "ml_home": 150,
 "final": null
 },
