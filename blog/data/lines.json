@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T07:56:29Z",
+"updated": "2026-12-27T08:48:28Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -186,12 +186,12 @@
 "away": "West Florida",
 "home": "Tarleton St",
 "home_spread": -7.5,
-"home_spread_odds": -100,
+"home_spread_odds": -102,
 "open_home_spread": -8.5,
 "total": 143.5,
 "open_total": 142.5,
-"ml_away": 330,
-"ml_home": -455,
+"ml_away": 295,
+"ml_home": -400,
 "final": null
 },
 {
@@ -204,7 +204,7 @@
 "home_spread": -36.5,
 "home_spread_odds": -111,
 "open_home_spread": -38.5,
-"total": 149,
+"total": 149.5,
 "open_total": 148.5,
 "ml_away": null,
 "ml_home": null,
@@ -1717,12 +1717,12 @@
 "away": "Louisville",
 "home": "Auburn",
 "home_spread": -7.5,
-"home_spread_odds": -108,
+"home_spread_odds": -110,
 "open_home_spread": -1.5,
 "total": 49.5,
 "open_total": 53.5,
-"ml_away": 230,
-"ml_home": -285,
+"ml_away": 240,
+"ml_home": -300,
 "final": null
 },
 {
@@ -2119,12 +2119,12 @@
 "away": "Buccaneers",
 "home": "Falcons",
 "home_spread": 3.5,
-"home_spread_odds": -116,
+"home_spread_odds": -114,
 "open_home_spread": 1.5,
 "total": 41,
 "open_total": 45.5,
-"ml_away": -175,
-"ml_home": 148,
+"ml_away": -178,
+"ml_home": 150,
 "final": null
 },
 {
@@ -2151,11 +2151,11 @@
 "away": "Titans",
 "home": "Raiders",
 "home_spread": -3,
-"home_spread_odds": -105,
+"home_spread_odds": -107,
 "open_home_spread": -1.5,
 "total": 51.5,
 "open_total": 42.5,
-"ml_away": 131,
+"ml_away": 132,
 "ml_home": -156,
 "final": null
 },
@@ -2183,12 +2183,12 @@
 "away": "Jaguars",
 "home": "Cowboys",
 "home_spread": 3.5,
-"home_spread_odds": -115,
+"home_spread_odds": -118,
 "open_home_spread": -3,
 "total": 54.5,
 "open_total": 51.5,
 "ml_away": -190,
-"ml_home": 160,
+"ml_home": 155,
 "final": null
 },
 {
