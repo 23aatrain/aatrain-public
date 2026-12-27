@@ -1,5 +1,5 @@
 {
-"updated": "Sun Dec 27, 10:45 AM ET",
+"updated": "Sun Dec 27, 11:46 AM ET",
 "date": "2026-12-27",
 "games": [
 {
@@ -112,14 +112,14 @@
 }
 ],
 "line": 10.5,
-"odds": -130.0,
-"book": "theScore Bet",
+"odds": -135.0,
+"book": "Fanatics",
 "model": {
 "proj": 10.9,
 "min": 29.2,
 "p": 0.497,
 "push": 0.0,
-"ev": -0.121
+"ev": -0.135
 }
 }
 ],
@@ -205,14 +205,14 @@
 }
 ],
 "line": 14.5,
-"odds": -105.0,
+"odds": -115.0,
 "book": "BetMGM",
 "model": {
 "proj": 13.5,
 "min": 31.8,
 "p": 0.4,
 "push": 0.0,
-"ev": -0.218
+"ev": -0.252
 }
 }
 ],
@@ -438,14 +438,14 @@
 }
 ],
 "line": 5.5,
-"odds": -140.0,
-"book": "FanDuel",
+"odds": -135.0,
+"book": "Fanatics",
 "model": {
 "proj": 5.2,
 "min": 22.0,
 "p": 0.412,
 "push": 0.0,
-"ev": -0.295
+"ev": -0.284
 }
 }
 ],
