@@ -2,6 +2,25 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-27-ncaaf-recap",
+   "title": "A 7-7 half cashes in the Bronx; a freshman's three TDs sink the Under in Charlotte",
+   "writer": "penny",
+   "sport": "ncaaf",
+   "kind": "recap",
+   "date": "2026-12-27",
+   "published": "2026-12-27T17:21:34Z",
+   "summary": "AAtrain split Saturday's bowls: the Pinstripe Bowl 1H Under 23.5 won (+1.00u) at 7-7, and the JMU ML + Illinois-UNC Under parlay lost (-1.00u) when the Mayo Bowl reached 49.",
+   "games": [
+    "Virginia vs Northwestern",
+    "James Madison vs Pittsburgh",
+    "Illinois vs North Carolina"
+   ],
+   "aatrain_bets": [
+    "1H Under 23.5 -108 (Virginia vs Northwestern)",
+    "Parlay: James Madison ML + Illinois-UNC Under 46.5 +145"
+   ]
+  },
+  {
    "slug": "2026-12-26-ncaaf-bet-jmu-ml-unc-illinois-under-parlay",
    "title": "James Madison ML + Illinois-UNC Under 46.5: a bowl-day news parlay",
    "writer": "penny",
