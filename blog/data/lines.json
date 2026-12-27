@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T20:40:07Z",
+"updated": "2026-12-27T21:37:51Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -1637,12 +1637,12 @@
 "away": "Army",
 "home": "VA Tech",
 "home_spread": 2.5,
-"home_spread_odds": -104,
+"home_spread_odds": -103,
 "open_home_spread": -2.5,
 "total": 44.5,
 "open_total": 50.5,
-"ml_away": -145,
-"ml_home": 120,
+"ml_away": -147,
+"ml_home": 121,
 "final": null
 },
 {
@@ -1657,7 +1657,7 @@
 "open_home_spread": -6.5,
 "total": 50.5,
 "open_total": 50.5,
-"ml_away": 280,
+"ml_away": 275,
 "ml_home": -350,
 "final": null
 },
@@ -1706,7 +1706,7 @@
 "total": 60.5,
 "open_total": 55.5,
 "ml_away": 145,
-"ml_home": -176,
+"ml_home": -178,
 "final": null
 },
 {
@@ -1737,8 +1737,8 @@
 "open_home_spread": -2.5,
 "total": 45.5,
 "open_total": 46.5,
-"ml_away": 138,
-"ml_home": -165,
+"ml_away": 140,
+"ml_home": -167,
 "final": null
 },
 {
@@ -1753,8 +1753,8 @@
 "open_home_spread": 1.5,
 "total": 59.5,
 "open_total": 59.5,
-"ml_away": -118,
-"ml_home": -102,
+"ml_away": -115,
+"ml_home": -105,
 "final": null
 },
 {
@@ -1785,7 +1785,7 @@
 "open_home_spread": -4.5,
 "total": 49.5,
 "open_total": 50.5,
-"ml_away": 205,
+"ml_away": 200,
 "ml_home": -250,
 "final": null
 },
@@ -1834,7 +1834,7 @@
 "total": 43.5,
 "open_total": 43.5,
 "ml_away": 320,
-"ml_home": -385,
+"ml_home": -410,
 "final": null
 },
 {
@@ -1893,12 +1893,12 @@
 "away": "Memphis",
 "home": "LA Tech",
 "home_spread": 8.5,
-"home_spread_odds": -108,
+"home_spread_odds": -116,
 "open_home_spread": -3.5,
 "total": 55.5,
 "open_total": 58.5,
 "ml_away": -345,
-"ml_home": 260,
+"ml_home": 280,
 "final": null
 },
 {
@@ -2051,7 +2051,7 @@
 "id": 291057,
 "league": "nfl",
 "start": "2026-12-27T18:00:00.000Z",
-"status": "inprogress",
+"status": "complete",
 "away": "Patriots",
 "home": "Jets",
 "home_spread": -2.5,
@@ -2060,94 +2060,112 @@
 "total": 41,
 "open_total": 40.5,
 "ml_away": 115,
-"ml_home": -10000,
-"final": null
+"ml_home": -138,
+"final": [
+0,
+34
+]
 },
 {
 "id": 291058,
 "league": "nfl",
 "start": "2026-12-27T18:00:00.000Z",
-"status": "inprogress",
+"status": "complete",
 "away": "Browns",
 "home": "Ravens",
 "home_spread": -3,
-"home_spread_odds": 100,
+"home_spread_odds": -104,
 "open_home_spread": -10,
-"total": 32.5,
+"total": 42.5,
 "open_total": 43.5,
-"ml_away": 1820,
+"ml_away": 124,
 "ml_home": -145,
-"final": null
+"final": [
+20,
+23
+]
 },
 {
 "id": 291059,
 "league": "nfl",
 "start": "2026-12-27T18:00:00.000Z",
-"status": "inprogress",
+"status": "complete",
 "away": "Chargers",
 "home": "Dolphins",
-"home_spread": 6.5,
-"home_spread_odds": -158,
+"home_spread": 4.5,
+"home_spread_odds": -111,
 "open_home_spread": 7,
 "total": 42.5,
 "open_total": 45.5,
 "ml_away": -225,
-"ml_home": 525,
-"final": null
+"ml_home": 185,
+"final": [
+22,
+20
+]
 },
 {
 "id": 291062,
 "league": "nfl",
 "start": "2026-12-27T18:00:00.000Z",
-"status": "inprogress",
+"status": "complete",
 "away": "Cardinals",
 "home": "Saints",
-"home_spread": -15.5,
-"home_spread_odds": 110,
+"home_spread": -7.5,
+"home_spread_odds": -107,
 "open_home_spread": -5.5,
 "total": 44.5,
 "open_total": 44.5,
-"ml_away": 2222,
+"ml_away": 290,
 "ml_home": -373,
-"final": null
+"final": [
+16,
+41
+]
 },
 {
 "id": 291063,
 "league": "nfl",
 "start": "2026-12-27T18:00:00.000Z",
-"status": "inprogress",
+"status": "complete",
 "away": "Buccaneers",
 "home": "Falcons",
-"home_spread": 14.5,
-"home_spread_odds": -165,
+"home_spread": 3.5,
+"home_spread_odds": -120,
 "open_home_spread": 1.5,
 "total": 40.5,
 "open_total": 45.5,
-"ml_away": -10000,
+"ml_away": -179,
 "ml_home": 149,
-"final": null
+"final": [
+26,
+9
+]
 },
 {
 "id": 291064,
 "league": "nfl",
 "start": "2026-12-27T18:00:00.000Z",
-"status": "inprogress",
+"status": "complete",
 "away": "Panthers",
 "home": "Steelers",
 "home_spread": 3,
 "home_spread_odds": -111,
 "open_home_spread": -3.5,
-"total": 16.5,
+"total": 42.5,
 "open_total": 41.5,
-"ml_away": -3500,
+"ml_away": -175,
 "ml_home": 150,
-"final": null
+"final": [
+16,
+6
+]
 },
 {
 "id": 291065,
 "league": "nfl",
 "start": "2026-12-27T21:05:00.000Z",
-"status": "scheduled",
+"status": "inprogress",
 "away": "Titans",
 "home": "Raiders",
 "home_spread": -2.5,
@@ -2155,24 +2173,24 @@
 "open_home_spread": -1.5,
 "total": 52,
 "open_total": 42.5,
-"ml_away": 120,
-"ml_home": -148,
+"ml_away": 140,
+"ml_home": -184,
 "final": null
 },
 {
 "id": 291066,
 "league": "nfl",
 "start": "2026-12-27T21:25:00.000Z",
-"status": "scheduled",
+"status": "inprogress",
 "away": "49ers",
 "home": "Chiefs",
-"home_spread": 2.5,
-"home_spread_odds": -110,
+"home_spread": 1.5,
+"home_spread_odds": -114,
 "open_home_spread": -3,
-"total": 47.5,
+"total": 46.5,
 "open_total": 46.5,
-"ml_away": -132,
-"ml_home": 112,
+"ml_away": -130,
+"ml_home": 100,
 "final": null
 },
 {
@@ -2187,8 +2205,8 @@
 "open_home_spread": -3,
 "total": 56.5,
 "open_total": 51.5,
-"ml_away": -185,
-"ml_home": 154,
+"ml_away": -182,
+"ml_home": 150,
 "final": null
 },
 {
@@ -2203,8 +2221,8 @@
 "open_home_spread": -4.5,
 "total": 50.5,
 "open_total": 49.5,
-"ml_away": 230,
-"ml_home": -286,
+"ml_away": 235,
+"ml_home": -289,
 "final": null
 }
 ]
