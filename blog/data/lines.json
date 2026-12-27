@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T10:40:02Z",
+"updated": "2026-12-27T11:44:38Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -1637,11 +1637,11 @@
 "away": "Army",
 "home": "VA Tech",
 "home_spread": -1.5,
-"home_spread_odds": -109,
+"home_spread_odds": -113,
 "open_home_spread": -2.5,
 "total": 45.5,
 "open_total": 50.5,
-"ml_away": -100,
+"ml_away": -103,
 "ml_home": -119,
 "final": null
 },
@@ -1668,8 +1668,8 @@
 "status": "scheduled",
 "away": "E. Carolina",
 "home": "S. Carolina",
-"home_spread": -15,
-"home_spread_odds": -110,
+"home_spread": -14.5,
+"home_spread_odds": -112,
 "open_home_spread": -12.5,
 "total": 46.5,
 "open_total": 44.5,
@@ -1797,12 +1797,12 @@
 "away": "USC",
 "home": "Ole Miss",
 "home_spread": 1.5,
-"home_spread_odds": -113,
+"home_spread_odds": -112,
 "open_home_spread": 2.5,
-"total": 63.5,
+"total": 64.5,
 "open_total": 57.5,
-"ml_away": -118,
-"ml_home": -102,
+"ml_away": -122,
+"ml_home": 102,
 "final": null
 },
 {
