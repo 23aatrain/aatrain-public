@@ -1,5 +1,5 @@
 {
-"updated": "Sun Dec 27, 12:17 PM ET",
+"updated": "Sun Dec 27, 12:48 PM ET",
 "date": "2026-12-27",
 "games": [
 {
@@ -226,7 +226,7 @@
 "tip_et": "Sun Dec 27, 6:00 PM ET",
 "started": false,
 "props": [],
-"other_picks": 1
+"other_picks": 2
 },
 {
 "game": "Atlanta Hawks @ San Antonio Spurs",
@@ -398,7 +398,7 @@
 "src": "Action Network"
 }
 ],
-"other_picks": 0
+"other_picks": 1
 },
 {
 "game": "Memphis Grizzlies @ Los Angeles Lakers",
@@ -438,14 +438,14 @@
 }
 ],
 "line": 5.5,
-"odds": -125.0,
+"odds": -132.0,
 "book": "FanDuel",
 "model": {
 "proj": 5.2,
 "min": 22.0,
 "p": 0.412,
 "push": 0.0,
-"ev": -0.259
+"ev": -0.277
 }
 }
 ],
