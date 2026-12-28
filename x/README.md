@@ -48,7 +48,7 @@ draft.
 - **Every main post links back to the site** (Aidan, Dec 28 2026: "on the posts give a link back to my page"; this replaces the
   old no-links rule). One link per post, in the main post, counted as 23, after a short label. Use the page that matches:
   NFL bet `nfl.html`, college football `cfb.html`, college basketball `cbb.html`, UFC `ufc.html`, blog teaser
-  `blog.html?p=<slug>`, records or a mixed recap the home page, bracket `cbb-bracket.html`, NFL sim `nfl-sim.html`, You're the Ref
+  `blog.html?p=<slug>`, records or a mixed recap the home page, bracket `cbb-bracket.html`, player grades `<sport>-players.html#<position>`, NFL sim `nfl-sim.html`, You're the Ref
   `games.html`, all under https://aatrainsports.aatrain.workers.dev/ . Never write "link in bio".
 - No "21+" or "bet what you can afford" line (Aidan, Dec 14 2026: not needed).
 - Write it in your own words; never paste a blog paragraph.
@@ -82,12 +82,23 @@ python3 x/cards.py bracket pc out      # or: nfl
 Draft ids are `<date>-bracket` and `<date>-nflsim`, kinds `bracket` and `nflsim`. The picture goes on the first post. It says
 `skip` when nothing changed. These are model projections, not bets: never turn one into betting advice.
 
+## Player grades (daily, a different sport and position each day), Dec 28 2026
+
+Aidan asked for "a daily post about player grades, rotating each day". `python3 x/cards.py players pc out` picks the sport and
+position from the date (`ROTATION`: 14 days through NBA, men's and women's college hoops G/F/C and NHL C/LW/RW/D/G; a sport out of
+season is passed over) and makes the top 5 post plus a top 10 picture. Same pc clone as the model posts, with these files:
+`git sparse-checkout set --no-cone '/*-data/player_grades.json' '/*-data/profiles.json' '/*-data/grades.json' /cbb-data/rotations.json`.
+Draft id `<date>-players`, kind `players`. It ranks exactly as the site's player grade pages do. NBA and NHL pictures use the
+team's letters until logos are saved as `logos/nba/<team>.png` and `logos/nhl/<team>.png` (the script picks them up by itself).
+Never use player photos.
+
 ## Typing into X's composer (learned Dec 28 2026)
 
 X's editor drops or scrambles text when an emoji is typed in the same call as the rest: a first line went missing, and arrow
 lines came out with the wrong team next to each percentage. For any post with emoji or ⬆ ⬇: type the text up to the emoji, type
 the emoji in a call of its own, wait 1 second, press ctrl+End, then type the rest of that line. **Read the whole composer back
 and compare every line and number with the draft before clicking Post.** If it is wrong: ctrl+a, Delete, and type it again.
+Type every multi-line post **one line at a time, with Enter as its own key press**; a whole block typed in one call loses lines.
 A thread can be written in one go: "Add post" for each reply, then "Post all".
 
 ## You're the Ref poll (daily), Dec 28 2026

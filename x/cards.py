@@ -3,6 +3,7 @@
 
     python3 x/cards.py bracket <prop-card clone> <out dir>      daily bracketology update: today's bracket vs the last earlier day's
     python3 x/cards.py nfl     <prop-card clone> <out dir>      Monday NFL playoff odds: now vs the same time last week
+    python3 x/cards.py players <prop-card clone> <out dir> [sport pos]   daily player grades top 10; the date picks sport and position
 
 The clone needs history: git clone --shallow-since="10 days ago" (each older version is read with git show).
 Prints JSON {"skip": reason} or {"posts": [...], "lengths": [...], "image": path or null, "alt": text, "facts": {...}} and writes
@@ -214,7 +215,92 @@ def nfl(repo, outdir):
     finish(posts, facts, body, os.path.join(outdir, 'nfl-playoff-odds.png'), f'NFL playoff odds by team, {day}. Title favorite: {fav[0]} at {B[fav[0]]["ch"]:.0f}%.')
 
 
+# ---------- player grades (a different sport and position each day) ----------
+# 14 days: every position in the four sports with player grades once, never the same sport two days running
+ROTATION = [('nhl', 'C'), ('nba', 'G'), ('cbb', 'G'), ('nhl', 'D'), ('wcbb', 'G'), ('nba', 'F'), ('nhl', 'G'), ('cbb', 'F'), ('wcbb', 'F'), ('nhl', 'LW'), ('nba', 'C'), ('cbb', 'C'), ('nhl', 'RW'), ('wcbb', 'C')]
+DAY0 = datetime(2026, 12, 27).date()
+SPORT = {'nba': ('NBA', '🏀', '#NBA'), 'cbb': ("Men's college hoops", '🏀', '#CBB'), 'wcbb': ("Women's college hoops", '🏀', '#WCBB'), 'nhl': ('NHL', '🏒', '#NHL')}
+# (month, day) the grades mean something: from a few weeks into the season to the end of the regular season or tournament
+SEASON = {'nba': ((11, 10), (4, 12)), 'nhl': ((11, 1), (4, 16)), 'cbb': ((12, 1), (4, 6)), 'wcbb': ((12, 1), (4, 4))}
+POSN = {'G': 'guards', 'F': 'forwards', 'C': 'centers'}
+POSH = {'C': 'centers', 'LW': 'left wings', 'RW': 'right wings', 'D': 'defensemen', 'G': 'goalies'}
+
+
+def in_season(sp, d):
+    a, b = SEASON[sp]
+    return (d.month, d.day) >= a or (d.month, d.day) <= b
+
+
+def ranked(repo, sp, pos):
+    """Top players at a position, by the same rules as players.js (who is listed, one row per player, sorted by grade)."""
+    load = lambda f: json.load(open(os.path.join(repo, f'{sp}-data', f), encoding='utf-8'))
+    PG, out, need = load('player_grades.json'), {}, lambda games, share: max(3, -int(-share * games // 1))
+    def add(p, t, name, stats, away=False):
+        g = PG['p'].get(str(p['id']), {}).get('g')
+        if g is None or (p['id'] in out and out[p['id']]['gp'] >= p['gp']): return
+        out[p['id']] = {'n': p['n'], 't': t, 'team': name, 'g': g, 'gp': p['gp'], 'stats': stats, 'out': away}
+    bb = {'PG': 'G', 'SG': 'G', 'SF': 'F', 'PF': 'F'}
+    hoops = lambda p: [('PTS', f"{p['ppg']:.1f}"), ('REB', f"{p['rpg']:.1f}"), ('AST', f"{p['apg']:.1f}")]
+    if sp == 'cbb':
+        for t, x in load('rotations.json')['teams'].items():
+            for p in x['start'] + x['bench']:
+                if bb.get(p['pos'], p['pos']) == pos and p['gp'] >= need(x['gp'], .4) and p['mpg'] >= 10: add(p, t, t, hoops(p))
+    else:
+        names = {t['t']: (t['n'] if sp == 'wcbb' else t.get('sn') or t['n']) for t in load('grades.json')['g']}
+        for t, x in load('profiles.json')['prof'].items():
+            r = x.get('rot') or {}; games = r.get('games') or len(x.get('res') or [])
+            hurt = {i['n'] for i in x.get('inj') or [] if re.search(r'out|injured reserve|ir\b', i.get('st') or '', re.I)}
+            hurt |= {o[0] + '. ' + o.split(' ', 1)[1] for o in hurt if ' ' in o}
+            if sp == 'nhl' and pos == 'G':
+                for p in r.get('goalies') or []:
+                    if p['gs'] >= need(games, .25): add(p, t, names.get(t, t), [('GP', str(p['gp'])), ('SV%', f"{p['sv']:.3f}".lstrip('0')), ('GSAx', f"{p['gsax']:+.1f}" if p.get('gsax') is not None else '-')], p['n'] in hurt)
+            elif sp == 'nhl':
+                for p in r.get('players') or []:
+                    if {'L': 'LW', 'R': 'RW'}.get(p['pos'], p['pos']) == pos and p['gp'] >= need(games, .4): add(p, t, names.get(t, t), [('G', str(p['g'])), ('A', str(p['a'])), ('PTS', str(p['p']))], p['n'] in hurt)
+            else:
+                for p in r.get('players') or []:
+                    if bb.get(p['pos'], p['pos']) == pos and p['gp'] >= need(games, .4) and p['mpg'] >= 10: add(p, t, names.get(t, t), hoops(p), sp == 'nba' and p['n'] in hurt)
+    return PG['updated'], sorted(out.values(), key=lambda p: -p['g'])
+
+
+def players(repo, outdir, sp=None, pos=None):
+    now = datetime.now(ET); day = now.strftime('%b ') + str(now.day)
+    if not sp:
+        i = (now.date() - DAY0).days
+        pick = next((r for k in range(14) if in_season((r := ROTATION[(i + k) % 14])[0], now.date())), None)
+        if not pick: return print(json.dumps({'skip': 'none of the four sports is in season'}))
+        sp, pos = pick
+    updated, P = ranked(repo, sp, pos)
+    m = re.search(r'([A-Z][a-z]{2}) (\d+),', updated)
+    d = datetime.strptime(f'{m[1]} {m[2]} {now.year}', '%b %d %Y').date() if m else None
+    if d and d > now.date(): d = d.replace(year=now.year - 1)
+    if not d or (now.date() - d).days > 2: return print(json.dumps({'skip': f'the {sp} player grades are old (updated {updated})'}))
+    if len(P) < 10: return print(json.dumps({'skip': f'only {len(P)} {sp} {pos} players are graded'}))
+    name, emo, tag = SPORT[sp]; what = (POSH if sp == 'nhl' else POSN)[pos]
+    link = f'{SITE}{sp}-players.html#{pos.lower()}'
+    tail = f'\n\n(50 = average)\nFull list: {link}\n{tag}'
+    lines = [f"{i}. {p['n']}, {p['team']}: {p['g']:.1f}" for i, p in enumerate(P[:5], 1)]
+    head = f"Best {name[0].lower() + name[1:] if sp in ('cbb', 'wcbb') else name} {what} by our player grades, {day} {emo}\n\n"
+    while xlen(head + '\n'.join(lines) + tail) > LIMIT: lines.pop()   # never skip a name in the middle
+    p1 = head + '\n'.join(lines) + tail
+    if sp in ('cbb', 'wcbb'):
+        L = json.load(open(os.path.join(HERE, '..', 'cbb-data', 'logos.json'), encoding='utf-8'))
+        lg = lambda p: logo('cbb-data/logos/' + (L.get(p['t'], '') if sp == 'cbb' else p['t'] + '.png'))
+    else:   # logos/nba and logos/nhl aren't in the repo; the team's letters stand in until they are
+        lg = lambda p: logo(f"logos/{sp}/{p['t']}.png") if os.path.isfile(os.path.join(HERE, '..', 'logos', sp, p['t'] + '.png')) else f'<span class="lg ab">{esc(p["t"])}</span>'
+    rows = ''.join(f'<tr><td class="k">{i}</td><td class="l">{lg(p)}</td><td class="nm"><div>{esc(p["n"])}{" <i>OUT</i>" if p["out"] else ""}</div><small>{esc(p["team"])}</small></td>'
+                   + ''.join(f'<td>{v}</td>' for _, v in p['stats']) + f'<td class="gr">{p["g"]:.1f}</td></tr>' for i, p in enumerate(P[:10], 1))
+    css = ('<style>.pt td,.pt th{height:87px}.pt th{height:40px}.pt td.k{width:46px;color:#c3cae0;text-align:center}.pt td.l{width:82px;text-align:left}.pt td .lg{width:64px;height:64px;margin:0}.pt td .lg img{width:54px;height:54px}'
+           '.pt .ab{background:#2c2e52;font-size:30px}.pt td.nm{text-align:left;white-space:nowrap}.pt td.nm div{font-size:42px;line-height:1.05;max-width:540px;overflow:hidden;text-overflow:ellipsis}.pt small{font-size:30px;color:#c3cae0;line-height:1.05}.pt i{font-style:normal;font-size:30px;color:#ff8d8d}'
+           '.pt td.gr,.pt th.gr{width:140px;padding-right:8px}.pt td.gr{font:400 60px/1 B;color:#ffd25a}.pt tr:nth-child(2) td{border-top:0}</style>')
+    body = (css + f'<div class="top"><div><h1>{"Top " + what}</h1><div class="s">{esc(name)} · AAtrain player grades · {day}</div></div>{{LOGO}}</div>'
+            f'<div class="p"><table class="pt"><tr><th></th><th></th><th></th>{"".join(f"<th>{k}</th>" for k, _ in P[0]["stats"])}<th class="gr">Grade</th></tr>{rows}</table></div>'
+            '<div class="f"><span>50 = average, 70 = star</span><span>@AAtrainSports</span></div>')
+    facts = {'sport': sp, 'pos': pos, 'updated': updated, 'graded': len(P), 'top10': [[p['n'], p['team'], p['g'], dict(p['stats']), 'out' if p['out'] else ''] for p in P[:10]], 'page': link}
+    finish([p1], facts, body, os.path.join(outdir, 'players.png'), f'Top 10 {name} {what} by AAtrain player grade, {day}: ' + ', '.join(f"{p['n']} {p['g']:.1f}" for p in P[:10]) + '.')
+
+
 if __name__ == '__main__':
     kind, repo, out = sys.argv[1:4]
     os.makedirs(out, exist_ok=True)
-    {'bracket': bracket, 'nfl': nfl}[kind](repo, out)
+    {'bracket': bracket, 'nfl': nfl, 'players': players}[kind](repo, out, *sys.argv[4:])
