@@ -2,6 +2,55 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-28-nfl-recap",
+   "title": "Sunday graded: Walker under and Titans teaser win, Patriots shutout sinks the other, +0.30u",
+   "writer": "vic",
+   "sport": "nfl",
+   "kind": "recap",
+   "date": "2026-12-28",
+   "published": "2026-12-28T17:28:45Z",
+   "summary": "AAtrain's three Sunday NFL tickets went 2-1 for +0.30u: Kenneth Walker III stayed under 80.5 rushing yards and the TEN +8.5/KC +7.5 teaser won, while the NE +8.5/KC +8.5 teaser lost in a 34-0 Jets rout, taking the card to 31-27, +1.45u.",
+   "games": [
+    "SF @ KC",
+    "NE @ NYJ",
+    "TEN @ LV"
+   ],
+   "aatrain_bets": [
+    "Kenneth Walker III Under 80.5 Rushing Yards -110",
+    "Parlay: NE +8.5 + KC +8.5 -120",
+    "Parlay: TEN +8.5 + KC +7.5 -120"
+   ]
+  },
+  {
+   "slug": "2026-12-28-ncaab-preview",
+   "title": "Monday CBB: one Over in Conway, nothing fits the rule",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "preview",
+   "date": "2026-12-28",
+   "published": "2026-12-28T17:28:45Z",
+   "summary": "Eleven-game holiday slate: AAtrain's Stetson/Central Arkansas Over 156.5 gets the deep dive (model 158.5), no total fits the rule, and Texas Tech's Under is the closest miss.",
+   "games": [
+    "Charleston Southern @ Old Dominion",
+    "Gardner-Webb @ Kentucky",
+    "Jackson State @ Ole Miss",
+    "Campbell @ Mississippi State",
+    "Mississippi Valley State @ Texas Tech",
+    "Stetson @ Central Arkansas",
+    "UL Monroe @ Oklahoma",
+    "Washington State @ LSU",
+    "West Florida @ Tarleton State",
+    "Incarnate Word @ Arizona",
+    "Cornell @ Washington"
+   ],
+   "aatrain_bets": [
+    "Stetson/Central Arkansas Over 156.5 -100"
+   ],
+   "day_bets": [
+    "stetson at central arkansas|over|156.5|total"
+   ]
+  },
+  {
    "slug": "2026-12-27-ncaaf-recap",
    "title": "A 7-7 half cashes in the Bronx; a freshman's three TDs sink the Under in Charlotte",
    "writer": "penny",
