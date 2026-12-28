@@ -18,7 +18,7 @@ Discord before anything goes out. Two drafts a day:
 
 Secrets (never in this repo): GitHub `DISCORD_X_WEBHOOK`, `X_APPROVE_KEY`; Cloudflare worker `X_APPROVE_KEY` (same value),
 `X_API_KEY`, `X_API_SECRET`, `X_ACCESS_TOKEN`, `X_ACCESS_SECRET` (the X app's OAuth 1.0a keys with Read and Write).
-X bills about $0.015 per post and $0.20 per post with a link, so links stay out of posts (the site is in the bio).
+(Posting is from Chrome, so links cost nothing.)
 
 ## `x/queue.json`
 
@@ -44,7 +44,12 @@ draft.
   "lock", "guaranteed", "free money", "can't lose", no hype about returns.
 - **No analyst or tout names** (the public site keeps analysts anonymous). Model reasoning is fine.
 - Voice: confident, plain, a bit of personality, like a sharp friend. 1-2 emoji at most, 2-3 hashtags at most (e.g. #CBB
-  #GamblingX). No links in the posts. Player bets name the player and his team.
+  #GamblingX). Player bets name the player and his team.
+- **Every main post links back to the site** (Aidan, Dec 28 2026: "on the posts give a link back to my page"; this replaces the
+  old no-links rule). One link per post, in the main post, counted as 23, after a short label. Use the page that matches:
+  NFL bet `nfl.html`, college football `cfb.html`, college basketball `cbb.html`, UFC `ufc.html`, blog teaser
+  `blog.html?p=<slug>`, records or a mixed recap the home page, bracket `cbb-bracket.html`, NFL sim `nfl-sim.html`, You're the Ref
+  `games.html`, all under https://aatrainsports.aatrain.workers.dev/ . Never write "link in bio".
 - No "21+" or "bet what you can afford" line (Aidan, Dec 14 2026: not needed).
 - Write it in your own words; never paste a blog paragraph.
 
@@ -93,3 +98,19 @@ at most 25 characters; shorten one only without changing its meaning. Draft id `
 `{"day", "id", "choices"}`; when there is a ruling to post it is the draft's last item, prefixed "RULING FOR <play id>: " (not posted text).
 After posting, record it in `x/ref-posted.json` (newest first, keep 30): `{"day", "id", "sport", "url", "posted", "ruled": false}`;
 set `ruled` true once its ruling is up. Never give away the answer in the poll post.
+
+## Pictures (Dec 28 2026)
+
+X's feed shows a 680 px JPEG, so small type turns to mush. Every picture is square (1200 px drawn at 2x), with nothing under 30 px
+and only the headline facts; the detail lives on the linked page. Upload the PNG itself, never a screenshot of it.
+
+## Posting (every draft)
+
+Only after Aidan's clear yes in that run's chat. Load the Claude in Chrome tools in one ToolSearch (tabs_context_mcp,
+tabs_create_mcp, navigate, computer, read_page, find, get_page_text, file_upload, browser_batch, tabs_close_mcp) and the
+anthropic-skills:chrome-browser skill. In a new tab open https://x.com/home and check the account is @AAtrainSports; if it is
+signed out or another account, stop and tell him (never type a password or code). At https://x.com/compose/post type post 1 as in
+"Typing into X's composer", attach its picture with file_upload on the composer's hidden file input (origin https://x.com; the file
+must be in the session's starting folder), use "Add post" for each reply, read everything back against the draft, then click
+"Post all" once. Check the profile shows it once; never post twice. If a step fails twice, stop and say what posted. End with
+the link to post 1 and close the tab.

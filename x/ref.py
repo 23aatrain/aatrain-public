@@ -14,6 +14,7 @@ from cards import LIMIT, xlen
 
 TAG = {'nfl': '🏈 #NFL', 'nba': '🏀 #NBA', 'nhl': '🏒 #NHL', 'mlb': '⚾ #MLB', 'pga': '⛳ #PGATour', 'lax': '🥍 #Lacrosse'}
 SEASON = {'nfl': (9, 10, 11, 12, 1, 2), 'nba': (10, 11, 12, 1, 2, 3, 4, 5, 6), 'nhl': (10, 11, 12, 1, 2, 3, 4, 5, 6), 'mlb': (3, 4, 5, 6, 7, 8, 9, 10), 'pga': (1, 2, 3, 4, 5, 6, 7, 8), 'lax': (2, 3, 4, 5, 6, 7, 8)}
+GAME = 'https://aatrainsports.aatrain.workers.dev/games.html'
 RANK = ['nfl', 'nba', 'nhl', 'mlb', 'pga', 'lax']
 
 
@@ -32,6 +33,9 @@ def poll(repo, last=''):
         text = f"You're the Ref {TAG[p['sport']]}\n\n{p['setup']}\n\n{p['after']}"
         long = [o for o in p['options'] if xlen(o) > 25]
         out.append({'day': n, 'id': p['id'], 'sport': p['sport'], 'post': text, 'length': xlen(text), 'choices': p['options'], 'choices_too_long': long, 'post_too_long': xlen(text) > LIMIT, 'captions': [c[2] for c in p.get('caps', [])]})
+    for d in out:   # link to the game when it fits; the ruling always carries it
+        linked = d['post'] + f'\n\nToday\'s other five: {GAME}'
+        if xlen(linked) <= LIMIT: d['post'], d['length'] = linked, xlen(linked)
     out.sort(key=lambda d: (d['sport'] == last, now.month not in SEASON[d['sport']], bool(d['choices_too_long']) + d['post_too_long'], RANK.index(d['sport'])))
     return {'day': n, 'plays': out}
 
@@ -40,8 +44,9 @@ def ruling(repo, n, pid):
     p = next(x for x in plays(repo, n) if x['id'] == pid)
     ans = p['options'][p['answer']]
     base = f"The ruling: {ans} ✅\n\n{p['why']}"
-    text = base + f"\n\n{p['law']}"
-    if xlen(text) > LIMIT: text = base
+    link = f'\n\nPlay today\'s: {GAME}'
+    text = base + f"\n\n{p['law']}" + link
+    if xlen(text) > LIMIT: text = base + link
     return {'day': int(n), 'id': pid, 'answer': ans, 'post': text, 'length': xlen(text), 'too_long': xlen(text) > LIMIT, 'why': p['why'], 'law': p['law'], 'twist': p.get('twist')}
 
 

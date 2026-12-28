@@ -45,32 +45,34 @@ def versions(repo, path, days=12):
             git(repo, 'log', f'--since={days} days ago', '--format=%H %cI', '--', path).splitlines())]
 
 
-CSS = '''@font-face{font-family:B;src:url(data:font/woff2;base64,%s)}@font-face{font-family:C;src:url(data:font/woff2;base64,%s)}
-*{margin:0;box-sizing:border-box}body{width:1600px;height:%dpx;background:#0c0d1c;color:#f4f6fb;font:700 25px/1 C;padding:34px 44px;position:relative;overflow:hidden}
-body:before{content:"";position:absolute;inset:0 0 auto;height:10px;background:#e8212e}
-h1{font:400 66px/1 B;letter-spacing:.02em}.s{color:#aab2c8;font-size:25px;margin-top:6px;letter-spacing:.02em}.top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:20px}.top svg{height:92px;width:auto}
-.g{display:grid;gap:20px}.p{background:#1a1b33;border:1px solid #2c2e52;border-radius:14px;padding:14px 18px}.p h2{font:400 36px/1 B;color:#ff8a3d;letter-spacing:.04em;margin-bottom:8px}
-.r{display:flex;gap:10px;align-items:center;height:%dpx;border-top:1px solid #262846;white-space:nowrap}.r .n{width:32px;color:#aab2c8;text-align:right;flex:none}.r .t{flex:1;overflow:hidden;text-overflow:ellipsis}
-.u{color:#3ddc97}.d{color:#ff7b7b}.w{color:#ffd25a}.f{position:absolute;left:44px;right:44px;bottom:22px;display:flex;justify-content:space-between;color:#aab2c8;font-size:23px}
-table{width:100%%;border-collapse:collapse}td,th{text-align:right;padding:0 8px;height:48px;font-size:27px;border-top:1px solid #262846}th{color:#aab2c8;font-size:22px;border:0;height:28px}td:first-child,th:first-child{text-align:left}'''
+SITE = 'https://aatrainsports.aatrain.workers.dev/'
+SIZE = 1200   # square, drawn at 2x. X's feed shows a 680 px JPEG, so nothing smaller than 30 px here
+CSS = """@font-face{font-family:B;src:url(data:font/woff2;base64,%s)}@font-face{font-family:C;src:url(data:font/woff2;base64,%s)}
+*{margin:0;box-sizing:border-box}html{background:#0c0d1c}body{width:1200px;height:1200px;background:#0c0d1c;color:#fff;font:700 38px/1 C;padding:44px 40px 0;position:relative;overflow:hidden}
+body:before{content:"";position:absolute;inset:0 0 auto;height:14px;background:#e8212e}
+h1{font:400 88px/1 B;letter-spacing:.01em}.s{color:#c3cae0;font-size:33px;margin-top:4px}.top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:24px}.top svg{height:104px;width:auto}
+.g{display:grid;gap:20px}.p{background:#1a1b33;border-radius:16px;padding:16px 22px}.p h2{font:400 46px/1 B;color:#ff8a3d;letter-spacing:.03em;margin-bottom:4px}
+.r{display:flex;gap:14px;align-items:center;height:47px;white-space:nowrap;font-size:40px;line-height:1.2}.r .n{width:24px;color:#c3cae0;text-align:right;flex:none}.r .t{flex:1;overflow:hidden;text-overflow:ellipsis}
+.u{color:#3ddc97}.d{color:#ff8d8d}.w{color:#ffd25a}.b{font-size:36px;line-height:1.22}.f{position:absolute;left:40px;right:40px;bottom:26px;display:flex;justify-content:space-between;color:#c3cae0;font-size:30px}
+table{width:100%%;border-collapse:collapse}td,th{text-align:right;padding:0 4px;height:98px;font-size:42px;border-top:2px solid #2c2e52}th{color:#c3cae0;font-size:31px;border:0;height:44px}td:first-child,th:first-child{text-align:left}"""
 
 
-def picture(body, out, height, row=33):
+def picture(body, out):
     from playwright.sync_api import sync_playwright
     b = lambda n: base64.b64encode(open(os.path.join(HERE, 'fonts', n), 'rb').read()).decode()
-    css = CSS % (b('bebas-neue-latin-400-normal.woff2'), b('barlow-condensed-latin-700-normal.woff2'), height, row)
+    css = CSS % (b('bebas-neue-latin-400-normal.woff2'), b('barlow-condensed-latin-700-normal.woff2'))
     logo = open(os.path.join(HERE, '..', 'aatrain-sports-logo.svg'), encoding='utf-8').read()
     with sync_playwright() as p:
         exe = next((e for e in ('/usr/bin/google-chrome', '/usr/bin/chromium') if os.path.exists(e)), None)
         br = p.chromium.launch(executable_path=exe, args=['--no-sandbox'])
-        g = br.new_page(viewport={'width': 1600, 'height': height})
+        g = br.new_page(viewport={'width': SIZE, 'height': SIZE}, device_scale_factor=2)
         g.set_content(f'<!doctype html><meta charset="utf-8"><style>{css}</style>' + body.replace('{LOGO}', logo)); g.wait_for_timeout(500)
         g.screenshot(path=out); br.close()
 
 
-def finish(posts, facts, body, out, height, alt, row=33):
+def finish(posts, facts, body, out, alt):
     img = None
-    try: picture(body, out, height, row); img = out
+    try: picture(body, out); img = out
     except Exception as e: facts['image_error'] = str(e)[:300]
     print(json.dumps({'posts': posts, 'lengths': [xlen(p) for p in posts], 'image': img, 'alt': alt, 'facts': facts}, ensure_ascii=False, indent=1))
 
@@ -121,7 +123,7 @@ def bracket(repo, outdir):
     if outs: lines.append('Out: ' + some(outs))
     if up: lines.append('⬆ ' + ', '.join(map(seedmv, up[:3])))
     if dn: lines.append('⬇ ' + ', '.join(map(seedmv, dn[:3])))
-    p1 = fit(f'Bracketology, {day} 🏀 What changed since {since}:\n', lines, '\n\n#MarchMadness #CBB')
+    p1 = fit(f'Bracketology, {day} 🏀 What changed since {since}:\n', lines, f'\n\nFull bracket: {SITE}cbb-bracket.html\n#MarchMadness')
     bb = lambda k: ', '.join(t['team'] for t in new['bubble'][k])
     l2 = ['Last four in: ' + bb('last_four_in'), 'First four out: ' + bb('first_four_out')]
     if odds: l2 += ['', 'Tournament odds:'] + [f'{t} {a:.0f}% → {b:.0f}%' + (f' ({res(t)})' if res(t) else '') for t, a, b in odds[:4]]
@@ -131,21 +133,18 @@ def bracket(repo, outdir):
         m = mv.get(t, 0); return f'<span class="{"u" if m > 0 else "d"}">{"▲" if m > 0 else "▼"}{abs(m)}</span>' if m else ''
     cols = ''
     for r in new['regions']:
-        rows = ''
-        for s in sorted(r['slots'], key=lambda s: s['seed']):
-            ts = [t['team'] for t in s['ff']] if 'ff' in s else [s['team']]
-            size = ' style="font-size:19px"' if len(ts) > 1 else ''
-            rows += f'<div class="r"><span class="n">{s["seed"]}</span><span class="t"{size}>' + ' / '.join(esc(t) + (' ' + tag(t) if len(ts) > 1 else '') for t in ts) + '</span>' + (tag(ts[0]) if len(ts) == 1 else '') + '</div>'
+        rows = ''.join(f'<div class="r"><span class="n">{s["seed"]}</span><span class="t">{esc(s["team"])}</span>{tag(s["team"])}</div>' for s in sorted(r['slots'], key=lambda s: s['seed']) if s['seed'] <= 4 and 'team' in s)
         cols += f'<div class="p"><h2>{esc(r["name"])}</h2>{rows}</div>'
     names = lambda k: ', '.join(esc(t['team']) for t in new['bubble'][k])
-    body = (f'<div class="top"><div><h1>Projected NCAA tournament</h1><div class="s">AAtrain model bracketology · {day} · {new["field"]} teams · ▲▼ seed change since {since}</div></div>{{LOGO}}</div>'
-            f'<div class="g" style="grid-template-columns:repeat(4,1fr)">{cols}</div>'
-            f'<div class="g" style="grid-template-columns:repeat(3,1fr);margin-top:20px;font-size:23px;line-height:1.3">'
-            + ''.join(f'<div class="p"><h2 style="font-size:28px;margin-bottom:4px">{h}</h2>{v}</div>' for h, v in (('Last four in', names('last_four_in')), ('First four out', names('first_four_out')), ('Dropped out', ', '.join(map(esc, outs)) or 'Nobody')))
-            + f'</div><div class="f"><span>{new["sims"]:,} simulated seasons. A projection of Selection Sunday, not today\'s standings.</span><span>@AAtrainSports</span></div>')
+    box = lambda h, v, c='': f'<div class="p b"><h2 class="{c}" style="font-size:38px">{h}</h2>{v}</div>'
+    body = (f'<div class="top"><div><h1>Bracketology</h1><div class="s">{day} · AAtrain model · top 4 seeds</div></div>{{LOGO}}</div>'
+            f'<div class="g" style="grid-template-columns:1fr 1fr">{cols}'
+            + box('New in', ', '.join(map(esc, ins[:3])) or 'Nobody', 'u') + box('Dropped out', ', '.join(map(esc, outs[:3])) or 'Nobody', 'd')
+            + box('Last four in', names('last_four_in')) + box('First four out', names('first_four_out'))
+            + '</div><div class="f"><span>Projection from 2,000 simulated seasons</span><span>@AAtrainSports</span></div>'.replace('2,000', f'{new["sims"]:,}'))
     facts = {'today': new['updated'], 'compared_with': old['updated'], 'in': ins, 'out': outs, 'seed_moves': {t: [A[t]['seed'], B[t]['seed'], res(t)] for t in up + dn},
              'odds_moves': [[t, a, b, res(t)] for t, a, b in odds], 'one_seeds': ones, 'title_odds_top5': [[t['team'], t['champ']] for t in sorted(new['odds'], key=lambda t: -t['champ'])[:5]], 'bids': new['multi_bid'][:7]}
-    finish([p1, p2], facts, body, os.path.join(outdir, 'bracket.png'), 930, f'Projected {new["field"]}-team NCAA tournament bracket by region, {day}. One seeds: ' + ', '.join(ones) + '.')
+    finish([p1, p2], facts, body, os.path.join(outdir, 'bracket.png'), f'Projected {new["field"]}-team NCAA tournament, top four seeds by region, {day}. One seeds: ' + ', '.join(ones) + '. Last four in: ' + bb('last_four_in') + '.')
 
 
 # ---------- NFL playoff odds ----------
@@ -180,23 +179,23 @@ def nfl(repo, outdir):
     day = now.strftime('%b ') + str(now.day)
     sg = lambda v: ('+' if v > 0 else '-') + f'{abs(v):.0f}'
     p1 = fit(f'NFL playoff sim, {day} 🏈 Title odds after 20,000 runs:\n', [f"{i}. {t} {B[t]['ch']:.0f}%" + (f" ({sg(dl(t, 'ch'))})" if t in A and abs(dl(t, 'ch')) >= 1 else '') for i, t in enumerate(fav[:6], 1)],
-             ('\n\n(change from last Monday)' if A else '') + '\n#NFL #NFLPlayoffs')
+             ('\n\n(change from last Monday)' if A else '\n') + f'\nFull sim: {SITE}nfl-sim.html\n#NFLPlayoffs')
     posts = [p1]
     if left and po:
         posts.append(fit('Biggest moves in playoff odds this week:\n', [f"{'⬆' if dl(t, 'po') > 0 else '⬇'} {t} {A[t]['po']:.0f}% → {B[t]['po']:.0f}% ({B[t]['rec']})" for t in po[:6]]))
     def tbl(c):
-        ts = sorted((t for t in B if B[t]['conf'] == c), key=lambda t: (-B[t]['po'], -B[t]['ch']))[:10]
+        ts = sorted((t for t in B if B[t]['conf'] == c), key=lambda t: (-B[t]['po'], -B[t]['ch']))[:8]
         r = ''
         for t in ts:
             d = dl(t, 'po'); k = f'<td class="{"u" if d > 0 else "d"}">{"▲" if d > 0 else "▼"}{abs(d):.0f}</td>' if abs(d) >= 1 else '<td></td>'
             pc = lambda v: '100%' if v >= 99.95 else '&gt;99%' if v >= 99.5 else '0%' if v < .05 else '&lt;1%' if v < .5 else f'{v:.0f}%'
-            r += f'<tr><td>{esc(t)}</td><td>{esc(B[t]["rec"])}</td><td>{pc(B[t]["po"])}</td>{k}<td>{pc(B[t]["one"])}</td><td>{pc(B[t]["sb"])}</td><td class="w">{pc(B[t]["ch"])}</td></tr>'
-        return f'<div class="p"><h2>{c}</h2><table><tr><th>Team</th><th>Record</th><th>Playoffs</th><th>Week</th><th>1 seed</th><th>Super Bowl</th><th>Champ</th></tr>{r}</table></div>'
-    body = (f'<div class="top"><div><h1>NFL playoff odds</h1><div class="s">AAtrain model · {day}' + (f' · {left} regular-season games left' if left else '') + (' · Week = change in playoff odds since last Monday' if A else '') + '</div></div>{LOGO}</div>'
-            f'<div class="g" style="grid-template-columns:1fr 1fr">{tbl("AFC")}{tbl("NFC")}</div><div class="f"><span>20,000 simulated seasons from the model\'s team grades.</span><span>@AAtrainSports</span></div>')
+            r += f'<tr><td>{esc(t)}</td><td>{pc(B[t]["po"])}</td>{k}<td class="w">{pc(B[t]["ch"])}</td></tr>'
+        return f'<div class="p"><h2>{c}</h2><table><tr><th>Team</th><th>Playoffs</th><th>Week</th><th>Title</th></tr>{r}</table></div>'
+    body = (f'<div class="top"><div><h1>NFL playoff odds</h1><div class="s">{day} · AAtrain model' + (' · Week = change since last Monday' if A else '') + '</div></div>{LOGO}</div>'
+            f'<div class="g" style="grid-template-columns:1fr 1fr">{tbl("AFC")}{tbl("NFC")}</div><div class="f"><span>20,000 simulated seasons</span><span>@AAtrainSports</span></div>')
     facts = {'sim_saved': vs[0][1].astimezone(ET).strftime('%a %b %d %I:%M %p ET'), 'compared_with': prev[1].astimezone(ET).strftime('%a %b %d %I:%M %p ET') if A else None, 'games_left': left,
              'title_odds': [[t, B[t]['ch'], round(dl(t, 'ch'), 1)] for t in fav[:10]], 'playoff_moves': [[t, A[t]['po'], B[t]['po'], B[t]['rec']] for t in po], 'title_moves': [[t, A[t]['ch'], B[t]['ch']] for t in ch]}
-    finish(posts, facts, body, os.path.join(outdir, 'nfl-playoff-odds.png'), 800, f'NFL playoff odds by team, {day}. Title favorite: {fav[0]} at {B[fav[0]]["ch"]:.0f}%.')
+    finish(posts, facts, body, os.path.join(outdir, 'nfl-playoff-odds.png'), f'NFL playoff odds by team, {day}. Title favorite: {fav[0]} at {B[fav[0]]["ch"]:.0f}%.')
 
 
 if __name__ == '__main__':

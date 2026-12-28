@@ -10,9 +10,9 @@ to the main site carry over. A change that no longer matches the main site's cod
 import glob, json, os, re, shutil, sys, unicodedata
 
 SRC, OUT = sys.argv[1], sys.argv[2]
-SKIP_TOP = {'.git', 'x', '.github', 'tools', 'README.md', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'about.html', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'maker.html', 'golf-data', 'golfers',   # golf data and photos load live from the main site (public.js)
+SKIP_TOP = {'.git', 'x', '.github', 'tools', 'README.md', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'about.html', 'og-card.png', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'maker.html', 'golf-data', 'golfers',   # golf data and photos load live from the main site (public.js)
             'experts.json', 'experts.js', 'blog-requests', 'blog-it.js', 'blog-drafts', 'blog-editor.html'}
-OWN = {'x', 'public.js', 'public-names.js', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'about.html', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'tools', '.github', '.git', 'README.md', '.nojekyll'}   # this repo's own files
+OWN = {'x', 'public.js', 'public-names.js', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'about.html', 'og-card.png', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'tools', '.github', '.git', 'README.md', '.nojekyll'}   # this repo's own files
 SKIP_FILES = ['nfl-data/expert_props_log.csv']
 SITE = 'https://aatrainsports.aatrain.workers.dev/'
 
@@ -275,7 +275,7 @@ def main():
             og = ('<script src="public-names.js"></script><script src="public.js"></script>'
                   f'<meta property="og:title" content="{title}"><meta property="og:site_name" content="AAtrain Sports">'
                   f'{head}<meta property="og:description" content="{desc}">'
-                  f'<meta property="og:image" content="{SITE}aatrain-sports-logo.png"><meta name="twitter:card" content="summary">')
+                  f'<meta property="og:image" content="{SITE}og-card.png"><meta name="twitter:card" content="summary_large_image">')
             t, n = re.subn(r'(<head[^>]*>)', lambda m: m.group(1) + '\n' + og, t, count=1, flags=re.I)
             if not n: warn.append(f'{f}: no <head>')
             # analyst lists change weekly: always the main site's copy
