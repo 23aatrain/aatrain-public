@@ -2,6 +2,20 @@
   "note": "Drafts for the AAtrain Sports X account, newest first. Written by scheduled Claude runs; see x/README.md. Nothing here is posted until Aidan presses Post on the review page linked in Discord.",
   "drafts": [
     {
+      "id": "2026-12-28-pm",
+      "kind": "play",
+      "title": "Play: Stetson/Central Arkansas Over 156.5 -100 (CBB)",
+      "created": "2026-12-28T21:24:28Z",
+      "posts": [
+        "Tonight's play 🏀\n\nStetson at Central Arkansas Over 156.5 (-100), 7:30 PM ET in Conway.\n\nThe model has this one landing in the high 150s, and we got the opener before the market moved to 157.5.\n\nFull breakdown: https://aatrainsports.aatrain.workers.dev/blog.html?p=2026-12-28-ncaab-preview\n\n#CBB #GamblingX",
+        "Why the model likes it: its total was 159.7 at bet time and 158.5 on this morning's run, both over 156.5. Central Arkansas is 6-0 at home and scores in bunches; Stetson allows 80.3 a game and is 0-9 on the road. The risk: a 13.5-point spread and garbage time.",
+        "CBB 24-22, +0.16u (since Dec 1)."
+      ],
+      "bets": [
+        "Stetson/Central Arkansas Over 156.5 -100"
+      ]
+    },
+    {
       "id": "2026-12-28-am",
       "kind": "recap",
       "title": "Morning recap: NFL 2-1 +0.30u",
