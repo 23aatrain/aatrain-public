@@ -249,7 +249,8 @@
         'Bets and records on this site are AAtrain’s own, shown in units. Analyst picks are counted anonymously from public pick trackers. ' +
         '<br><a href="index.html" style="color:inherit">Home</a> \u00b7 <a href="about.html" style="color:inherit">About</a> \u00b7 ' +
         '<a href="about.html#privacy" style="color:inherit">Privacy</a> \u00b7 <a href="about.html#terms" style="color:inherit">Terms</a> \u00b7 ' +
-        '<a href="about.html#help" style="color:inherit">Gambling help</a>';
+        '<a href="about.html#help" style="color:inherit">Gambling help</a> \u00b7 ' +
+        '<a href="https://x.com/AAtrainSports" target="_blank" rel="noopener" style="color:inherit">@AAtrainSports on X</a>';
       document.body.appendChild(f);
     }
     if (!framed && CARD_PAGES.test(PAGE) && !document.getElementById('pubBar')) {
