@@ -238,7 +238,7 @@ def ranked(repo, sp, pos):
     def add(p, t, name, stats, away=False):
         g = PG['p'].get(str(p['id']), {}).get('g')
         if g is None or (p['id'] in out and out[p['id']]['gp'] >= p['gp']): return
-        out[p['id']] = {'n': p['n'], 't': t, 'team': name, 'g': g, 'gp': p['gp'], 'stats': stats, 'out': away}
+        out[p['id']] = {'n': p['n'], 't': t, 'team': name, 'g': g, 'gp': p['gp'], 'stats': stats, 'out': away, 'tie': p.get('gsc') or 0}
     bb = {'PG': 'G', 'SG': 'G', 'SF': 'F', 'PF': 'F'}
     hoops = lambda p: [('PTS', f"{p['ppg']:.1f}"), ('REB', f"{p['rpg']:.1f}"), ('AST', f"{p['apg']:.1f}")]
     if sp == 'cbb':
@@ -260,7 +260,7 @@ def ranked(repo, sp, pos):
             else:
                 for p in r.get('players') or []:
                     if bb.get(p['pos'], p['pos']) == pos and p['gp'] >= need(games, .4) and p['mpg'] >= 10: add(p, t, names.get(t, t), hoops(p), sp == 'nba' and p['n'] in hurt)
-    return PG['updated'], sorted(out.values(), key=lambda p: -p['g'])
+    return PG['updated'], sorted(out.values(), key=lambda p: (-p['g'], -p['tie']))
 
 
 def players(repo, outdir, sp=None, pos=None):
