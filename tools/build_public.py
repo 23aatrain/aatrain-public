@@ -167,6 +167,25 @@ def public_howgo(t):
         keep = [s for s in sents if not HOWGO_DROP.search(s) and not (PUBLIC_RX and PUBLIC_RX.search(s))]
         return '<div class="howgo"><b>How it plays out: ' + head + '</b><p>' + ' '.join(keep) + '</p></div>'
     return re.sub(r'<div class="howgo"><b>How it plays out: (.*?)</b><p>(.*?)</p></div>', fix, t, flags=re.S)
+def ufc_units(t):
+    """UFC Edge Sheet, "My bet history": units instead of dollars on the public site (Aidan, Dec 28 2026). 1 unit = $100 on the main site.
+    Runs on every sync, so the weekly rebuilds of the page stay in units here. The last table keeps its columns (P/L is only hidden,
+    since it would repeat Units), because the home page and x/records.py read Result and Units by position."""
+    m = re.search(r'<!--BET-HISTORY-->.*?<!--/BET-HISTORY-->', t, re.S)
+    if not m: return t
+    b = m.group(0)
+    b = b.replace(' 1 unit = $100.', '')
+    b = re.sub(r'(<div class="muted">)[+\-\u2212][\d.]+u · (ROI )', r'\1\2', b)      # the units now stand in the big number
+    b = re.sub(r'\$([\d,]+(?:\.\d+)?)', lambda x: f"{float(x[1].replace(',', '')) / 100:.2f}u", b)
+    def last(x):
+        head, rows = x[1], x[2]
+        head = head.replace('<th class="num">P/L</th>', '<th class="num" hidden>P/L</th>')
+        def row(r):
+            c = re.findall(r'<td[^>]*>.*?</td>', r[0], re.S)
+            return r[0].replace(c[4] + c[5], c[4].replace('<td', '<td hidden', 1) + c[5]) if len(c) == 6 else r[0]
+        return head + re.sub(r'<tr>.*?</tr>', row, rows, flags=re.S)
+    b = re.sub(r'(<summary>Every bet \(\d+\)</summary>.*?</thead>)(.*?</table>)', last, b, flags=re.S)
+    return t[:m.start()] + b + t[m.end():]
 PUBLIC_RX = None
 
 # Search titles and descriptions (Dec 28 2026). Pages listed here also get a canonical address and go in sitemap.xml;
@@ -251,7 +270,7 @@ def main():
     PUBLIC_RX = re.compile(r'(?<![A-Za-z])(' + '|'.join(map(re.escape, sorted(_all, key=len, reverse=True))) + r')(?![A-Za-z])') if _all else None
     _pe = os.path.join(OUT, 'ufc-edge.html')
     if os.path.exists(_pe):
-        _t = open(_pe, encoding='utf-8').read(); open(_pe, 'w', encoding='utf-8').write(public_howgo(_t))
+        _t = open(_pe, encoding='utf-8').read(); open(_pe, 'w', encoding='utf-8').write(ufc_units(public_howgo(_t)))
     warn = []
     for f, edits in EDITS.items():
         p = os.path.join(OUT, f)
