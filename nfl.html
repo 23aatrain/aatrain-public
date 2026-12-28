@@ -240,7 +240,7 @@ body::after{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;back
   <section class="done" id="doneWrap" aria-label="Graded this week" hidden><h2>Graded this week</h2><p class="dsum" id="doneSum"></p><div class="slips" id="slipsDone"></div></section>
   <footer>
     <span>Live stats come from ESPN and refresh every 30 seconds. The tick mark on each bar is the line.</span>
-    <span>The rule: one bet per game. An expert's Under in rushing yards, receiving yards, completions or tackles + assists at -150 or better, within a point of the expert's line; if a game has none, an expert's Over that the model rates 6+ points better. Player props are half a unit (to win $50); spreads, totals, team totals and moneylines are 1 unit (to win $100).</span>
+    <span>The rule: one bet per game. An expert's Under in rushing yards, receiving yards, completions or tackles + assists at -150 or better, within a point of the expert's line; if a game has none, an expert's Over that the model rates 6+ points better. Player props are half a unit; spreads, totals, team totals and moneylines are 1 unit.</span>
     <span>"Playable to" is the worst price that still fits the rule. Percentages are the price as an implied win chance.</span>
     <span>"Why this bet" explains the pick: what the model expected and what the expert said, where their write-up was available. When you add a bet from the pre-game board you can write your own reason too; it shows first.</span>
     <span>For entertainment, not betting advice. Bet only what you can afford to lose.</span>
@@ -1576,7 +1576,7 @@ start();
       const det = ab.closest('details'); if (det.nextElementSibling && det.nextElementSibling.classList.contains('addform')) return;
       const { bet } = resolve(ab.dataset), noLine = bet.stat === 'Moneyline' || bet.stat === 'Anytime TD' || bet.stat === 'Touchdowns';
       const f = document.createElement('div'); f.className = 'addform'; f.dataset.k = ab.dataset.k; f.dataset.g = ab.dataset.g; f.dataset.i = ab.dataset.i;
-      // Your own book, price and bet size (Nov 23 2026): prefilled with the best price found and a bet that wins $50 (player props) or $100 (game lines); change any of them.
+      // Your own book, price and bet size (Nov 23 2026): prefilled with the best price found and a bet that wins half a unit (player props) or 1 unit (game lines); change any of them.
       f.innerHTML = `<div class="row"><label>Book <input name="book" value="${esc(bet.book)}" placeholder="Sportsbook"></label>${noLine ? '' : `<label>${esc(bet.stat === 'Spread' ? bet.side : bet.side)} <input name="line" inputmode="decimal" value="${esc(bet.line)}"></label>`}<label>Odds <input name="odds" inputmode="numeric" value="${esc(isNaN(bet.odds) ? '' : am(bet.odds))}"></label><label>Risk (units) <input name="stake" inputmode="decimal" value="${esc(isNaN(bet.stake) ? '' : (bet.stake / 100).toFixed(2))}"></label></div>` +
         `<label class="whyrow">Why this bet (your reason, optional)<textarea name="why" rows="2" placeholder="Your own reason for the bet"></textarea></label><label class="auto"><input type="checkbox" name="auto" checked>Also include the model and expert notes</label>` +
         `<div class="row"><span class="stk"></span><button type="button" class="go">${window.nflConnected() ? 'Add and log it' : 'Add to my card'}</button><button type="button" class="cx">Cancel</button></div><div class="msg"></div>`;
@@ -1620,7 +1620,7 @@ start();
   const num = v => parseFloat(String(v || '').replace(/^\+/, '').replace(/[$,]/g, ''));
   function read(f, base) {
     const v = n => { const i = f.querySelector(`input[name=${n}]`); return i ? i.value.trim() : ''; };
-    const line = f.querySelector('input[name=line]') ? num(v('line')) : base.line, odds = num(v('odds')), stake = num(v('stake')) * 100;   // the form is in units (1u = $100 to win); the sheet keeps the dollar stake
+    const line = f.querySelector('input[name=line]') ? num(v('line')) : base.line, odds = num(v('odds')), stake = num(v('stake')) * 100;   // the form is in units; the sheet keeps the stake
     if (!v('book') || isNaN(line) || isNaN(odds) || Math.abs(odds) < 100 || !(stake > 0)) return null;
     const edge = base.pGrade != null ? +((base.pGrade - brk(odds)) * 100).toFixed(1) : base.edge;
     return Object.assign(base, { book: v('book'), line, odds, stake: +stake.toFixed(2), edge });
@@ -1628,7 +1628,7 @@ start();
   const toWin = (st, o) => st * (o > 0 ? o / 100 : 100 / -o);
   function upd(f, src) {
     const o = num(f.querySelector('input[name=odds]').value), si = f.querySelector('input[name=stake]');
-    if (src !== 'stake' && !si.dataset.touched && !isNaN(o) && Math.abs(o) >= 100) si.value = (stakeOf(o, f.dataset.k === 'l' ? LINE_WIN : PROP_WIN) / 100).toFixed(2);   // follows the odds (to win $100 on game lines, $50 on props) until you type a bet size
+    if (src !== 'stake' && !si.dataset.touched && !isNaN(o) && Math.abs(o) >= 100) si.value = (stakeOf(o, f.dataset.k === 'l' ? LINE_WIN : PROP_WIN) / 100).toFixed(2);   // follows the odds (to win 1 unit on game lines, half on props) until you type a bet size
     const st = num(si.value) * 100;
     f.querySelector('.stk').textContent = isNaN(o) || Math.abs(o) < 100 || !(st > 0) ? '' : `Risk ${(st / 100).toFixed(2)}u to win ${(toWin(st, o) / 100).toFixed(2)}u`;
   }

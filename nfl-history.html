@@ -150,7 +150,7 @@ function parseCSV(t){ const rows=[]; let r=[], f='', q=false; for (let i=0;i<t.l
 const PUB = "https://docs.google.com/spreadsheets/d/e/2PACX-1vRFDjXnJ_DHrTGWyx9-s4oyjqhQHyQ2ZCoBw_Iwkm2ZP2RylC5r2nt_t9eIWGHy7rTfx0FFplBZOcb2/pub";
 const HISTORY_URL = PUB + "?gid=1001&single=true&output=csv";
 // Props tab (this week's card) until the Tuesday run moves them to Props History; until then they are added here from the
-// Props tab, skipping any already in history, with units worked out from the stake (1 unit = $100) and the odds.
+// Props tab, skipping any already in history, with units worked out from the stake and the odds.
 const FEED_URL = PUB + "?gid=0&single=true&output=csv";
 const betKeyH = r => [r.date, r.player, r.side, r.line, r.stat].map(x => String(x || '').trim().toLowerCase()).join('|');
 function fromFeed(feed, hist){
