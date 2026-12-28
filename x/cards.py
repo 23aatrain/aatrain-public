@@ -51,10 +51,12 @@ CSS = """@font-face{font-family:B;src:url(data:font/woff2;base64,%s)}@font-face{
 *{margin:0;box-sizing:border-box}html{background:#0c0d1c}body{width:1200px;height:1200px;background:#0c0d1c;color:#fff;font:700 38px/1 C;padding:44px 40px 0;position:relative;overflow:hidden}
 body:before{content:"";position:absolute;inset:0 0 auto;height:14px;background:#e8212e}
 h1{font:400 88px/1 B;letter-spacing:.01em}.s{color:#c3cae0;font-size:33px;margin-top:4px}.top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:24px}.top svg{height:104px;width:auto}
-.g{display:grid;gap:20px}.p{background:#1a1b33;border-radius:16px;padding:16px 22px}.p h2{font:400 46px/1 B;color:#ff8a3d;letter-spacing:.03em;margin-bottom:4px}
+.g{display:grid;gap:20px}.p{background:#1a1b33;border-radius:16px;padding:16px 18px;min-width:0}.p h2{font:400 46px/1 B;color:#ff8a3d;letter-spacing:.03em;margin-bottom:4px}
 .r{display:flex;gap:14px;align-items:center;height:47px;white-space:nowrap;font-size:40px;line-height:1.2}.r .n{width:24px;color:#c3cae0;text-align:right;flex:none}.r .t{flex:1;overflow:hidden;text-overflow:ellipsis}
+.lg{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:10px;background:#fff;flex:none;vertical-align:middle}.lg img{width:38px;height:38px;object-fit:contain}td:first-child{white-space:nowrap}td .lg{width:52px;height:52px;margin:-6px 10px 0 0}td .lg img{width:43px;height:43px}
+.r .lg{width:42px;height:42px}.r .lg img{width:35px;height:35px}.b .lg{margin:0 10px 0 0;width:40px;height:40px}.b .lg img{width:33px;height:33px}.b .i{display:inline-block;white-space:nowrap;width:50%%;overflow:hidden;text-overflow:ellipsis;height:46px;line-height:46px;font-size:33px}
 .u{color:#3ddc97}.d{color:#ff8d8d}.w{color:#ffd25a}.b{font-size:36px;line-height:1.22}.f{position:absolute;left:40px;right:40px;bottom:26px;display:flex;justify-content:space-between;color:#c3cae0;font-size:30px}
-table{width:100%%;border-collapse:collapse}td,th{text-align:right;padding:0 4px;height:98px;font-size:42px;border-top:2px solid #2c2e52}th{color:#c3cae0;font-size:31px;border:0;height:44px}td:first-child,th:first-child{text-align:left}"""
+table{width:100%%;border-collapse:collapse}td,th{text-align:right;padding:0 3px;height:98px;font-size:40px;border-top:2px solid #2c2e52}th{color:#c3cae0;font-size:31px;border:0;height:44px}td:first-child,th:first-child{text-align:left}"""
 
 
 def picture(body, out):
@@ -68,6 +70,17 @@ def picture(body, out):
         g = br.new_page(viewport={'width': SIZE, 'height': SIZE}, device_scale_factor=2)
         g.set_content(f'<!doctype html><meta charset="utf-8"><style>{css}</style>' + body.replace('{LOGO}', logo)); g.wait_for_timeout(500)
         g.screenshot(path=out); br.close()
+
+
+def logo(path):
+    """A team logo from this repo on a white chip (dark logos vanish on the dark card); an empty chip when there is none."""
+    f = os.path.join(HERE, '..', path)
+    src = base64.b64encode(open(f, 'rb').read()).decode() if path and os.path.isfile(f) else ''
+    return '<span class="lg">' + (f'<img src="data:image/png;base64,{src}">' if src else '') + '</span>'
+
+
+NFL = dict(zip('Cardinals Falcons Ravens Bills Panthers Bears Bengals Browns Cowboys Broncos Lions Packers Texans Colts Jaguars Chiefs Rams Chargers Raiders Dolphins Vikings Patriots Saints Giants Jets Eagles Steelers Seahawks 49ers Buccaneers Titans Commanders'.split(),
+               'ARI ATL BAL BUF CAR CHI CIN CLE DAL DEN DET GB HOU IND JAX KC LA LAC LV MIA MIN NE NO NYG NYJ PHI PIT SEA SF TB TEN WAS'.split()))
 
 
 def finish(posts, facts, body, out, alt):
@@ -131,15 +144,18 @@ def bracket(repo, outdir):
     def tag(t):
         if t in ins: return '<span class="w">NEW</span>'
         m = mv.get(t, 0); return f'<span class="{"u" if m > 0 else "d"}">{"▲" if m > 0 else "▼"}{abs(m)}</span>' if m else ''
+    L = json.load(open(os.path.join(HERE, '..', 'cbb-data', 'logos.json'), encoding='utf-8'))
+    cl = lambda t: logo('cbb-data/logos/' + L[t] if t in L else '')
+    lst = lambda ts: ''.join(f'<span class="i">{cl(t)}{esc(t)}</span>' for t in ts) or 'Nobody'
     cols = ''
     for r in new['regions']:
-        rows = ''.join(f'<div class="r"><span class="n">{s["seed"]}</span><span class="t">{esc(s["team"])}</span>{tag(s["team"])}</div>' for s in sorted(r['slots'], key=lambda s: s['seed']) if s['seed'] <= 4 and 'team' in s)
+        rows = ''.join(f'<div class="r"><span class="n">{s["seed"]}</span>{cl(s["team"])}<span class="t">{esc(s["team"])}</span>{tag(s["team"])}</div>' for s in sorted(r['slots'], key=lambda s: s['seed']) if s['seed'] <= 4 and 'team' in s)
         cols += f'<div class="p"><h2>{esc(r["name"])}</h2>{rows}</div>'
-    names = lambda k: ', '.join(esc(t['team']) for t in new['bubble'][k])
+    names = lambda k: lst([t['team'] for t in new['bubble'][k]])
     box = lambda h, v, c='': f'<div class="p b"><h2 class="{c}" style="font-size:38px">{h}</h2>{v}</div>'
     body = (f'<div class="top"><div><h1>Bracketology</h1><div class="s">{day} · AAtrain model · top 4 seeds</div></div>{{LOGO}}</div>'
             f'<div class="g" style="grid-template-columns:1fr 1fr">{cols}'
-            + box('New in', ', '.join(map(esc, ins[:3])) or 'Nobody', 'u') + box('Dropped out', ', '.join(map(esc, outs[:3])) or 'Nobody', 'd')
+            + box('New in', lst(ins[:2]), 'u') + box('Dropped out', lst(outs[:2]), 'd')
             + box('Last four in', names('last_four_in')) + box('First four out', names('first_four_out'))
             + '</div><div class="f"><span>Projection from 2,000 simulated seasons</span><span>@AAtrainSports</span></div>'.replace('2,000', f'{new["sims"]:,}'))
     facts = {'today': new['updated'], 'compared_with': old['updated'], 'in': ins, 'out': outs, 'seed_moves': {t: [A[t]['seed'], B[t]['seed'], res(t)] for t in up + dn},
@@ -189,7 +205,7 @@ def nfl(repo, outdir):
         for t in ts:
             d = dl(t, 'po'); k = f'<td class="{"u" if d > 0 else "d"}">{"▲" if d > 0 else "▼"}{abs(d):.0f}</td>' if abs(d) >= 1 else '<td></td>'
             pc = lambda v: '100%' if v >= 99.95 else '&gt;99%' if v >= 99.5 else '0%' if v < .05 else '&lt;1%' if v < .5 else f'{v:.0f}%'
-            r += f'<tr><td>{esc(t)}</td><td>{pc(B[t]["po"])}</td>{k}<td class="w">{pc(B[t]["ch"])}</td></tr>'
+            r += f'<tr><td>{logo('logos/nfl/' + NFL.get(t, '') + '.png')}{esc(t)}</td><td>{pc(B[t]["po"])}</td>{k}<td class="w">{pc(B[t]["ch"])}</td></tr>'
         return f'<div class="p"><h2>{c}</h2><table><tr><th>Team</th><th>Playoffs</th><th>Week</th><th>Title</th></tr>{r}</table></div>'
     body = (f'<div class="top"><div><h1>NFL playoff odds</h1><div class="s">{day} · AAtrain model' + (' · Week = change since last Monday' if A else '') + '</div></div>{LOGO}</div>'
             f'<div class="g" style="grid-template-columns:1fr 1fr">{tbl("AFC")}{tbl("NFC")}</div><div class="f"><span>20,000 simulated seasons</span><span>@AAtrainSports</span></div>')
