@@ -54,3 +54,17 @@ draft.
   (nfl.csv, cfb.csv, cbb.csv, ufc.csv; check `status.json` first). Record columns (`rec_w`, `rec_l`, `rec_p`, `rec_units`)
   are on the first data row of each file. The site's home page track record is at https://aatrainsports.aatrain.workers.dev/.
 - Blog posts: `blog/index.json` in this repo (newest first; `summary`, `aatrain_bets`, `writer`); post text in `blog/posts/`.
+
+## Model posts: bracketology (daily) and NFL playoff odds (Mondays), Dec 28 2026
+
+Aidan asked for a daily March Madness bracket post showing what changed, and an NFL playoff sim post every Monday.
+`x/cards.py` works out the changes from the model's saved versions in prop-card, writes the posts and draws the picture:
+
+```
+git clone --filter=blob:none --no-checkout --shallow-since="10 days ago" https://github.com/23aatrain/prop-card pc
+cd pc && git sparse-checkout set --no-cone /cbb-data/bracket.json /nfl-sim.html && git checkout main && cd ..
+python3 x/cards.py bracket pc out      # or: nfl
+```
+
+Draft ids are `<date>-bracket` and `<date>-nflsim`, kinds `bracket` and `nflsim`. The picture goes on the first post. It says
+`skip` when nothing changed. These are model projections, not bets: never turn one into betting advice.
