@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T23:37:23Z",
+"updated": "2026-12-28T01:10:11Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -45,7 +45,7 @@
 "away": "Charleston So",
 "home": "Old Dominion",
 "home_spread": -12.5,
-"home_spread_odds": -115,
+"home_spread_odds": -114,
 "open_home_spread": -16.5,
 "total": 144.5,
 "open_total": 144.5,
@@ -113,8 +113,8 @@
 "open_home_spread": -16.5,
 "total": 153.5,
 "open_total": 154.5,
-"ml_away": 1100,
-"ml_home": -2500,
+"ml_away": 1239,
+"ml_home": -3000,
 "final": null
 },
 {
@@ -125,7 +125,7 @@
 "away": "MS Valley St",
 "home": "Texas Tech",
 "home_spread": -36.5,
-"home_spread_odds": -105,
+"home_spread_odds": -106,
 "open_home_spread": -36.5,
 "total": 135.5,
 "open_total": 135.5,
@@ -156,13 +156,13 @@
 "status": "scheduled",
 "away": "UL Monroe",
 "home": "Oklahoma",
-"home_spread": -27,
-"home_spread_odds": -112,
+"home_spread": -27.5,
+"home_spread_odds": -110,
 "open_home_spread": -24.5,
 "total": 144.5,
 "open_total": 144.5,
 "ml_away": 3300,
-"ml_home": -10000,
+"ml_home": -13344,
 "final": null
 },
 {
@@ -189,7 +189,7 @@
 "away": "West Florida",
 "home": "Tarleton St",
 "home_spread": -6.5,
-"home_spread_odds": -110,
+"home_spread_odds": -115,
 "open_home_spread": -8.5,
 "total": 143.5,
 "open_total": 142.5,
@@ -225,8 +225,8 @@
 "open_home_spread": -12.5,
 "total": 159.5,
 "open_total": 160.5,
-"ml_away": 750,
-"ml_home": -1200,
+"ml_away": 775,
+"ml_home": -1250,
 "final": null
 },
 {
@@ -349,11 +349,11 @@
 "away": "Syracuse",
 "home": "Florida St",
 "home_spread": 1.5,
-"home_spread_odds": -113,
+"home_spread_odds": -112,
 "open_home_spread": -1.5,
-"total": 159.5,
+"total": 158.5,
 "open_total": 160.5,
-"ml_away": -119,
+"ml_away": -120,
 "ml_home": -100,
 "final": null
 },
@@ -1640,12 +1640,12 @@
 "away": "Army",
 "home": "VA Tech",
 "home_spread": 3.5,
-"home_spread_odds": -114,
+"home_spread_odds": -117,
 "open_home_spread": -2.5,
 "total": 44.5,
 "open_total": 50.5,
-"ml_away": -156,
-"ml_home": 130,
+"ml_away": -165,
+"ml_home": 138,
 "final": null
 },
 {
@@ -1672,7 +1672,7 @@
 "away": "E. Carolina",
 "home": "S. Carolina",
 "home_spread": -14.5,
-"home_spread_odds": -110,
+"home_spread_odds": -108,
 "open_home_spread": -12.5,
 "total": 47.5,
 "open_total": 44.5,
@@ -1752,7 +1752,7 @@
 "away": "Miami (FL)",
 "home": "Utah",
 "home_spread": 1.5,
-"home_spread_odds": -113,
+"home_spread_odds": -117,
 "open_home_spread": 1.5,
 "total": 59.5,
 "open_total": 59.5,
@@ -1788,7 +1788,7 @@
 "open_home_spread": -4.5,
 "total": 49.5,
 "open_total": 50.5,
-"ml_away": 200,
+"ml_away": 205,
 "ml_home": -250,
 "final": null
 },
@@ -1804,7 +1804,7 @@
 "open_home_spread": 2.5,
 "total": 64.5,
 "open_total": 57.5,
-"ml_away": -122,
+"ml_away": -120,
 "ml_home": 102,
 "final": null
 },
@@ -2168,7 +2168,7 @@
 "id": 291065,
 "league": "nfl",
 "start": "2026-12-27T21:05:00.000Z",
-"status": "inprogress",
+"status": "complete",
 "away": "Titans",
 "home": "Raiders",
 "home_spread": -2.5,
@@ -2176,25 +2176,31 @@
 "open_home_spread": -1.5,
 "total": 52,
 "open_total": 42.5,
-"ml_away": 1560,
-"ml_home": -9900,
-"final": null
+"ml_away": 120,
+"ml_home": -145,
+"final": [
+10,
+16
+]
 },
 {
 "id": 291066,
 "league": "nfl",
 "start": "2026-12-27T21:25:00.000Z",
-"status": "inprogress",
+"status": "complete",
 "away": "49ers",
 "home": "Chiefs",
 "home_spread": 1.5,
-"home_spread_odds": -112,
+"home_spread_odds": -110,
 "open_home_spread": -3,
-"total": 33.5,
+"total": 47.5,
 "open_total": 46.5,
-"ml_away": 125,
-"ml_home": 100,
-"final": null
+"ml_away": -119,
+"ml_home": -100,
+"final": [
+9,
+20
+]
 },
 {
 "id": 291067,
@@ -2204,12 +2210,12 @@
 "away": "Jaguars",
 "home": "Cowboys",
 "home_spread": 3,
-"home_spread_odds": -103,
+"home_spread_odds": -105,
 "open_home_spread": -3,
 "total": 56.5,
 "open_total": 51.5,
-"ml_away": -180,
-"ml_home": 150,
+"ml_away": -175,
+"ml_home": 143,
 "final": null
 },
 {
