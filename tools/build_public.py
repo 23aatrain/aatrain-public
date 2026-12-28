@@ -40,7 +40,7 @@ EDITS = {
 }
 EDITS['lines.html'].append(('<p class="hint">No bets yet. Add some above.</p>',
     '<p class="hint">No bets yet. Type one above, like <b>Duke -12.5</b>, and tap Add bets. Or open Upcoming games and tap a game to see every line.</p>'))
-EDITS.setdefault('cfb-history.html', []).append(("From your CFB Bets 2026 sheet, Week 11 on.", "These bets start at Week 11. The full-season record is on the <a href=\"index.html#record\">home page</a>."))
+EDITS.setdefault('cfb-history.html', []).append(("From your CFB Bets 2026 sheet, Week 11 on.", "These bets start at Week 11 of 2026, when AAtrain began using the AI models for college football. Earlier bets aren’t included."))
 EDITS['best-lines.js'] = [   # NBA and NHL potential bets: best line only at the visitor's books (Dec 16 2026)
     (re.compile(r"const BOOKS = (\{69:'FanDuel'[^}]*\});"), r"const BOOKS = window.publicBooks ? window.publicBooks() : \1;"),
     ("No book is at a playable price right now", "None of your books is at a playable price right now"),

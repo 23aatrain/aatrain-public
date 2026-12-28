@@ -40,7 +40,7 @@ draft.
 - **Units only, never dollars.** The feeds' `note` columns can carry dollar amounts ("To win $47.74 on $20"): never use them.
 - **Only AAtrain's real bets**, exactly as on his card (team or player and team, line, odds, book optional). Never invent a bet,
   never tout a bet that isn't on his card, and only bets his card already lists (he only bets what the model calls +EV).
-- **Honest results.** Report losses and losing records plainly, with the real numbers from the feeds (record and units). No
+- **Honest results.** Report losses and losing records plainly, with the real numbers (records from `x/records.py`). No
   "lock", "guaranteed", "free money", "can't lose", no hype about returns.
 - **No analyst or tout names** (the public site keeps analysts anonymous). Model reasoning is fine.
 - Voice: confident, plain, a bit of personality, like a sharp friend. 1-2 emoji at most, 2-3 hashtags at most (e.g. #CBB
@@ -48,11 +48,19 @@ draft.
 - No "21+" or "bet what you can afford" line (Aidan, Dec 14 2026: not needed).
 - Write it in your own words; never paste a blog paragraph.
 
+## Records (Aidan, Dec 28 2026)
+
+Only give records from when he started betting that sport with the AI models and the site: NFL Nov 19, CFB Week 11, CBB Dec 1,
+UFC Nov 14. `python3 x/records.py` works them out and prints a ready line for each. **Always say the start** ("since Week 11");
+never call one of these "season", "season so far", "all-time" or "every bet", and never use cfb.csv's rec_* columns (they count
+bets from before the models). Losing records since the start are still reported plainly. If someone asks on X, the answer is
+that earlier bets were before the models and aren't in the record.
+
 ## Data
 
 - Bets and records (no dollar columns): `https://raw.githubusercontent.com/23aatrain/prop-card/bet-feeds-data/<file>?t=<unix>`
   (nfl.csv, cfb.csv, cbb.csv, ufc.csv; check `status.json` first). Record columns (`rec_w`, `rec_l`, `rec_p`, `rec_units`)
-  are on the first data row of each file. The site's home page track record is at https://aatrainsports.aatrain.workers.dev/.
+  are on the first data row of each file, but **take records only from `python3 x/records.py`** (see Records). The site's home page track record is at https://aatrainsports.aatrain.workers.dev/.
 - Blog posts: `blog/index.json` in this repo (newest first; `summary`, `aatrain_bets`, `writer`); post text in `blog/posts/`.
 
 ## Model posts: bracketology (daily) and NFL playoff odds (Mondays), Dec 28 2026

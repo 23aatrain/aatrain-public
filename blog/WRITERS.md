@@ -102,6 +102,13 @@ In a recap, put the result first: `> **AAtrain's bet:** **Navy ML -122** · **WI
 If AAtrain has no bets on the slate yet, say so in one sentence under that heading. List them in `aatrain_bets` too.
 AAtrain's bets are the ones in the sport's bet feed (the sheet the sport's bet card reads); nothing else gets the callout.
 
+## Records (Aidan, Dec 28 2026)
+
+Any record of AAtrain's bets starts when he began betting that sport with the AI models: NFL Nov 19, college football Week 11,
+college basketball Dec 1, UFC Nov 14 (all 2026). Run `python3 x/records.py` in this repo for the numbers, and say the start each
+time ("26-18, +10.26u since Week 11"). Never call it the season record, and never use the college football feed's `rec_*`
+columns: they include bets from before the models. A losing record since the start is still reported plainly.
+
 ## Kinds
 
 - **Preview** (one per sport per slate): every game the model covers on the slate, by the sport's writer, in their voice.

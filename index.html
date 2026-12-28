@@ -46,8 +46,6 @@ h2.sec{font-family:var(--display);font-weight:400;font-size:34px;letter-spacing:
 .rc .u{font-family:var(--display);font-size:40px;line-height:1;margin:4px 0 2px}
 .rc .u.up{color:var(--up)} .rc .u.down{color:var(--down)}
 .rc .m{color:var(--muted);font-size:14px}
-.rc .full{margin-top:8px;padding-top:8px;border-top:1px solid var(--line);font-size:14px;font-weight:600}
-.rc .full b.up{color:var(--up)} .rc .full b.down{color:var(--down)}
 .how{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
 .how a{display:flex;flex-direction:column;text-decoration:none;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
 .how a:hover{border-color:var(--accent)}
@@ -104,11 +102,11 @@ iframe.probe{position:absolute;width:1px;height:1px;left:-9999px;border:0;visibi
   <h2 class="sec" id="record">Track record</h2>
   <div class="rec" id="rec">
     <a class="rc" href="nfl-history.html" data-src="nfl-history.html" data-since="Nov 19"><div class="lg">🏈 NFL</div><div class="u">…</div><div class="m">Loading…</div></a>
-    <a class="rc" href="cfb-history.html" data-src="cfb-history.html" data-since="Week 11" data-season="https://raw.githubusercontent.com/23aatrain/prop-card/bet-feeds-data/cfb.csv"><div class="lg">🏟️ College football</div><div class="u">…</div><div class="m">Loading…</div></a>
+    <a class="rc" href="cfb-history.html" data-src="cfb-history.html" data-since="Week 11"><div class="lg">🏟️ College football</div><div class="u">…</div><div class="m">Loading…</div></a>
     <a class="rc" href="cbb-history.html" data-src="cbb-history.html" data-since="Dec 1"><div class="lg">🏀 College basketball</div><div class="u">…</div><div class="m">Loading…</div></a>
     <a class="rc" href="ufc.html#history" data-ufc="ufc.html" data-since="Nov 14"><div class="lg">🥊 UFC</div><div class="u">…</div><div class="m">Loading…</div></a>
   </div>
-  <p class="sub" style="font-size:14px;margin:8px 0 0">Units won or lost on graded bets since the date on each card. Tap a sport for its bets.</p>
+  <p class="sub" style="font-size:14px;margin:8px 0 0">Each record starts when AAtrain began betting that sport with these AI models; earlier bets aren't included. Tap a sport for its bets.</p>
   <a class="resume on" href="tracker.html" style="margin-top:16px"><div><small>Free · no account</small><b>Track your own bets</b><div style="color:var(--muted);font-size:14px">Record, units, ROI and closing line value. Grades itself from final scores.</div></div><span class="go" aria-hidden="true">→</span></a>
 
   <h2 class="sec">Start here</h2>
@@ -236,19 +234,6 @@ iframe.probe{position:absolute;width:1px;height:1px;left:-9999px;border:0;visibi
       } catch (e) {}
       if (!done && tries > 60) { clearInterval(poll); show('\u2013', 'Open the UFC page for results'); f.remove(); }
     }, 500);
-  });
-
-  // A card whose record starts mid-season also shows the full-season record, live from the bet card's feed (its first data row)
-  [].forEach.call(document.querySelectorAll('.rc[data-season]'), function (card) {
-    var line = document.createElement('div'); line.className = 'full'; line.textContent = 'Full season: loading\u2026'; card.appendChild(line);
-    fetch(card.dataset.season + '?t=' + Math.floor(Date.now() / 3e5)).then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(function (t) {
-      var L = t.split(/\r?\n/), split = function (s) { return (s.match(/("([^"]|"")*"|[^,]*)(,|$)/g) || []).map(function (x) { return x.replace(/,$/, '').replace(/^"|"$/g, '').trim(); }); };
-      var h = split(L[0]), v = split(L[1]), get = function (k) { return v[h.indexOf(k)]; };
-      var w = +get('rec_w'), l = +get('rec_l'), p = +get('rec_p') || 0, u = parseFloat(get('rec_units'));
-      if (!(w + l > 0) || isNaN(u)) throw 0;
-      line.textContent = 'Full season: ' + w + '-' + l + (p ? '-' + p : '') + ', ';
-      var b = document.createElement('b'); b.className = u > 0 ? 'up' : u < 0 ? 'down' : ''; b.textContent = (u > 0 ? '+' : u < 0 ? '\u2212' : '') + Math.abs(u).toFixed(2) + 'u'; line.appendChild(b);
-    }).catch(function () { line.textContent = 'Full-season record could not load. This card starts at ' + card.dataset.since + '.'; });
   });
 
   // Track record: each sport's Bet history page works out its own record; read its summary tiles from a hidden copy.
