@@ -99,6 +99,9 @@ lines came out with the wrong team next to each percentage. For any post with em
 the emoji in a call of its own, wait 1 second, press ctrl+End, then type the rest of that line. **Read the whole composer back
 and compare every line and number with the draft before clicking Post.** If it is wrong: ctrl+a, Delete, and type it again.
 Type every multi-line post **one line at a time, with Enter as its own key press**; a whole block typed in one call loses lines.
+What worked (Dec 28 2026): when the first line has an emoji in it, words typed before the emoji vanish, so type the emoji first, then
+the rest, and add the opening words last with ctrl+Home. In a list with ⬆ ⬇, type each line's text first, then press Home and add the arrow.
+Wait 1 second around every emoji.
 A thread can be written in one go: "Add post" for each reply, then "Post all".
 
 ## You're the Ref poll (daily), Dec 28 2026
