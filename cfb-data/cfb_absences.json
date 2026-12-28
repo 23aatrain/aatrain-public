@@ -903,15 +903,6 @@
     },
     {
       "team": "Oklahoma State",
-      "player": "Tate Romney",
-      "pos": "LB",
-      "reason": "injury",
-      "source": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
-      "first_seen": "2026-12-18T12:00:00Z",
-      "note": "questionable on SBR tracker; missed the last 4 regular-season games (old injury)"
-    },
-    {
-      "team": "Oklahoma State",
       "player": "Louie Canepa",
       "pos": "C",
       "reason": "transfer portal reported",
@@ -4429,6 +4420,14 @@
       "source": "https://www.on3.com/teams/nebraska-cornhuskers/news/with-key-linebackers-out-rhule-emphasizes-prove-it-time-for-reserves/",
       "first_seen": "2026-12-27T19:22:00Z",
       "note": "starting LB; not with the team in Tampa (Husker Corner Dec 27 19:22 UTC, expected portal entry); On3 Dec 27 and Cornhuskers Wire Dec 28: out for the ReliaQuest Bowl"
+    },
+    {
+      "team": "Houston",
+      "player": "Khalil Laufau",
+      "reason": "transfer portal",
+      "source": "https://sports.yahoo.com/college-football/articles/oregon-houston-bring-mostly-full-223734907.html",
+      "first_seen": "2026-12-26T22:37:00Z",
+      "note": "starting DL, set to enter the portal; not expected to play in the Alamo Bowl (San Antonio Express-News, Dec 26)"
     }
   ]
 }
