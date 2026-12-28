@@ -40,6 +40,7 @@ EDITS = {
 }
 EDITS['lines.html'].append(('<p class="hint">No bets yet. Add some above.</p>',
     '<p class="hint">No bets yet. Type one above, like <b>Duke -12.5</b>, and tap Add bets. Or open Upcoming games and tap a game to see every line.</p>'))
+EDITS.setdefault('cfb-history.html', []).append(("From your CFB Bets 2026 sheet, Week 11 on.", "These bets start at Week 11. The full-season record is on the <a href=\"index.html#record\">home page</a>."))
 EDITS['best-lines.js'] = [   # NBA and NHL potential bets: best line only at the visitor's books (Dec 16 2026)
     (re.compile(r"const BOOKS = (\{69:'FanDuel'[^}]*\});"), r"const BOOKS = window.publicBooks ? window.publicBooks() : \1;"),
     ("No book is at a playable price right now", "None of your books is at a playable price right now"),
@@ -174,19 +175,19 @@ META = {
     'nfl.html': ('NFL Player Prop Bets and Live Bet Card', "AAtrain's NFL player props and bets tracked live in units, plus a pre-game board of model-checked plays at your sportsbooks."),
     'nfl-grades.html': ('NFL Team Grades, Model Spreads and Totals', 'Every NFL team graded 1-100 by a model, with injuries, projected point spreads and this week\'s lines compared with the market.'),
     'nfl-sim.html': ('NFL Playoff Simulator and Odds', 'NFL playoff odds from model team grades: seeds, bracket and Super Bowl chances.'),
-    'nfl-history.html': ('NFL Betting Record and Bet History', 'Every graded NFL bet AAtrain has placed, by week, with record, units and ROI.'),
+    'nfl-history.html': ('NFL Betting Record and Bet History', "AAtrain's graded NFL bets by week, with record, units and ROI."),
     'draft.html': ('2027 NFL Mock Draft', 'A first-round 2027 NFL mock draft with a short write-up on each pick, updated weekly.'),
     'cfb.html': ('College Football Bets, Live Bet Card', "AAtrain's college football bets tracked live in units, with scores and results."),
     'cfb-week.html': ('College Football Lines and Model Spreads This Week', 'This week\'s college football spreads and over/unders compared with model projections.'),
     'cfb-grades.html': ('College Football Team Grades and Power Ratings', 'All FBS teams graded 1-100 by a model, with projected spreads and home field.'),
     'cfp-sim.html': ('College Football Playoff Simulator and Odds', 'College Football Playoff bracket odds simulated from model team grades.'),
-    'cfb-history.html': ('College Football Betting Record', 'Every graded college football bet AAtrain has placed, with record, units and ROI.'),
+    'cfb-history.html': ('College Football Betting Record', "AAtrain's graded college football bets from Week 11 of 2026 on, with record, units and ROI."),
     'cbb.html': ('College Basketball Bets, Live Bet Card', "AAtrain's college basketball bets tracked live in units, with scores and results."),
     'cbb-bets.html': ('College Basketball Totals and Model Picks', 'College basketball totals from the model compared with the market, plus labeled paper tests of spreads and halves.'),
     'cbb-grades.html': ('College Basketball Team Grades and Model Lines', 'Every Division I men\'s team graded by a model, with upcoming games, projected lines and team profiles.'),
     'cbb-players.html': ('College Basketball Player Grades', 'Division I men\'s basketball players ranked at their position.'),
     'cbb-bracket.html': ('Bracketology: Projected NCAA Tournament Field', 'A model-projected NCAA tournament field, updated every morning.'),
-    'cbb-history.html': ('College Basketball Betting Record', 'Every graded college basketball bet AAtrain has placed, with record, units, ROI and closing line value.'),
+    'cbb-history.html': ('College Basketball Betting Record', "AAtrain's graded college basketball bets, with record, units, ROI and closing line value."),
     'wcbb-bets.html': ("Women's College Basketball Totals", "Women's college basketball over/unders on paper: model numbers against opening totals."),
     'wcbb-grades.html': ("Women's College Basketball Team Grades", "Every Division I women's basketball team graded by a model, with team profiles."),
     'wcbb-players.html': ("Women's College Basketball Player Grades", "Division I women's basketball players ranked at their position."),
@@ -269,7 +270,7 @@ def main():
         if f.endswith('.html'):
             t, head = set_meta(f, t, warn)
             desc = re.search(r'name="description" content="([^"]*)"', head)
-            desc = desc[1] if desc else 'Free betting models, team grades and a line shop, plus every AAtrain bet tracked in units.'
+            desc = desc[1] if desc else 'Free betting models, team grades and a line shop, plus AAtrain\'s own bets tracked in units.'
             title = (re.search(r'<title>(.*?)</title>', t, re.S) or [None, 'AAtrain Sports'])[1].strip()
             og = ('<script src="public-names.js"></script><script src="public.js"></script>'
                   f'<meta property="og:title" content="{title}"><meta property="og:site_name" content="AAtrain Sports">'

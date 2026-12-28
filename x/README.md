@@ -76,3 +76,12 @@ lines came out with the wrong team next to each percentage. For any post with em
 the emoji in a call of its own, wait 1 second, press ctrl+End, then type the rest of that line. **Read the whole composer back
 and compare every line and number with the draft before clicking Post.** If it is wrong: ctrl+a, Delete, and type it again.
 A thread can be written in one go: "Add post" for each reply, then "Post all".
+
+## You're the Ref poll (daily), Dec 28 2026
+
+Aidan asked for a daily You're the Ref post: the play as a poll, the ruling the next day as a reply to it. `x/ref.py poll <games clone>`
+lists today's plays, `x/ref.py ruling <games clone> <day> <play id>` gives the ruling (clone 23aatrain/atrains-games). Choices are
+at most 25 characters; shorten one only without changing its meaning. Draft id `<date>-ref`, kind `ref`, plus a `ref` object
+`{"day", "id", "choices"}`; when there is a ruling to post it is the draft's last item, prefixed "RULING FOR <play id>: " (not posted text).
+After posting, record it in `x/ref-posted.json` (newest first, keep 30): `{"day", "id", "sport", "url", "posted", "ruled": false}`;
+set `ruled` true once its ruling is up. Never give away the answer in the poll post.
