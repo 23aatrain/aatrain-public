@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T10:05:10Z",
+"updated": "2026-12-28T10:57:54Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -49,8 +49,8 @@
 "open_home_spread": -16.5,
 "total": 144.5,
 "open_total": 144.5,
-"ml_away": 632,
-"ml_home": -974,
+"ml_away": 625,
+"ml_home": -920,
 "final": null
 },
 {
@@ -1153,7 +1153,7 @@
 "open_home_spread": -9.5,
 "total": 148.5,
 "open_total": 148.5,
-"ml_away": 340,
+"ml_away": 349,
 "ml_home": -450,
 "final": null
 },
@@ -2392,11 +2392,11 @@
 "away": "Duke",
 "home": "Arizona",
 "home_spread": -10,
-"home_spread_odds": -112,
+"home_spread_odds": -108,
 "open_home_spread": -6.5,
 "total": 50.5,
 "open_total": 50.5,
-"ml_away": 280,
+"ml_away": 285,
 "ml_home": -360,
 "final": null
 },
@@ -2456,7 +2456,7 @@
 "away": "Louisville",
 "home": "Auburn",
 "home_spread": -7.5,
-"home_spread_odds": -105,
+"home_spread_odds": -112,
 "open_home_spread": -1.5,
 "total": 49.5,
 "open_total": 53.5,
