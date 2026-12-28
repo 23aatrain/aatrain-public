@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T09:05:21Z",
+"updated": "2026-12-28T10:05:10Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -49,8 +49,8 @@
 "open_home_spread": -16.5,
 "total": 144.5,
 "open_total": 144.5,
-"ml_away": 637,
-"ml_home": -1000,
+"ml_away": 632,
+"ml_home": -974,
 "final": null
 },
 {
@@ -125,7 +125,7 @@
 "away": "MS Valley St",
 "home": "Texas Tech",
 "home_spread": -37.5,
-"home_spread_odds": -108,
+"home_spread_odds": -107,
 "open_home_spread": -36.5,
 "total": 132.5,
 "open_total": 135.5,
@@ -189,7 +189,7 @@
 "away": "West Florida",
 "home": "Tarleton St",
 "home_spread": -7.5,
-"home_spread_odds": -105,
+"home_spread_odds": 104,
 "open_home_spread": -8.5,
 "total": 143.5,
 "open_total": 142.5,
@@ -2460,7 +2460,7 @@
 "open_home_spread": -1.5,
 "total": 49.5,
 "open_total": 53.5,
-"ml_away": 245,
+"ml_away": 250,
 "ml_home": -305,
 "final": null
 },
@@ -2969,8 +2969,8 @@
 "open_home_spread": -4.5,
 "total": 50.5,
 "open_total": 49.5,
-"ml_away": 250,
-"ml_home": -315,
+"ml_away": 255,
+"ml_home": -320,
 "final": null
 }
 ]
