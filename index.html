@@ -4,11 +4,12 @@
 <script src="public-names.js"></script><script src="public.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>AAtrain Sports</title>
-<meta name="description" content="Free sports betting models, team grades, playoff sims and a line shop, plus every AAtrain bet tracked in units.">
+<title>AAtrain Sports: Free NFL, College Football, College Basketball and UFC Betting Models</title>
+<meta name="description" content="Free NFL, college football, college basketball, NBA, NHL and UFC betting tools: model team grades and spreads, playoff sims, a line shop for the best price, and every AAtrain bet tracked in units.">
 <meta property="og:title" content="AAtrain Sports"><meta property="og:site_name" content="AAtrain Sports">
 <meta property="og:description" content="Free betting models, team grades and a line shop, plus every AAtrain bet tracked in units.">
 <meta property="og:image" content="https://aatrainsports.aatrain.workers.dev/aatrain-sports-logo.png"><meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://aatrainsports.aatrain.workers.dev/"><meta property="og:url" content="https://aatrainsports.aatrain.workers.dev/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap">
@@ -46,7 +47,15 @@ h2.sec{font-family:var(--display);font-weight:400;font-size:34px;letter-spacing:
 .rc .u.up{color:var(--up)} .rc .u.down{color:var(--down)}
 .rc .m{color:var(--muted);font-size:14px}
 .how{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
-.how div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.how a{display:flex;flex-direction:column;text-decoration:none;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.how a:hover{border-color:var(--accent)}
+.how a:focus-visible,.cta a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.how .go{margin-top:auto;padding-top:8px;color:var(--accent);font-weight:700;font-size:14.5px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px}
+.cta a{font-family:var(--cond);font-weight:700;font-size:18px;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;line-height:1.2;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 18px}
+.cta a:hover{border-color:var(--accent)}
+.cta a.pri{background:#ff8a3d;border-color:#ff8a3d;color:#1b0d03}
+[id]{scroll-margin-top:70px}
 .how b{display:block;font-family:var(--cond);font-size:18px;letter-spacing:.04em;text-transform:uppercase;margin-bottom:2px}
 .how p{margin:0;color:var(--muted);font-size:14.5px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
@@ -76,41 +85,52 @@ iframe.probe{position:absolute;width:1px;height:1px;left:-9999px;border:0;visibi
 <body>
 <script src="site-nav.js"></script>
 <main class="wrap">
-  <div class="eyebrow">Models · line shop · tracked bets</div>
+  <div class="eyebrow">Free betting grades, best prices and tracked bets</div>
   <h1 class="logo"><img src="aatrain-sports-logo.svg" alt="AAtrain Sports" width="459" height="150"></h1>
   <p class="sub">Free sports betting tools: team grades that turn into point spreads, playoff and bracket sims, and a Line Shop that finds the best price at your sportsbooks. Every bet AAtrain places is tracked here too, win or lose, in units.</p>
+  <div class="cta">
+    <a class="pri" id="ctaGrades" href="#sports">See the model grades →</a>
+    <a href="lines.html">Find the best price →</a>
+    <a href="games.html">🎮 Play today's games →</a>
+  </div>
   <a class="resume" id="resume" href="#"><div><small>Pick up where you left off</small><b id="resumeLabel"></b></div><span class="go" aria-hidden="true">→</span></a>
 
   <h2 class="sec">🎯 AAtrain's bets</h2>
   <div class="mybets" id="mybets"><p class="sub" style="font-size:15px;margin:0">Loading…</p></div>
   <p class="sub" style="font-size:14px;margin:8px 0 0">Bets AAtrain has placed that haven't started yet. Follow along in <a href="tracker.html" style="color:var(--accent)">My tracker</a>.</p>
 
-  <h2 class="sec">Track record</h2>
+  <h2 class="sec" id="record">Track record</h2>
   <div class="rec" id="rec">
-    <a class="rc" href="nfl-history.html" data-src="nfl-history.html"><div class="lg">🏈 NFL</div><div class="u">…</div><div class="m">Loading…</div></a>
-    <a class="rc" href="cfb-history.html" data-src="cfb-history.html"><div class="lg">🏟️ College football</div><div class="u">…</div><div class="m">Loading…</div></a>
-    <a class="rc" href="cbb-history.html" data-src="cbb-history.html"><div class="lg">🏀 College basketball</div><div class="u">…</div><div class="m">Loading…</div></a>
-    <a class="rc" href="ufc.html#history" data-ufc="ufc.html"><div class="lg">🥊 UFC</div><div class="u">…</div><div class="m">Loading…</div></a>
+    <a class="rc" href="nfl-history.html" data-src="nfl-history.html" data-since="Nov 19"><div class="lg">🏈 NFL</div><div class="u">…</div><div class="m">Loading…</div></a>
+    <a class="rc" href="cfb-history.html" data-src="cfb-history.html" data-since="Week 11"><div class="lg">🏟️ College football</div><div class="u">…</div><div class="m">Loading…</div></a>
+    <a class="rc" href="cbb-history.html" data-src="cbb-history.html" data-since="Dec 1"><div class="lg">🏀 College basketball</div><div class="u">…</div><div class="m">Loading…</div></a>
+    <a class="rc" href="ufc.html#history" data-ufc="ufc.html" data-since="Nov 14"><div class="lg">🥊 UFC</div><div class="u">…</div><div class="m">Loading…</div></a>
   </div>
   <p class="sub" style="font-size:14px;margin:8px 0 0">Every graded bet, in units won or lost. Tap a sport for the full history.</p>
   <a class="resume on" href="tracker.html" style="margin-top:16px"><div><small>Free · no account</small><b>Track your own bets</b><div style="color:var(--muted);font-size:14px">Record, units, ROI and closing line value. Grades itself from final scores.</div></div><span class="go" aria-hidden="true">→</span></a>
 
   <h2 class="sec">Start here</h2>
   <div class="how">
-    <div><b>Team grades</b><p>Every team gets a 1–100 grade. The gap between two teams, plus home field, is the model's point spread. When it differs a lot from the market, that's an edge.</p></div>
-    <div><b>Edge</b><p>How much better a bet's true chance is than the price implies. A bet only makes AAtrain's card when the model and backtests say it's profitable.</p></div>
-    <div><b>Units</b><p>Bets are shown in units, not dollars. 1 unit is whatever you choose to risk on a normal bet; many bettors use 1% of their bankroll.</p></div>
-    <div><b>Line Shop</b><p>Type the bets you're thinking about and see every line and price side by side at the books you pick. A half point or 10 cents adds up.</p></div>
-    <div><b>Analysts</b><p>Some cards note how many profitable analysts (by backtested record at that bet type) took the same side. They're counted, not named.</p></div>
-    <div><b>My tracker</b><p>Log your own bets, or copy AAtrain's, and see your record, units, ROI and how often you beat the closing line.</p></div>
-    <div><b>Bet card</b><p>Each sport's bet card shows AAtrain's live bets with scores, plus a pre-game board of other plays. Results land in Bet history.</p></div>
+    <a href="nfl-grades.html"><b>Team grades</b><p>Every team gets a 1–100 grade. The gap between two teams, plus home field, is the model's point spread. When it differs a lot from the market, that's an edge.</p><span class="go">See NFL team grades →</span></a>
+    <a href="nfl-grades.html#week"><b>Edge</b><p>How much better a bet's true chance is than the price implies. A bet only makes AAtrain's card when the model and backtests say it's profitable.</p><span class="go">Compare model and market lines →</span></a>
+    <a href="#record"><b>Units</b><p>Bets are shown in units, not dollars. 1 unit is whatever you choose to risk on a normal bet; many bettors use 1% of their bankroll.</p><span class="go">See the record in units →</span></a>
+    <a href="lines.html"><b>Line Shop</b><p>Type the bets you're thinking about and see every line and price side by side at the books you pick. A half point or 10 cents adds up.</p><span class="go">Open the Line Shop →</span></a>
+    <a href="lines.html"><b>Analysts</b><p>Some cards note how many profitable analysts (by backtested record at that bet type) took the same side. They're counted, not named.</p><span class="go">See counts on each game →</span></a>
+    <a href="tracker.html"><b>My tracker</b><p>Log your own bets, or copy AAtrain's, and see your record, units, ROI and how often you beat the closing line.</p><span class="go">Open My tracker →</span></a>
+    <a href="nfl.html"><b>Bet card</b><p>Each sport's bet card shows AAtrain's live bets with scores, plus a pre-game board of other plays. Results land in Bet history.</p><span class="go">Open the NFL bet card →</span></a>
   </div>
 
-  <h2 class="sec">Pick a sport</h2>
+  <h2 class="sec" id="sports">Pick a sport</h2>
   <div class="grid" id="grid"></div>
 </main>
 <script>
 (function () {
+  // Main button: the sport in season (NFL Sep to early Feb, then college basketball to early April, else the sport list)
+  (function () {
+    var b = document.getElementById('ctaGrades'), d = new Date(), md = (d.getMonth() + 1) * 100 + d.getDate();
+    if (md >= 903 || md <= 210) { b.href = 'nfl-grades.html#week'; b.textContent = "See this week's NFL grades \u2192"; }
+    else if (md <= 408) { b.href = 'cbb-grades.html'; b.textContent = 'See college basketball grades \u2192'; }
+  })();
   var grid = document.getElementById('grid');
   (window.PROP_SITE || []).forEach(function (s) {
     var card = document.createElement('section'); card.className = 'sport';
@@ -207,7 +227,7 @@ iframe.probe{position:absolute;width:1px;height:1px;left:-9999px;border:0;visibi
             var s = w.eval('hstats(HX.rows)');
             var u = s.u, txt = (u > 0 ? '+' : u < 0 ? '\u2212' : '') + Math.abs(u).toFixed(2) + 'u';
             var roi = s.roi == null ? '' : ' \u00b7 ' + (s.roi >= 0 ? '+' : '\u2212') + Math.abs(s.roi * 100).toFixed(1) + '% ROI';
-            show(txt, s.W + '-' + s.L + ' record' + roi + ' \u00b7 all cards', u > 0.0001 ? 'up' : u < -0.0001 ? 'down' : '');
+            show(txt, s.W + '-' + s.L + ' record' + roi + ' \u00b7 since ' + card.dataset.since, u > 0.0001 ? 'up' : u < -0.0001 ? 'down' : '');
             done = true; clearInterval(poll); setTimeout(function () { f.remove(); }, 0);
           }).catch(function () {});
         }
@@ -230,7 +250,7 @@ iframe.probe{position:absolute;width:1px;height:1px;left:-9999px;border:0;visibi
           var get = function (re) { for (var i = 0; i < tiles.length; i++) { var s = tiles[i].querySelector('span'); if (s && re.test(s.textContent)) return tiles[i].querySelector('b').textContent.trim(); } return ''; };
           var units = get(/^units$/i), rec = get(/^record$/i), roi = get(/^roi/i);
           var n = parseFloat(String(units).replace(/[\u2212\u2013]/g, '-').replace(/[^\d.\-+]/g, ''));
-          show(units || '–', (rec ? rec + ' record' : '') + (roi ? ' · ' + roi + ' ROI' : ''), n > 0 ? 'up' : n < 0 ? 'down' : '');
+          show(units || '–', (rec ? rec + ' record' : '') + (roi ? ' · ' + roi + ' ROI' : '') + ' · since ' + card.dataset.since, n > 0 ? 'up' : n < 0 ? 'down' : '');
           done = true;
         }
       } catch (e) {}

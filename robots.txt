@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /x/
+
+Sitemap: https://aatrainsports.aatrain.workers.dev/sitemap.xml

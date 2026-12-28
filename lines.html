@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="en" data-sport="lines">
 <head>
-<script src="public-names.js"></script><script src="public.js"></script><meta property="og:title" content="Line Shop"><meta property="og:site_name" content="AAtrain Sports"><meta property="og:description" content="Free betting models, team grades and a line shop, plus every AAtrain bet tracked in units."><meta property="og:image" content="https://aatrainsports.aatrain.workers.dev/aatrain-sports-logo.png"><meta name="twitter:card" content="summary">
+<script src="public-names.js"></script><script src="public.js"></script><meta property="og:title" content="Line Shop: Best Betting Lines and Odds Comparison · AAtrain Sports"><meta property="og:site_name" content="AAtrain Sports"><meta name="description" content="Type a bet and compare lines and prices across the sportsbooks and exchanges you use. NFL, college, NBA, NHL and UFC."><link rel="canonical" href="https://aatrainsports.aatrain.workers.dev/lines.html"><meta property="og:url" content="https://aatrainsports.aatrain.workers.dev/lines.html"><meta property="og:description" content="Type a bet and compare lines and prices across the sportsbooks and exchanges you use. NFL, college, NBA, NHL and UFC."><meta property="og:image" content="https://aatrainsports.aatrain.workers.dev/aatrain-sports-logo.png"><meta name="twitter:card" content="summary">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Line Shop</title>
+<title>Line Shop: Best Betting Lines and Odds Comparison · AAtrain Sports</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap">
@@ -1027,7 +1027,7 @@ async function render(){
   const towin = Math.max(0.1, parseFloat($('#towin').value) || 1);
   const wrap = $('#bets');
   $('#betsN').textContent = bets.length;
-  if (!bets.length){ wrap.innerHTML = '<p class="hint">No bets yet. Add some above.</p>'; return; }
+  if (!bets.length){ wrap.innerHTML = '<p class="hint">No bets yet. Type one above, like <b>Duke -12.5</b>, and tap Add bets. Or open Upcoming games and tap a game to see every line.</p>'; return; }
   const boxes = await Promise.all(bets.map((b,i)=>renderBet(b,i,towin)));
   wrap.replaceChildren(...boxes);
   $('#betsN').textContent = bets.length;

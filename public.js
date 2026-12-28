@@ -128,7 +128,7 @@
     (PAGE === 'ufc-edge.html' ? 'p.sl,.pub-hide{display:none!important}' : '') +
     '.pub-bar{background:#14152b;color:#c9cde0;border-bottom:1px solid #2c2e52;font:500 13px/1.4 "Barlow",system-ui,sans-serif;padding:7px 14px;text-align:center}' +
     '.pub-bar b{color:#ff8a3d}' +
-    '.pub-foot{max-width:1100px;margin:28px auto 0;padding:14px 16px 28px;color:#9aa3b8;font:13px/1.5 "Barlow",system-ui,sans-serif;border-top:1px solid #2c2e52}' +
+    '.pub-foot{max-width:1100px;margin:28px auto 0;padding:14px 16px 28px;color:inherit;opacity:.8;font:13px/1.5 "Barlow",system-ui,sans-serif;border-top:1px solid #2c2e52}' +
     '.pub-books{margin:12px 0}.pub-books summary{cursor:pointer;font-weight:700}.pub-books .bk{display:flex;flex-wrap:wrap;gap:8px 14px;margin:10px 0}' +
     '.pub-books label{display:flex;align-items:center;gap:6px;font-size:15px}' +
     '.pub-blog{max-width:1100px;margin:14px auto;padding:0 14px;font:15px/1.45 "Barlow",system-ui,sans-serif}' +
@@ -247,7 +247,9 @@
       var f = document.createElement('footer'); f.id = 'pubFoot'; f.className = 'pub-foot';
       f.innerHTML = 'For entertainment and information, not betting advice. ' +
         'Bets and records on this site are AAtrain’s own, shown in units. Analyst picks are counted anonymously from public pick trackers. ' +
-        '<a href="index.html" style="color:inherit">AAtrain Sports home</a>';
+        '<br><a href="index.html" style="color:inherit">Home</a> \u00b7 <a href="about.html" style="color:inherit">About</a> \u00b7 ' +
+        '<a href="about.html#privacy" style="color:inherit">Privacy</a> \u00b7 <a href="about.html#terms" style="color:inherit">Terms</a> \u00b7 ' +
+        '<a href="about.html#help" style="color:inherit">Gambling help</a>';
       document.body.appendChild(f);
     }
     if (!framed && CARD_PAGES.test(PAGE) && !document.getElementById('pubBar')) {

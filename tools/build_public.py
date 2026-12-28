@@ -10,9 +10,9 @@ to the main site carry over. A change that no longer matches the main site's cod
 import glob, json, os, re, shutil, sys, unicodedata
 
 SRC, OUT = sys.argv[1], sys.argv[2]
-SKIP_TOP = {'.git', 'x', '.github', 'tools', 'README.md', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'maker.html', 'golf-data', 'golfers',   # golf data and photos load live from the main site (public.js)
+SKIP_TOP = {'.git', 'x', '.github', 'tools', 'README.md', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'about.html', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'maker.html', 'golf-data', 'golfers',   # golf data and photos load live from the main site (public.js)
             'experts.json', 'experts.js', 'blog-requests', 'blog-it.js', 'blog-drafts', 'blog-editor.html'}
-OWN = {'x', 'public.js', 'public-names.js', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'tools', '.github', '.git', 'README.md', '.nojekyll'}   # this repo's own files
+OWN = {'x', 'public.js', 'public-names.js', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'about.html', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'tools', '.github', '.git', 'README.md', '.nojekyll'}   # this repo's own files
 SKIP_FILES = ['nfl-data/expert_props_log.csv']
 SITE = 'https://aatrainsports.aatrain.workers.dev/'
 
@@ -38,6 +38,8 @@ EDITS = {
         (re.compile(r"FanDuel, [A-Za-z0-9, ]+ and [A-Za-z ]+ \(from Action Network's public odds\)"), "the sportsbooks you pick under My books (from Action Network's public odds)"),
     ],
 }
+EDITS['lines.html'].append(('<p class="hint">No bets yet. Add some above.</p>',
+    '<p class="hint">No bets yet. Type one above, like <b>Duke -12.5</b>, and tap Add bets. Or open Upcoming games and tap a game to see every line.</p>'))
 EDITS['best-lines.js'] = [   # NBA and NHL potential bets: best line only at the visitor's books (Dec 16 2026)
     (re.compile(r"const BOOKS = (\{69:'FanDuel'[^}]*\});"), r"const BOOKS = window.publicBooks ? window.publicBooks() : \1;"),
     ("No book is at a playable price right now", "None of your books is at a playable price right now"),
@@ -166,6 +168,67 @@ def public_howgo(t):
     return re.sub(r'<div class="howgo"><b>How it plays out: (.*?)</b><p>(.*?)</p></div>', fix, t, flags=re.S)
 PUBLIC_RX = None
 
+# Search titles and descriptions (Dec 28 2026). Pages listed here also get a canonical address and go in sitemap.xml;
+# a copied page that isn't listed (tests, pages shown inside another page) is marked noindex.
+META = {
+    'nfl.html': ('NFL Player Prop Bets and Live Bet Card', "AAtrain's NFL player props and bets tracked live in units, plus a pre-game board of model-checked plays at your sportsbooks."),
+    'nfl-grades.html': ('NFL Team Grades, Model Spreads and Totals', 'Every NFL team graded 1-100 by a model, with injuries, projected point spreads and this week\'s lines compared with the market.'),
+    'nfl-sim.html': ('NFL Playoff Simulator and Odds', 'NFL playoff odds from model team grades: seeds, bracket and Super Bowl chances.'),
+    'nfl-history.html': ('NFL Betting Record and Bet History', 'Every graded NFL bet AAtrain has placed, by week, with record, units and ROI.'),
+    'draft.html': ('2027 NFL Mock Draft', 'A first-round 2027 NFL mock draft with a short write-up on each pick, updated weekly.'),
+    'cfb.html': ('College Football Bets, Live Bet Card', "AAtrain's college football bets tracked live in units, with scores and results."),
+    'cfb-week.html': ('College Football Lines and Model Spreads This Week', 'This week\'s college football spreads and over/unders compared with model projections.'),
+    'cfb-grades.html': ('College Football Team Grades and Power Ratings', 'All FBS teams graded 1-100 by a model, with projected spreads and home field.'),
+    'cfp-sim.html': ('College Football Playoff Simulator and Odds', 'College Football Playoff bracket odds simulated from model team grades.'),
+    'cfb-history.html': ('College Football Betting Record', 'Every graded college football bet AAtrain has placed, with record, units and ROI.'),
+    'cbb.html': ('College Basketball Bets, Live Bet Card', "AAtrain's college basketball bets tracked live in units, with scores and results."),
+    'cbb-bets.html': ('College Basketball Totals and Model Picks', 'College basketball totals from the model compared with the market, plus labeled paper tests of spreads and halves.'),
+    'cbb-grades.html': ('College Basketball Team Grades and Model Lines', 'Every Division I men\'s team graded by a model, with upcoming games, projected lines and team profiles.'),
+    'cbb-players.html': ('College Basketball Player Grades', 'Division I men\'s basketball players ranked at their position.'),
+    'cbb-bracket.html': ('Bracketology: Projected NCAA Tournament Field', 'A model-projected NCAA tournament field, updated every morning.'),
+    'cbb-history.html': ('College Basketball Betting Record', 'Every graded college basketball bet AAtrain has placed, with record, units, ROI and closing line value.'),
+    'wcbb-bets.html': ("Women's College Basketball Totals", "Women's college basketball over/unders on paper: model numbers against opening totals."),
+    'wcbb-grades.html': ("Women's College Basketball Team Grades", "Every Division I women's basketball team graded by a model, with team profiles."),
+    'wcbb-players.html': ("Women's College Basketball Player Grades", "Division I women's basketball players ranked at their position."),
+    'nba-bets.html': ('NBA Potential Bets and Model Lines', 'Upcoming NBA games with model lines against the market, the backtest and how it works.'),
+    'nba-grades.html': ('NBA Team Grades and Model Spreads', 'NBA teams graded by a model, with upcoming games, projected spreads and team profiles.'),
+    'nba-players.html': ('NBA Player Grades', 'NBA rotation players ranked at their position.'),
+    'nba-sim.html': ('NBA Playoff Simulator and Title Odds', 'NBA seeds, play-in and title odds simulated from model team grades.'),
+    'nhl-bets.html': ('NHL Potential Bets and Model Lines', 'Upcoming NHL games with model lines against the market, the backtest and how it works.'),
+    'nhl-grades.html': ('NHL Team Grades, Goalies and Model Lines', 'NHL teams and goalies graded by a model, with upcoming games and team profiles.'),
+    'nhl-players.html': ('NHL Player Grades', 'NHL skaters and goalies ranked at their position.'),
+    'nhl-sim.html': ('NHL Playoff Simulator and Stanley Cup Odds', 'NHL division seeds, wild cards and Stanley Cup odds simulated from model team grades.'),
+    'ufc.html': ('UFC Bets, Live Fight Card and Edge Sheet', "AAtrain's UFC bets tracked live in units, plus backtested angles for the next card."),
+    'golf-live.html': ('PGA Tour Live Tracker', 'Live PGA Tour hole-by-hole scoring, with a view to follow one group.'),
+    'lines.html': ('Line Shop: Best Betting Lines and Odds Comparison', 'Type a bet and compare lines and prices across the sportsbooks and exchanges you use. NFL, college, NBA, NHL and UFC.'),
+    'arb.html': ('Arbitrage Bet Finder', 'Two-book betting pairs that profit either way after fees.'),
+    'games.html': ("Atrain's Games: You're the Ref and Call the Play", "Free daily sports games: make the ruling in You're the Ref, then make the coach's decision in Call the Play."),
+}
+
+
+def set_meta(f, t, warn):
+    """Search title, description and canonical address for one copied page."""
+    import html as _h
+    if f not in META: return t, '<meta name="robots" content="noindex">'
+    title, desc = META[f]
+    t, n = re.subn(r'<title>.*?</title>', lambda m: '<title>' + _h.escape(title, quote=False) + ' · AAtrain Sports</title>', t, count=1, flags=re.S)
+    if not n: warn.append(f'{f}: no <title>')
+    t = re.sub(r'<meta name="description"[^>]*>\n?', '', t)
+    return t, f'<meta name="description" content="{_h.escape(desc)}"><link rel="canonical" href="{SITE}{f}"><meta property="og:url" content="{SITE}{f}">'
+
+
+def write_sitemap():
+    from urllib.parse import quote
+    urls = [SITE] + [SITE + f for f in ('tracker.html', 'blog.html', 'about.html')] + [SITE + f for f in META if os.path.exists(os.path.join(OUT, f))]
+    try: posts = json.load(open(os.path.join(OUT, 'blog', 'index.json'), encoding='utf-8')).get('posts', [])
+    except (OSError, ValueError): posts = []
+    urls += [SITE + 'blog.html?p=' + quote(p['slug']) for p in posts if p.get('slug')]
+    with open(os.path.join(OUT, 'sitemap.xml'), 'w', encoding='utf-8') as fh:
+        fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{u}</loc></url>\n' for u in urls) + '</urlset>\n')
+    with open(os.path.join(OUT, 'robots.txt'), 'w', encoding='utf-8') as fh:
+        fh.write(f'User-agent: *\nAllow: /\nDisallow: /x/\n\nSitemap: {SITE}sitemap.xml\n')
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     for name in os.listdir(OUT):          # clear the last copy (keep this repo's own files)
@@ -204,16 +267,20 @@ def main():
         t = strip_owner_comments(t)
         t = re.sub(r"\bAidan's\b", "AAtrain's", t)
         if f.endswith('.html'):
+            t, head = set_meta(f, t, warn)
+            desc = re.search(r'name="description" content="([^"]*)"', head)
+            desc = desc[1] if desc else 'Free betting models, team grades and a line shop, plus every AAtrain bet tracked in units.'
             title = (re.search(r'<title>(.*?)</title>', t, re.S) or [None, 'AAtrain Sports'])[1].strip()
             og = ('<script src="public-names.js"></script><script src="public.js"></script>'
                   f'<meta property="og:title" content="{title}"><meta property="og:site_name" content="AAtrain Sports">'
-                  '<meta property="og:description" content="Free betting models, team grades and a line shop, plus every AAtrain bet tracked in units.">'
+                  f'{head}<meta property="og:description" content="{desc}">'
                   f'<meta property="og:image" content="{SITE}aatrain-sports-logo.png"><meta name="twitter:card" content="summary">')
             t, n = re.subn(r'(<head[^>]*>)', lambda m: m.group(1) + '\n' + og, t, count=1, flags=re.I)
             if not n: warn.append(f'{f}: no <head>')
             # analyst lists change weekly: always the main site's copy
             t = t.replace('<script src="experts.js"></script>', '<script src="https://23aatrain.github.io/prop-card/experts.js"></script>')
         open(p, 'w', encoding='utf-8').write(t)
+    write_sitemap()
     print('\n'.join(['WARN ' + w for w in warn]) or 'all edits applied')
 
 
