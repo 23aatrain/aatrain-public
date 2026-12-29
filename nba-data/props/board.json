@@ -1,5 +1,5 @@
 {
-"updated": "Mon Dec 28, 6:27 PM ET",
+"updated": "Mon Dec 28, 7:28 PM ET",
 "date": "2026-12-28",
 "games": [
 {
@@ -92,14 +92,14 @@
 }
 ],
 "line": 12.5,
-"odds": -112.0,
-"book": "FanDuel",
+"odds": -120.0,
+"book": "Caesars",
 "model": {
 "proj": 14.1,
 "min": 24.3,
 "p": 0.558,
 "push": 0.0,
-"ev": 0.056
+"ev": 0.023
 }
 },
 {
@@ -135,36 +135,6 @@
 {
 "player": "Immanuel Quickley",
 "team": "Toronto Raptors",
-"stat": "Points",
-"side": "Over",
-"n_experts": 1,
-"status": "model disagrees",
-"why": "The model\u2019s EV is 10% or less at the best price open now.",
-"experts": [
-{
-"name": "Mike Barner",
-"src": "SportsLine",
-"rec": "694-596-0",
-"units": -21.9,
-"line": 19.5,
-"odds": -120.0,
-"posted": "4:11 PM"
-}
-],
-"line": 19.5,
-"odds": -120.0,
-"book": "BetMGM",
-"model": {
-"proj": 17.2,
-"min": 31.1,
-"p": 0.347,
-"push": 0.0,
-"ev": -0.364
-}
-},
-{
-"player": "Immanuel Quickley",
-"team": "Toronto Raptors",
 "stat": "Threes",
 "side": "Over",
 "n_experts": 1,
@@ -191,9 +161,39 @@
 "push": 0.0,
 "ev": -0.398
 }
+},
+{
+"player": "Immanuel Quickley",
+"team": "Toronto Raptors",
+"stat": "Points",
+"side": "Over",
+"n_experts": 1,
+"status": "model disagrees",
+"why": "The model\u2019s EV is 10% or less at the best price open now.",
+"experts": [
+{
+"name": "Mike Barner",
+"src": "SportsLine",
+"rec": "694-596-0",
+"units": -21.9,
+"line": 19.5,
+"odds": -120.0,
+"posted": "4:11 PM"
 }
 ],
-"other_picks": 7
+"line": 20.5,
+"odds": -105.0,
+"book": "Fanatics",
+"model": {
+"proj": 17.2,
+"min": 31.1,
+"p": 0.304,
+"push": 0.0,
+"ev": -0.406
+}
+}
+],
+"other_picks": 8
 },
 {
 "game": "Cleveland Cavaliers @ Boston Celtics",
@@ -328,36 +328,6 @@
 }
 },
 {
-"player": "Evan Mobley",
-"team": "Cleveland Cavaliers",
-"stat": "Pts+Reb",
-"side": "Over",
-"n_experts": 1,
-"status": "model disagrees",
-"why": "The model\u2019s EV is 10% or less at the best price open now.",
-"experts": [
-{
-"name": "Joe Dellera",
-"src": "Action Network",
-"rec": "1411-1379-85",
-"units": 140.2,
-"line": 23.5,
-"odds": -105.0,
-"posted": "12:45 PM"
-}
-],
-"line": 23.5,
-"odds": -110.0,
-"book": "theScore Bet",
-"model": {
-"proj": 23.6,
-"min": 33.2,
-"p": 0.472,
-"push": 0.0,
-"ev": -0.1
-}
-},
-{
 "player": "Paul George",
 "team": "Boston Celtics",
 "stat": "Points",
@@ -386,9 +356,39 @@
 "push": 0.0,
 "ev": -0.102
 }
+},
+{
+"player": "Evan Mobley",
+"team": "Cleveland Cavaliers",
+"stat": "Pts+Reb",
+"side": "Over",
+"n_experts": 1,
+"status": "model disagrees",
+"why": "The model\u2019s EV is 10% or less at the best price open now.",
+"experts": [
+{
+"name": "Joe Dellera",
+"src": "Action Network",
+"rec": "1411-1379-85",
+"units": 140.2,
+"line": 23.5,
+"odds": -105.0,
+"posted": "12:45 PM"
 }
 ],
-"other_picks": 3
+"line": 23.5,
+"odds": -113.0,
+"book": "FanDuel",
+"model": {
+"proj": 23.6,
+"min": 33.2,
+"p": 0.472,
+"push": 0.0,
+"ev": -0.111
+}
+}
+],
+"other_picks": 8
 },
 {
 "game": "Golden State Warriors @ Phoenix Suns",
@@ -717,15 +717,15 @@
 "posted": "4:04 PM"
 }
 ],
-"line": 10.5,
-"odds": -135.0,
-"book": "Fanatics",
+"line": 11.5,
+"odds": 105.0,
+"book": "BetMGM",
 "model": {
 "proj": 11.4,
 "min": 34.2,
-"p": 0.54,
+"p": 0.435,
 "push": 0.0,
-"ev": -0.06
+"ev": -0.107
 }
 },
 {
