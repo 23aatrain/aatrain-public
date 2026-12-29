@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T10:55:14Z",
+"updated": "2026-12-29T11:50:06Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -261,8 +261,8 @@
 "open_home_spread": 10.5,
 "total": 140.5,
 "open_total": 140.5,
-"ml_away": -590,
-"ml_home": 427,
+"ml_away": -600,
+"ml_home": 432,
 "final": null
 },
 {
@@ -293,8 +293,8 @@
 "open_home_spread": 2.5,
 "total": 131.5,
 "open_total": 134.5,
-"ml_away": -122,
-"ml_home": -100,
+"ml_away": -121,
+"ml_home": -104,
 "final": null
 },
 {
@@ -337,7 +337,7 @@
 "away": "B-Cookman",
 "home": "Cincinnati",
 "home_spread": -24.5,
-"home_spread_odds": -105,
+"home_spread_odds": -106,
 "open_home_spread": -24.5,
 "total": 147.5,
 "open_total": 145.5,
@@ -369,12 +369,12 @@
 "away": "Syracuse",
 "home": "Florida St",
 "home_spread": 2.5,
-"home_spread_odds": -113,
+"home_spread_odds": -111,
 "open_home_spread": -1.5,
 "total": 154.5,
 "open_total": 160.5,
 "ml_away": -138,
-"ml_home": 115,
+"ml_home": 118,
 "final": null
 },
 {
@@ -467,7 +467,7 @@
 "home_spread": 7.5,
 "home_spread_odds": -115,
 "open_home_spread": 5.5,
-"total": 147.5,
+"total": 146.5,
 "open_total": 149.5,
 "ml_away": -295,
 "ml_home": 240,
@@ -545,9 +545,9 @@
 "away": "Norfolk State",
 "home": "Tennessee",
 "home_spread": -30.5,
-"home_spread_odds": -112,
+"home_spread_odds": -110,
 "open_home_spread": -30.5,
-"total": 141.5,
+"total": 140.5,
 "open_total": 143.5,
 "ml_away": null,
 "ml_home": null,
@@ -577,9 +577,9 @@
 "away": "Seattle",
 "home": "Illinois",
 "home_spread": -28.5,
-"home_spread_odds": -110,
+"home_spread_odds": -111,
 "open_home_spread": -27.5,
-"total": 168.5,
+"total": 167.5,
 "open_total": 169.5,
 "ml_away": 3288,
 "ml_home": -10000,
@@ -598,7 +598,7 @@
 "total": 125.5,
 "open_total": 129.5,
 "ml_away": -130,
-"ml_home": 107,
+"ml_home": 110,
 "final": null
 },
 {
@@ -613,7 +613,7 @@
 "open_home_spread": 3.5,
 "total": 168,
 "open_total": 165.5,
-"ml_away": -150,
+"ml_away": -155,
 "ml_home": 125,
 "final": null
 },
@@ -656,13 +656,13 @@
 "status": "scheduled",
 "away": "N. Iowa",
 "home": "Belmont",
-"home_spread": -5.5,
-"home_spread_odds": -115,
+"home_spread": -6.5,
+"home_spread_odds": -110,
 "open_home_spread": -6.5,
 "total": 144.5,
 "open_total": 144.5,
-"ml_away": 207,
-"ml_home": -253,
+"ml_away": 215,
+"ml_home": -267,
 "final": null
 },
 {
@@ -689,7 +689,7 @@
 "away": "NW State",
 "home": "SFA",
 "home_spread": -6.5,
-"home_spread_odds": -118,
+"home_spread_odds": -116,
 "open_home_spread": -5.5,
 "total": 138.5,
 "open_total": 139.5,
@@ -709,7 +709,7 @@
 "open_home_spread": -17.5,
 "total": 148.5,
 "open_total": 149.5,
-"ml_away": 1175,
+"ml_away": 1150,
 "ml_home": -2500,
 "final": null
 },
@@ -721,7 +721,7 @@
 "away": "Oral Roberts",
 "home": "TCU",
 "home_spread": -23.5,
-"home_spread_odds": -113,
+"home_spread_odds": -110,
 "open_home_spread": -23.5,
 "total": 152.5,
 "open_total": 152.5,
@@ -805,8 +805,8 @@
 "open_home_spread": -10.5,
 "total": 153.5,
 "open_total": 156.5,
-"ml_away": 347,
-"ml_home": -455,
+"ml_away": 345,
+"ml_home": -450,
 "final": null
 },
 {
@@ -869,8 +869,8 @@
 "open_home_spread": -16.5,
 "total": 145.5,
 "open_total": 145.5,
-"ml_away": 935,
-"ml_home": -1690,
+"ml_away": 910,
+"ml_home": -1639,
 "final": null
 },
 {
@@ -933,8 +933,8 @@
 "open_home_spread": 6.5,
 "total": 146.5,
 "open_total": 147.5,
-"ml_away": -297,
-"ml_home": 237,
+"ml_away": -295,
+"ml_home": 232,
 "final": null
 },
 {
@@ -961,7 +961,7 @@
 "away": "Morgan State",
 "home": "Auburn",
 "home_spread": -39.5,
-"home_spread_odds": -104,
+"home_spread_odds": -110,
 "open_home_spread": -39.5,
 "total": 155.5,
 "open_total": 155.5,
@@ -992,12 +992,12 @@
 "status": "scheduled",
 "away": "S. Illinois",
 "home": "Arizona St",
-"home_spread": -17.5,
-"home_spread_odds": -105,
+"home_spread": -16.5,
+"home_spread_odds": -112,
 "open_home_spread": -16.5,
 "total": 147.5,
 "open_total": 147.5,
-"ml_away": 1120,
+"ml_away": 1074,
 "ml_home": -2500,
 "final": null
 },
@@ -1009,7 +1009,7 @@
 "away": "Pacific",
 "home": "Utah State",
 "home_spread": -22.5,
-"home_spread_odds": -106,
+"home_spread_odds": -107,
 "open_home_spread": -21.5,
 "total": 153.5,
 "open_total": 152.5,
@@ -1045,8 +1045,8 @@
 "open_home_spread": 4.5,
 "total": 138.5,
 "open_total": 140.5,
-"ml_away": -220,
-"ml_home": 180,
+"ml_away": -223,
+"ml_home": 182,
 "final": null
 },
 {
@@ -1109,8 +1109,8 @@
 "open_home_spread": -17,
 "total": 149.5,
 "open_total": 148,
-"ml_away": 1348,
-"ml_home": -3000,
+"ml_away": 1400,
+"ml_home": -3231,
 "final": null
 },
 {
@@ -1174,7 +1174,7 @@
 "total": 148.5,
 "open_total": 148.5,
 "ml_away": 360,
-"ml_home": -472,
+"ml_home": -475,
 "final": null
 },
 {
@@ -3111,7 +3111,7 @@
 "total": 47.5,
 "open_total": 44.5,
 "ml_away": 450,
-"ml_home": -625,
+"ml_home": -600,
 "final": null
 },
 {
@@ -3124,10 +3124,10 @@
 "home_spread": -2.5,
 "home_spread_odds": -122,
 "open_home_spread": 1.5,
-"total": 50.5,
+"total": 49.5,
 "open_total": 49.5,
-"ml_away": 126,
-"ml_home": -153,
+"ml_away": 130,
+"ml_home": -155,
 "final": null
 },
 {
@@ -3138,12 +3138,12 @@
 "away": "Houston",
 "home": "Oregon",
 "home_spread": -3.5,
-"home_spread_odds": -116,
+"home_spread_odds": -114,
 "open_home_spread": -4.5,
 "total": 60.5,
 "open_total": 55.5,
 "ml_away": 155,
-"ml_home": -189,
+"ml_home": -190,
 "final": null
 },
 {
@@ -3170,12 +3170,12 @@
 "away": "Penn State",
 "home": "Kentucky",
 "home_spread": -4.5,
-"home_spread_odds": -110,
+"home_spread_odds": -115,
 "open_home_spread": -2.5,
 "total": 44.5,
 "open_total": 46.5,
-"ml_away": 168,
-"ml_home": -205,
+"ml_away": 170,
+"ml_home": -210,
 "final": null
 },
 {
@@ -3238,8 +3238,8 @@
 "open_home_spread": 2.5,
 "total": 66.5,
 "open_total": 57.5,
-"ml_away": -106,
-"ml_home": -129,
+"ml_away": 108,
+"ml_home": -130,
 "final": null
 },
 {
@@ -3266,7 +3266,7 @@
 "away": "Iowa",
 "home": "Notre Dame",
 "home_spread": -10,
-"home_spread_odds": -110,
+"home_spread_odds": -112,
 "open_home_spread": -10.5,
 "total": 43.5,
 "open_total": 43.5,
@@ -3298,12 +3298,12 @@
 "away": "Texas",
 "home": "Wake Forest",
 "home_spread": 3.5,
-"home_spread_odds": -118,
+"home_spread_odds": -115,
 "open_home_spread": 3.5,
 "total": 45.5,
 "open_total": 51.5,
-"ml_away": -166,
-"ml_home": 138,
+"ml_away": -168,
+"ml_home": 140,
 "final": null
 },
 {
@@ -3318,7 +3318,7 @@
 "open_home_spread": 5.5,
 "total": 37.5,
 "open_total": 36.5,
-"ml_away": -154,
+"ml_away": -152,
 "ml_home": 125,
 "final": null
 },
