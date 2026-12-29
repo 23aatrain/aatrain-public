@@ -1,0 +1,154 @@
+Tuesday, and the holiday break is over: 55 games on the model's board, from noon to 10 PM ET. AAtrain has two spread tickets, both in the Southland, both taken at the opener. Three totals fit the rule. Lines as of 11:54 AM ET. Confidence comes in coffee cups, 1 to 3.
+
+## AAtrain's bets
+
+> **AAtrain's bet:** ![Lamar](cbb-data/logos/2320.png) **Lamar +18.5 -110** (BetMGM) · Lamar at Boise State, Tue Dec 29, 9:00 PM ET
+
+> **AAtrain's bet:** ![Stephen F. Austin](cbb-data/logos/2617.png) **Stephen F. Austin -5.5 -110** (BetMGM) · Northwestern State at Stephen F. Austin, Tue Dec 29, 7:30 PM ET
+
+## The bets, broken down
+
+### Lamar +18.5 vs Boise State
+
+![Lamar](cbb-data/logos/2320.png) ![Boise State](cbb-data/logos/68.png)
+
+Size: 1.10u to win 1.00u. ExtraMile Arena, Boise.
+
+**The numbers**
+
+- **Market:** Boise State **-19.5** now. It opened **-18.5**, which is his number. He's a point better than the current price.
+- **Model:** Boise State **-14.8**. That's 3.7 points of edge against the opener and 4.7 against the current line. It's the sixth-biggest side gap on the board, and the only one of the top six he bet.
+- **Possessions:** about 76.9, one of the fastest games on the slate. Total 169.5 (opened 170.5), model total 166.0.
+- **Who's out:** the site's file lists Lamar's ![Niccolo Moretti](headshots/cbb/5126036.jpg) Niccolo Moretti. Nobody for Boise State. More on Moretti in the tire check.
+
+**Why it works**
+
+- ![Dovydas Butka](headshots/cbb/5240935.jpg) **Boise State comes home on a two-game skid.** At the Capistrano Invitational it lost 83-75 to Santa Clara and then 73-61 to New Mexico, which outrebounded it 45-33. Leon Rice said afterward that the "bad runs are happening too quick." Dovydas Butka (17.3 points, 60% from the floor) and Spencer Ahrens (17.1) carry the scoring. This matters because a team that just lost twice in a row isn't priced like one when it's laying 19.5.
+- ![Quante Berry](headshots/cbb/5105618.jpg) **Quante Berry gets to the line.** Lamar's senior guard scores 21.9 a game. In the 72-70 win at UTRGV on Dec 21 he had 25, and 14 of them came on 18 free throws. Lamar went 23 of 32 at the line that night. This matters for a big dog because free throws stop the clock and keep it out of a 20-point blowout.
+- **Lamar plays close games.** The Cardinals are 7-6 and 2-2 in the Southland. Two of their recent results came down to the last possession: the win at UTRGV, and a 70-69 home loss to Northwestern State on Dec 5. A team that hangs around against its own league isn't automatically a team that hangs around at Boise. But the model doesn't see a talent gap of 19.
+- ![Lamar Washington](headshots/cbb/5106284.jpg) **Boise State is still sorting out its guards.** Against New Mexico, Lamar Washington made his first start for the Broncos and went 0 of 6. This is Boise State's last non-conference game before it opens league play at Utah State on Jan 6. A Southland visitor a week before a league road opener is a spot where focus can drift.
+
+**Tire check**
+
+- **Moretti is the big one.** He is Lamar's point guard: 11 starts, 29 minutes, 10.2 points and 6.6 assists a game. He didn't play in the Dec 21 win at UTRGV, and the site's file lists him out again. No news source explains the absence, and I couldn't confirm it either way. The model's injury adjustment for this game is zero, so its 14.8 may be too kind to a Lamar team with no lead guard. Cut a point or two off the edge and it's still there, but thinner.
+- **Speed cuts both ways.** About 77 possessions each is a lot of trips for a better team to stack up runs. Big spreads with lots of possessions are where dogs get buried.
+- **The market went the other way.** Boise State moved from -18.5 to -19.5. He has the better number, but nobody else seems to agree with the model.
+- **Home after six days off.** Boise State gets rest and its own floor after two straight losses away from home. That's the spot where a favorite cleans up its mistakes.
+
+Sources: [Yahoo Sports / SI, Boise State vs New Mexico](https://sports.yahoo.com/mens-college-basketball/articles/boise-state-mens-basketball-goes-230451276.html) · [FOX Sports (AP), Santa Clara 83, Boise State 75](https://www.foxsports.com/articles/cbk/longcor-scores-24-points-to-help-santa-clara-take-down-boise-state-8375) · [ESPN, Lamar 72, UTRGV 70](https://www.espn.com/mens-college-basketball/game?gameId=401925018) · [ESPN, Northwestern State 70, Lamar 69](https://www.espn.ph/mens-college-basketball/recap?gameId=401925015)
+
+**Verdict:** the model's biggest edge of his two tickets, against a home team that's lost two straight. The missing point guard is something the model hasn't priced. One cup.
+
+### Stephen F. Austin -5.5 vs Northwestern State
+
+![Northwestern State](cbb-data/logos/2466.png) ![Stephen F. Austin](cbb-data/logos/2617.png)
+
+Size: 1.10u to win 1.00u. William R. Johnson Coliseum, Nacogdoches, Texas.
+
+**The numbers**
+
+- **Market:** SFA **-8.5** now. It opened **-5.5**, his number. The line has moved 3 points his way since he bet it.
+- **Model:** SFA **-8.8**. That was a 3.4-point edge against the opener. The market has since moved almost all the way to the model, so his ticket beats the current price by 3.
+- **Possessions:** about 66.3, a little slow, but not a rock fight. Total 138.5 (opened 139.5), model total 140.6.
+- **Who's out:** nobody listed for either team in the site's file.
+
+**Why it works**
+
+- **SFA is back home.** The Lumberjacks are 8-5 and 4-1 at home. Their last three games were all losses on the road, by 3, 4 and 3 points: at Louisiana Tech 64-61, at UTRGV 74-70 and at Texas A&M-Corpus Christi 81-78. This matters because the skid looks worse than it is. Three one-possession road losses don't say much about a home game in Nacogdoches.
+- ![Erik Makke](headshots/cbb/5462742.jpg) **Erik Makke can shoot.** The freshman guard scores 17.3 a game and hits 48.6% of his threes, per the site's rotation file. He's averaged 16.2 over the last 10 games. This matters because an SFA team that shoots 44.7% over its last 10 has a go-to scorer when the game tightens. ![Gediminas Alisas](headshots/cbb/5314593.jpg) Gediminas Alisas (10.4 points, 66.7% from the floor) gives it an inside option too.
+- **The market agrees.** The line moved from -5.5 to -8.5, right to the model's number. He has the best number anyone will get today, and laying 5.5 against a fair price of about 8.8 is the cleanest edge on his card.
+- **History:** SFA's Dec 19 recap put head coach Braeuer's Southland record at 21-3, with 10-2 on the road. That's mostly past seasons, not this roster, so it's context, not a reason.
+
+**Tire check**
+
+- ![Kai Simpson](headshots/cbb/5462711.jpg) **Northwestern State is playing well.** The Demons are 6-7 but 2-1 in the Southland, and 6-4 over their last 10. In those 10 games they've held opponents to 64.5 points. They beat Southeastern Louisiana 81-55 on Dec 21 after leading 47-19 at half. Kai Simpson scores 16.4 a game.
+- ![Izzy Miles](headshots/cbb/5176781.jpg) **Izzy Miles changes the picture.** He's played just 7 of 13 games, per the site's file, and he's been very good since he came back: 13.9 points, 44% from three, 21 points and 4 steals against SE Louisiana. A model built on full-season numbers may be underrating a Demons team that has him back. He also had 14 in the 70-69 win at Lamar.
+- **SFA has been losing late.** Three straight close losses can be a fluke, but it could also be a team that can't close.
+
+Sources: [FOX Sports (AP) game preview](https://www.foxsports.com/articles/cbk/sfa-hosts-miles-and-northwestern-state) · [SFA Athletics, UTRGV recap](https://sfajacks.com/news/2026/12/19/mens-basketball-lumberjacks-late-rally-falls-short-at-utrgv-74-70) · [ESPN, TAMU-CC 81, SFA 78](https://www.espn.com/mens-college-basketball/recap/_/gameId/401925093) · [CBS Sports (AP), Northwestern State 81, SE Louisiana 55](https://www.cbssports.com/college-basketball/gametracker/recap/NCAAB_20261221_SELOU@NWST/)
+
+**Verdict:** the market moved 3 points his way and the model is at -8.8. The Izzy Miles return is the main thing the model might be missing. Two cups.
+
+## Fits the rule
+
+The rule wants a model total 4+ off the opener, with the line still within half a point of it. Three fit today. None are on his card, so these are model leans, not plays, and they didn't get a full deep dive.
+
+- ![Stonehill](cbb-data/logos/284.png) ![Dartmouth](cbb-data/logos/159.png) **Stonehill @ Dartmouth, Over 138.5.** Model **142.7**, opener 138.5, still 138.5. 4.2 over. About 68.8 possessions each, and nobody listed out. 2:00 PM ET. One cup.
+- ![Morgan State](cbb-data/logos/2415.png) ![Auburn](cbb-data/logos/2.png) **Morgan State @ Auburn, Under 155.5.** Model **151.1**, opener 155.5, still 155.5. 4.4 under. The site's file lists Auburn's Kevin Overton and Morgan State's Ibrahima Traore and John Awoke out. A 39.5-point spread means a lot of bench minutes, so this one comes down to garbage time. 8:30 PM ET. Half a cup.
+- ![Princeton](cbb-data/logos/163.png) ![Saint Mary's](cbb-data/logos/2608.png) **Princeton @ Saint Mary's, Under 153.5.** Model **149.1**, opener 153.5, still 153.5. 4.4 under. About 67 possessions each. The site's file lists Princeton's Dalen Davis out. 10:00 PM ET. One cup.
+
+**Close but no:** Seattle U @ Illinois has the biggest total gap on the board (model **160.9**, opener 169.5, 8.6 under), but the line is a point off the opener at 168.5. Harvard @ Bryant (model 127.1, opener 134.5) has already dropped to 131.5. Lamar @ Boise State (model 166.0, opener 170.5) and Air Force @ Utah (model 159.1, opener 163.5) are a point off too. Model leans Under, no rule fits.
+
+## Biggest side gaps
+
+These are model leans only. Big spreads are where the model is least sure.
+
+- **Long Island @ Florida.** Market Florida -41.5, model Florida -33.9. That's 7.6 points to LIU, but the file lists Florida's Boogie Fland out along with four LIU players. Pass.
+- **Prairie View A&M @ Texas A&M.** Market A&M -36.5, model A&M -30.1. 6.4 points to Prairie View. The file lists A&M's PJ Haggerty out. Model lean, half a cup.
+- **Texas A&M-Corpus Christi @ Houston.** Market Houston -34.5, model Houston -29.4. 5.1 points to the Islanders. Model lean, half a cup.
+- **New Hampshire @ Iowa State.** Market Iowa State -36.5, model Iowa State -31.5. 5.0 points to UNH. Model lean, half a cup.
+- **NC State @ Miami.** Market Miami -8.5 (opened -10.5), model Miami -12.5. 4.0 points to Miami. The model agrees with the opener, not the move. Model lean, one cup.
+
+## The rest
+
+| Game | Time (ET) | Spread now | Model | Total now (open) | Model total |
+|---|---|---|---|---|---|
+| **Virginia @ Clemson** (tipped) | 12:00 PM | Virginia -10.5 | Virginia -9.7 | 139.5 (140.5) | 137.1 |
+| **Texas A&M-Corpus Christi @ Houston** | 2:00 PM | Houston -34.5 | Houston -29.4 | 138.5 (137) | 137.9 |
+| **Harvard @ Bryant** | 2:00 PM | Harvard -1.5 | Harvard -0.9 | 131.5 (134.5) | 127.1 |
+| **Stonehill @ Dartmouth** | 2:00 PM | Dartmouth -6.5 | Dartmouth -7.3 | 138.5 (138.5) | 142.7 |
+| **Houston Christian @ Oklahoma State** | 2:00 PM | Oklahoma State -23.5 | Oklahoma State -22.2 | 156.5 (158.5) | 160.4 |
+| **Bethune-Cookman @ Cincinnati** | 5:00 PM | Cincinnati -22.5 | Cincinnati -20.4 | 147.5 (145.5) | 143.6 |
+| **Long Island @ Florida** | 6:00 PM | Florida -41.5 | Florida -33.9 | 147.5 (148.5) | 149.9 |
+| **Delaware State @ Rutgers** | 6:00 PM | Rutgers -28.5 | Rutgers -27.2 | 149.5 (147.5) | 145.3 |
+| **South Carolina State @ South Carolina** | 6:00 PM | South Carolina -25.5 | South Carolina -23.8 | 140.5 (137.5) | 139.5 |
+| **Coppin State @ UMBC** | 6:00 PM | UMBC -5.5 | UMBC -5.5 | 135.5 (134.5) | 133.0 |
+| **Syracuse @ Florida State** | 6:00 PM | Syracuse -2 | Florida State -1.1 | 153.5 (160.5) | 159.3 |
+| **Maine @ Brown** | 6:00 PM | Brown -9.5 | Brown -9.6 | 134.5 (135.5) | 135.2 |
+| **Columbia @ UAlbany** | 6:30 PM | Columbia -7.5 | Columbia -8.1 | 147.5 (149.5) | 148.2 |
+| **Radford @ Maryland** | 6:30 PM | Maryland -21.5 | Maryland -18.8 | 144.5 (145.5) | 146.0 |
+| **Seattle U @ Illinois** | 7:00 PM | Illinois -28.5 | Illinois -26.1 | 168.5 (169.5) | 160.9 |
+| **Norfolk State @ Tennessee** | 7:00 PM | Tennessee -30.5 | Tennessee -31.7 | 140.5 (143.5) | 139.0 |
+| **Fairleigh Dickinson @ Villanova** | 7:00 PM | Villanova -27.5 | Villanova -24.7 | 145.5 (144.5) | 140.9 |
+| **Quinnipiac @ Rider** | 7:00 PM | Quinnipiac -6.5 | Quinnipiac -3.3 | 140.5 (143.5) | 144.9 |
+| **Siena @ Fairfield** | 7:00 PM | Siena -3.5 | Siena -1.2 | 167.5 (165.5) | 162.7 |
+| **Northern Iowa @ Belmont** | 7:00 PM | Belmont -6.5 | Belmont -7.2 | 144.5 (144.5) | 142.4 |
+| **Drake @ Indiana State** | 7:00 PM | Drake -3.5 | Drake -1.9 | 140.5 (140.5) | 140.7 |
+| **Iona @ Merrimack** | 7:00 PM | Merrimack -4.5 | Merrimack -5.5 | 127.5 (128.5) | 127.8 |
+| **Marist @ Mount St. Mary's** | 7:00 PM | Marist -2.5 | Marist -0.5 | 126.5 (129.5) | 126.8 |
+| **Mississippi Valley State @ Baylor** | 7:00 PM | Baylor -36.5 | Baylor -31.7 | 145.5 (145.5) | 141.9 |
+| **North Florida @ Georgia** | 7:00 PM | Georgia -25.5 | Georgia -23.6 | 167.5 (168.5) | 163.3 |
+| **Northwestern State @ Stephen F. Austin** | 7:30 PM | SFA -8.5 | SFA -8.8 | 138.5 (139.5) | 140.6 |
+| **East Texas A&M @ Texas** | 8:00 PM | Texas -36.5 | Texas -35.7 | 155.5 (154.5) | 152.3 |
+| **Penn @ Michigan State** | 8:00 PM | Michigan State -24.5 | Michigan State -21.8 | 152.5 (149.5) | 152.0 |
+| **Alcorn State @ Vanderbilt** | 8:00 PM | Vanderbilt -48.5 | Vanderbilt -46.1 | 166.5 (165.5) | 160.4 |
+| **New Orleans @ Kansas** | 8:00 PM | Kansas -37.5 | Kansas -38.2 | 155.5 (157.5) | 157.7 |
+| **NC State @ Miami** | 8:00 PM | Miami -8.5 | Miami -12.5 | 151.5 (156.5) | 154.2 |
+| **Prairie View A&M @ Texas A&M** | 8:00 PM | Texas A&M -36.5 | Texas A&M -30.1 | 163.5 (161.5) | 159.1 |
+| **UTRGV @ Arkansas** | 8:00 PM | Arkansas -22.5 | Arkansas -22.6 | 144.5 (144.5) | 144.8 |
+| **UIC @ Murray State** | 8:00 PM | Murray State -11.5 | Murray State -12.4 | 149.5 (152.5) | 151.5 |
+| **Illinois State @ Evansville** | 8:00 PM | Illinois State -6.5 | Illinois State -4.7 | 146.5 (147.5) | 147.1 |
+| **Chicago State @ Northwestern** | 8:00 PM | Northwestern -15.5 | Northwestern -17.4 | 134.5 (135.5) | 135.9 |
+| **Oral Roberts @ TCU** | 8:00 PM | TCU -23.5 | TCU -21.5 | 152.5 (152.5) | 149.8 |
+| **UTSA @ Minnesota** | 8:00 PM | Minnesota -22.5 | Minnesota -24.1 | 147.5 (146.5) | 144.6 |
+| **Omaha @ Kansas State** | 8:00 PM | Kansas State -18.5 | Kansas State -16.3 | 147.5 (149.5) | 146.2 |
+| **New Hampshire @ Iowa State** | 8:00 PM | Iowa State -36.5 | Iowa State -31.5 | 135.5 (134.5) | 131.3 |
+| **Denver @ Colorado** | 8:00 PM | Colorado -13.5 | Colorado -16.3 | 145.5 (145.5) | 145.5 |
+| **Morgan State @ Auburn** | 8:30 PM | Auburn -39.5 | Auburn -37.1 | 155.5 (155.5) | 151.1 |
+| **South Dakota @ Iowa** | 8:30 PM | Iowa -21.5 | Iowa -23.9 | 134.5 (134.5) | 138.0 |
+| **Pacific @ Utah State** | 9:00 PM | Utah State -21.5 | Utah State -20.7 | 153.5 (152.5) | 147.7 |
+| **Fresno State @ UC Irvine** | 9:00 PM | UC Irvine -11.5 | UC Irvine -12.0 | 147.5 (148.5) | 149.4 |
+| **Lamar @ Boise State** | 9:00 PM | Boise State -19.5 | Boise State -14.8 | 169.5 (170.5) | 166.0 |
+| **Valparaiso @ Bradley** | 9:00 PM | Valparaiso -5.5 | Valparaiso -3.5 | 138.5 (140.5) | 136.8 |
+| **Southern Illinois @ Arizona State** | 9:00 PM | Arizona State -18.5 | Arizona State -14.3 | 147.5 (147.5) | 145.9 |
+| **San Diego State @ UCLA** | 10:00 PM | UCLA -9.5 | UCLA -10.9 | 147.5 (148.5) | 147.3 |
+| **Yale @ San Francisco** | 10:00 PM | San Francisco -5.5 | San Francisco -5.6 | 135.5 (134.5) | 132.6 |
+| **Pepperdine @ Loyola Marymount** | 10:00 PM | Pepperdine -2.5 | Loyola Marymount -0.8 | 146.5 (147.5) | 147.5 |
+| **Princeton @ Saint Mary's** | 10:00 PM | Saint Mary's -14.5 | Saint Mary's -15.4 | 153.5 (153.5) | 149.1 |
+| **South Dakota State @ Nevada** | 10:00 PM | Nevada -17.5 | Nevada -15.4 | 149.5 (148) | 148.1 |
+| **Air Force @ Utah** | 10:00 PM | Utah -11.5 | Utah -11.2 | 162.5 (163.5) | 159.1 |
+| **Samford @ Alabama** | 10:00 PM | Alabama -25.5 | Alabama -23.9 | 169.5 (170.5) | 167.2 |
+
+Quick hit: two Southland tickets, both at the opener. SFA's has already moved 3 points his way. Lamar's has the bigger model edge and the bigger question mark at point guard. Three totals fit the rule, led by the Stonehill/Dartmouth Over. ☕
+
+Tip-off soon. Hydrate. — Tess

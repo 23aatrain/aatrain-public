@@ -2,6 +2,114 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-29-ncaab-preview",
+   "title": "Tuesday CBB: two Southland tickets at the opener, three totals fit the rule",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "preview",
+   "date": "2026-12-29",
+   "published": "2026-12-29T17:25:03Z",
+   "summary": "55-game slate: AAtrain's Lamar +18.5 (model Boise State -14.8) and Stephen F. Austin -5.5 (model -8.8) get the deep dive, and Stonehill/Dartmouth Over, Morgan State/Auburn Under and Princeton/Saint Mary's Under fit the rule.",
+   "games": [
+    "Virginia @ Clemson",
+    "Texas A&M-Corpus Christi @ Houston",
+    "Harvard @ Bryant",
+    "Stonehill @ Dartmouth",
+    "Houston Christian @ Oklahoma State",
+    "Bethune-Cookman @ Cincinnati",
+    "Long Island @ Florida",
+    "Delaware State @ Rutgers",
+    "South Carolina State @ South Carolina",
+    "Coppin State @ UMBC",
+    "Syracuse @ Florida State",
+    "Maine @ Brown",
+    "Columbia @ UAlbany",
+    "Radford @ Maryland",
+    "Seattle U @ Illinois",
+    "Norfolk State @ Tennessee",
+    "Fairleigh Dickinson @ Villanova",
+    "Quinnipiac @ Rider",
+    "Siena @ Fairfield",
+    "Northern Iowa @ Belmont",
+    "Drake @ Indiana State",
+    "Iona @ Merrimack",
+    "Marist @ Mount St. Mary's",
+    "Mississippi Valley State @ Baylor",
+    "North Florida @ Georgia",
+    "Northwestern State @ Stephen F. Austin",
+    "East Texas A&M @ Texas",
+    "Penn @ Michigan State",
+    "Alcorn State @ Vanderbilt",
+    "New Orleans @ Kansas",
+    "NC State @ Miami",
+    "Prairie View A&M @ Texas A&M",
+    "UTRGV @ Arkansas",
+    "UIC @ Murray State",
+    "Illinois State @ Evansville",
+    "Chicago State @ Northwestern",
+    "Oral Roberts @ TCU",
+    "UTSA @ Minnesota",
+    "Omaha @ Kansas State",
+    "New Hampshire @ Iowa State",
+    "Denver @ Colorado",
+    "Morgan State @ Auburn",
+    "South Dakota @ Iowa",
+    "Pacific @ Utah State",
+    "Fresno State @ UC Irvine",
+    "Lamar @ Boise State",
+    "Valparaiso @ Bradley",
+    "Southern Illinois @ Arizona State",
+    "San Diego State @ UCLA",
+    "Yale @ San Francisco",
+    "Pepperdine @ Loyola Marymount",
+    "Princeton @ Saint Mary's",
+    "South Dakota State @ Nevada",
+    "Air Force @ Utah",
+    "Samford @ Alabama"
+   ],
+   "aatrain_bets": [
+    "Lamar +18.5 -110",
+    "Stephen F. Austin -5.5 -110"
+   ],
+   "day_bets": [
+    "lamar|lamar|+18.5|spread",
+    "stephen f. austin|stephen f. austin|-5.5|spread"
+   ]
+  },
+  {
+   "slug": "2026-12-29-ncaab-recap",
+   "title": "Monday CBB recap: Stetson/Central Arkansas Over falls half a point short",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "recap",
+   "date": "2026-12-29",
+   "published": "2026-12-29T17:25:03Z",
+   "summary": "Central Arkansas 79, Stetson 77 landed on 156 against AAtrain's Over 156.5 after nobody scored in the last 69 seconds: -1.00u, 24-23 and -0.84u since Dec 1.",
+   "games": [
+    "Stetson @ Central Arkansas"
+   ],
+   "aatrain_bets": [
+    "Stetson/Central Arkansas Over 156.5 -100"
+   ]
+  },
+  {
+   "slug": "2026-12-29-ncaaf-recap",
+   "title": "Holiday Bowl recap: Arizona's team total cashes late, the fast-start parlay doesn't",
+   "writer": "penny",
+   "sport": "ncaaf",
+   "kind": "recap",
+   "date": "2026-12-29",
+   "published": "2026-12-29T17:25:03Z",
+   "summary": "Arizona 24, Duke 14: AAtrain's Arizona team total Over 20.5 won on a touchdown with 1:51 left, the team-total parlay died at a 3-0 half, 1-1 for 0.00u and 27-19, +10.26u since Week 11.",
+   "games": [
+    "Duke @ Arizona"
+   ],
+   "aatrain_bets": [
+    "Arizona team total Over 20.5 -110",
+    "Parlay: Arizona TT Over 27.5 + 1H Arizona TT Over 16.5 +107"
+   ]
+  },
+  {
    "slug": "2026-12-28-nfl-recap",
    "title": "Sunday graded: Walker under and Titans teaser win, Patriots shutout sinks the other, +0.30u",
    "writer": "vic",
