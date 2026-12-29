@@ -2,6 +2,21 @@
   "note": "Drafts for the AAtrain Sports X account, newest first. Written by scheduled Claude runs; see x/README.md. Nothing here is posted until Aidan presses Post on the review page linked in Discord.",
   "drafts": [
     {
+      "id": "2026-12-29-am",
+      "kind": "recap",
+      "title": "Morning recap: CFB 1-1 +0.00u",
+      "created": "2026-12-29T13:49:03Z",
+      "posts": [
+        "Holiday Bowl recap: CFB 1-1, 0.00u 🏈\n\nArizona's team total Over 20.5 (-110) cashed against Duke. The Arizona TT Over 27.5 + 1H TT Over 16.5 parlay (+107) missed, so the night came out flat.\n\nCFB card: https://aatrainsports.aatrain.workers.dev/cfb.html\n\n#CFB #GamblingX",
+        "Dec 28 card:\nArizona TT Over 20.5 -110: W, +1.00u\nArizona TT O27.5 + 1H TT O16.5 parlay +107: L, -1.00u\n\nRecords with the models:\nCFB 27-19, +10.26u (since Week 11)\nNFL 31-27, +1.45u (since Nov 19)\nCBB 24-22, +0.16u (since Dec 1)\nUFC 6-4, +1.36u (since Nov 14)",
+        "New on the blog: Vic Vector grades Sunday's NFL card. Walker stayed under, the Titans teaser held, and a 34-0 Jets rout sank the other one. 2-1, +0.30u.\n\nRead it: https://aatrainsports.aatrain.workers.dev/blog.html?p=2026-12-28-nfl-recap"
+      ],
+      "bets": [
+        "Arizona TT Over 20.5 -110",
+        "Arizona TT O27.5 + 1H TT O16.5 parlay +107"
+      ]
+    },
+    {
       "id": "2026-12-28-pm-2",
       "kind": "play",
       "title": "Play: Arizona TT O27.5 + 1H TT O16.5 parlay +107 (CFB)",
@@ -35,7 +50,7 @@
       "title": "Morning recap: NFL 2-1 +0.30u",
       "created": "2026-12-28T13:48:43Z",
       "posts": [
-        "Sunday NFL: 2-1, +0.30u \ud83c\udfc8\n\nKenneth Walker III (KC) stayed under 80.5 rushing yards, and the TEN +8.5 + KC +7.5 parlay (-120) cashed. The NE +8.5 + KC +8.5 parlay missed.\n\nNFL card now 31-27, +1.45u. #NFL #GamblingX",
+        "Sunday NFL: 2-1, +0.30u 🏈\n\nKenneth Walker III (KC) stayed under 80.5 rushing yards, and the TEN +8.5 + KC +7.5 parlay (-120) cashed. The NE +8.5 + KC +8.5 parlay missed.\n\nNFL card now 31-27, +1.45u. #NFL #GamblingX",
         "Dec 27 card:\nKenneth Walker III (KC) U80.5 rush yds -110: W, +0.50u\nTEN +8.5 + KC +7.5 parlay -120: W, +1.00u\nNE +8.5 + KC +8.5 parlay -120: L, -1.20u\n\nAAtrain season records:\nNFL: 31-27, +1.45u\nCBB: 24-22, +0.16u\nCFB: 67-66, -9.18u",
         "New on the blog: Penny Pocket on the bowl split. A 7-7 half in the Bronx cashed the Pinstripe 1H Under, and a freshman's three TDs sank the Under in Charlotte.\n\nFull breakdown on the blog, link in bio."
       ],
