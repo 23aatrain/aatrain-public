@@ -1,10 +1,14 @@
-Tuesday, and the holiday break is over: 55 games on the model's board, from noon to 10 PM ET. AAtrain has two spread tickets, both in the Southland, both taken at the opener. Three totals fit the rule. Lines as of 11:54 AM ET. Confidence comes in coffee cups, 1 to 3.
+Tuesday, and the holiday break is over: 55 games on the model's board, from noon to 10 PM ET. AAtrain has three tickets: two Southland spreads taken at the opener, plus the Stonehill/Dartmouth Over. Three totals fit the rule at the opener. Lines as of 11:54 AM ET unless a section says otherwise. Confidence comes in coffee cups, 1 to 3.
+
+*Updated 2:05 PM ET: added Stonehill @ Dartmouth Over 136.5. That game tipped at 2:00 PM, before this update, so no live score here.*
 
 ## AAtrain's bets
 
 > **AAtrain's bet:** ![Lamar](cbb-data/logos/2320.png) **Lamar +18.5 -110** (BetMGM) · Lamar at Boise State, Tue Dec 29, 9:00 PM ET
 
 > **AAtrain's bet:** ![Stephen F. Austin](cbb-data/logos/2617.png) **Stephen F. Austin -5.5 -110** (BetMGM) · Northwestern State at Stephen F. Austin, Tue Dec 29, 7:30 PM ET
+
+> **AAtrain's bet:** ![Stonehill](cbb-data/logos/284.png) ![Dartmouth](cbb-data/logos/159.png) **Over 136.5 -104** (Novig) · Stonehill at Dartmouth, Tue Dec 29, 2:00 PM ET
 
 ## The bets, broken down
 
@@ -69,11 +73,42 @@ Sources: [FOX Sports (AP) game preview](https://www.foxsports.com/articles/cbk/s
 
 **Verdict:** the market moved 3 points his way and the model is at -8.8. The Izzy Miles return is the main thing the model might be missing. Two cups.
 
+### Over 136.5, Stonehill @ Dartmouth
+
+![Stonehill](cbb-data/logos/284.png) ![Dartmouth](cbb-data/logos/159.png)
+
+Size: 1.04u to win 1.00u. Leede Arena, Hanover, N.H. This one tipped at 2:00 PM, before the update reached it. No live score, no hindsight.
+
+**The numbers**
+
+- **Market:** total **136.5** as of 2:05 PM ET. It opened **138.5**. His 136.5 is the current price, 2 points under the opener.
+- **Model:** **142.7**. That's 4.2 over the opener and 6.2 over his number. It's the biggest Over gap on today's board.
+- **Possessions:** about 68.8. Dartmouth plays at 71.3 a game and Stonehill at 69.5. That's not a rock fight.
+- **Side:** Dartmouth -6.5 (opened -7.5), model Dartmouth -7.3.
+- **Who's out:** nobody listed for either team in the site's file.
+
+**Why it works**
+
+- ![Anton Strelnikov](headshots/cbb/5255091.jpg) **Dartmouth can score.** The Big Green put up 115.7 points per 100 possessions (102nd) on a 54.8% effective field-goal rate. Anton Strelnikov scores 14.1 a game on 61% in only 18.4 minutes. In the 89-63 win over Sacred Heart on Dec 20 he had 19 on 8 of 11, and ![Cameron McNamee](headshots/cbb/5241722.jpg) Cameron McNamee added 15. This matters because the Over needs one team to carry the scoring, and Dartmouth is the one.
+- **Second chances.** Dartmouth grabs 37.2% of its own misses (68th). Stonehill gives up offensive boards on 32.7% of opponent misses (269th). Boston College hit them on the glass 23-12 in the Dec 22 game. More misses turning into putbacks means more points per trip.
+- **Dartmouth's D-I games run high.** Leave out the three non-D-I blowouts and Dartmouth's ten games against D-I teams averaged about 150 total points. Its last three went 162 (New Hampshire), 147 (Temple) and 152 (Sacred Heart).
+
+**Tire check**
+
+- ![Trenton Ruth](headshots/cbb/5315083.jpg) **Stonehill's road offense is bad.** The Skyhawks are 1-7 away and have averaged about 55 points on the road. Their eight road games averaged roughly 126 total points, and none went over 146. They score 99.9 per 100 possessions (317th), make 46.7% of their twos (341st) and 64.7% of their free throws (334th). In the 57-55 loss at Boston College on Dec 22, Trenton Ruth led them with 15 and ![Eli Greenberg](headshots/cbb/5313953.jpg) Eli Greenberg had 14. Close game, but low scoring.
+- **The market went the other way.** The total fell 2 points from 138.5 to 136.5. He's taking the current price, not the opener. This is outside the rule's half-point window, so it's a bet off a 6-point model gap, not a rule play.
+- **The big numbers are padded.** Dartmouth's 82.5 points a game includes 107, 117 and 98 against non-D-I teams. The model works from possessions and efficiency, but the raw scoring averages overstate it.
+- **Rust.** Dartmouth hadn't played since Dec 20, and it's an afternoon tip over the holiday break. Cold shooting early is how a total stays under.
+
+Sources: [ABC News (AP), Dartmouth 89, Sacred Heart 63](https://abcnews.com/Sports/wireStory/strelnikovs-19-lead-dartmouth-sacred-heart-89-63-139078983) · [Field Level Media, Boston College 57, Stonehill 55](https://fieldlevelmedia.com/ncaab/boston-college-ekes-out-victory-over-upset-minded-stonehill/)
+
+**Verdict:** this is the biggest Over gap on the board, and his number is 6.2 under the model. But Stonehill's road scoring is the reason the market went down. One cup.
+
 ## Fits the rule
 
-The rule wants a model total 4+ off the opener, with the line still within half a point of it. Three fit today. None are on his card, so these are model leans, not plays, and they didn't get a full deep dive.
+The rule wants a model total 4+ off the opener, with the line still within half a point of it. Three fit at the opener. Stonehill/Dartmouth is now on his card at 136.5 and is broken down above. The other two aren't on his card, so they're model leans, not plays, and they didn't get a full deep dive.
 
-- ![Stonehill](cbb-data/logos/284.png) ![Dartmouth](cbb-data/logos/159.png) **Stonehill @ Dartmouth, Over 138.5.** Model **142.7**, opener 138.5, still 138.5. 4.2 over. About 68.8 possessions each, and nobody listed out. 2:00 PM ET. One cup.
+- **Stonehill @ Dartmouth, Over.** Model **142.7**, opener 138.5. It fit at the open. The total has since dropped to 136.5, and that's the number AAtrain bet. See his bet above.
 - ![Morgan State](cbb-data/logos/2415.png) ![Auburn](cbb-data/logos/2.png) **Morgan State @ Auburn, Under 155.5.** Model **151.1**, opener 155.5, still 155.5. 4.4 under. The site's file lists Auburn's Kevin Overton and Morgan State's Ibrahima Traore and John Awoke out. A 39.5-point spread means a lot of bench minutes, so this one comes down to garbage time. 8:30 PM ET. Half a cup.
 - ![Princeton](cbb-data/logos/163.png) ![Saint Mary's](cbb-data/logos/2608.png) **Princeton @ Saint Mary's, Under 153.5.** Model **149.1**, opener 153.5, still 153.5. 4.4 under. About 67 possessions each. The site's file lists Princeton's Dalen Davis out. 10:00 PM ET. One cup.
 
@@ -96,7 +131,7 @@ These are model leans only. Big spreads are where the model is least sure.
 | **Virginia @ Clemson** (tipped) | 12:00 PM | Virginia -10.5 | Virginia -9.7 | 139.5 (140.5) | 137.1 |
 | **Texas A&M-Corpus Christi @ Houston** | 2:00 PM | Houston -34.5 | Houston -29.4 | 138.5 (137) | 137.9 |
 | **Harvard @ Bryant** | 2:00 PM | Harvard -1.5 | Harvard -0.9 | 131.5 (134.5) | 127.1 |
-| **Stonehill @ Dartmouth** | 2:00 PM | Dartmouth -6.5 | Dartmouth -7.3 | 138.5 (138.5) | 142.7 |
+| **Stonehill @ Dartmouth** (tipped) | 2:00 PM | Dartmouth -6.5 | Dartmouth -7.3 | 136.5 (138.5) | 142.7 |
 | **Houston Christian @ Oklahoma State** | 2:00 PM | Oklahoma State -23.5 | Oklahoma State -22.2 | 156.5 (158.5) | 160.4 |
 | **Bethune-Cookman @ Cincinnati** | 5:00 PM | Cincinnati -22.5 | Cincinnati -20.4 | 147.5 (145.5) | 143.6 |
 | **Long Island @ Florida** | 6:00 PM | Florida -41.5 | Florida -33.9 | 147.5 (148.5) | 149.9 |
@@ -149,6 +184,6 @@ These are model leans only. Big spreads are where the model is least sure.
 | **Air Force @ Utah** | 10:00 PM | Utah -11.5 | Utah -11.2 | 162.5 (163.5) | 159.1 |
 | **Samford @ Alabama** | 10:00 PM | Alabama -25.5 | Alabama -23.9 | 169.5 (170.5) | 167.2 |
 
-Quick hit: two Southland tickets, both at the opener. SFA's has already moved 3 points his way. Lamar's has the bigger model edge and the bigger question mark at point guard. Three totals fit the rule, led by the Stonehill/Dartmouth Over. ☕
+Quick hit: two Southland tickets at the opener, plus an Over at Dartmouth that the market moved 2 points the other way. SFA's has already moved 3 points his way. Lamar's has the bigger model edge and the bigger question mark at point guard. Morgan State/Auburn and Princeton/Saint Mary's are the other rule fits, both model leans. ☕
 
 Tip-off soon. Hydrate. — Tess

@@ -3,13 +3,13 @@
  "posts": [
   {
    "slug": "2026-12-29-ncaab-preview",
-   "title": "Tuesday CBB: two Southland tickets at the opener, three totals fit the rule",
+   "title": "Tuesday CBB: two Southland tickets at the opener and a Stonehill/Dartmouth Over",
    "writer": "tess",
    "sport": "ncaab",
    "kind": "preview",
    "date": "2026-12-29",
    "published": "2026-12-29T17:25:03Z",
-   "summary": "55-game slate: AAtrain's Lamar +18.5 (model Boise State -14.8) and Stephen F. Austin -5.5 (model -8.8) get the deep dive, and Stonehill/Dartmouth Over, Morgan State/Auburn Under and Princeton/Saint Mary's Under fit the rule.",
+   "summary": "55-game slate: AAtrain's Lamar +18.5 (model Boise State -14.8), Stephen F. Austin -5.5 (model -8.8) and Stonehill/Dartmouth Over 136.5 (model 142.7) get the deep dive, and Morgan State/Auburn Under and Princeton/Saint Mary's Under fit the rule.",
    "games": [
     "Virginia @ Clemson",
     "Texas A&M-Corpus Christi @ Houston",
@@ -69,12 +69,15 @@
    ],
    "aatrain_bets": [
     "Lamar +18.5 -110",
-    "Stephen F. Austin -5.5 -110"
+    "Stephen F. Austin -5.5 -110",
+    "Stonehill/Dartmouth Over 136.5 -104"
    ],
    "day_bets": [
     "lamar|lamar|+18.5|spread",
-    "stephen f. austin|stephen f. austin|-5.5|spread"
-   ]
+    "stephen f. austin|stephen f. austin|-5.5|spread",
+    "stonehill at dartmouth|over|136.5|total"
+   ],
+   "updated": "2026-12-29T19:05:57Z"
   },
   {
    "slug": "2026-12-29-ncaab-recap",
