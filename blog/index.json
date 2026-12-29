@@ -3,13 +3,13 @@
  "posts": [
   {
    "slug": "2026-12-29-ncaab-preview",
-   "title": "Tuesday CBB: two Southland tickets, a Stonehill/Dartmouth Over and a first-half Under at Cincinnati",
+   "title": "Tuesday CBB: two Southland tickets, a Stonehill/Dartmouth Over and first-half Unders at Cincinnati and Florida",
    "writer": "tess",
    "sport": "ncaab",
    "kind": "preview",
    "date": "2026-12-29",
    "published": "2026-12-29T17:25:03Z",
-   "summary": "55-game slate: AAtrain's Lamar +18.5 (model Boise State -14.8), Stephen F. Austin -5.5 (model -8.8), Stonehill/Dartmouth Over 136.5 (model 142.7) and Bethune-Cookman/Cincinnati 1H Under 70.5 (model full game 143.6) get the deep dive, and Morgan State/Auburn Under and Princeton/Saint Mary's Under fit the rule.",
+   "summary": "55-game slate: AAtrain's Lamar +18.5 (model Boise State -14.8), Stephen F. Austin -5.5 (model -8.8), Stonehill/Dartmouth Over 136.5 (model 142.7), Bethune-Cookman/Cincinnati 1H Under 70.5 (model full game 143.6) and LIU/Florida 1H Under 70.5 (model full game 149.9, an Over lean) get the deep dive, and Morgan State/Auburn Under and Princeton/Saint Mary's Under fit the rule.",
    "games": [
     "Virginia @ Clemson",
     "Texas A&M-Corpus Christi @ Houston",
@@ -71,15 +71,17 @@
     "Lamar +18.5 -110",
     "Stephen F. Austin -5.5 -110",
     "Stonehill/Dartmouth Over 136.5 -104",
-    "Bethune-Cookman/Cincinnati 1H Under 70.5 -106"
+    "Bethune-Cookman/Cincinnati 1H Under 70.5 -106",
+    "LIU/Florida 1H Under 70.5 -104"
    ],
    "day_bets": [
     "bethune-cookman at cincinnati|under|70.5|1h total",
     "lamar|lamar|+18.5|spread",
+    "liu at florida|under|70.5|1h total",
     "stephen f. austin|stephen f. austin|-5.5|spread",
     "stonehill at dartmouth|over|136.5|total"
    ],
-   "updated": "2026-12-29T22:05:19Z"
+   "updated": "2026-12-29T23:10:36Z"
   },
   {
    "slug": "2026-12-29-ncaab-recap",

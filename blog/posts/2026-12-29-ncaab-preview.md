@@ -1,6 +1,6 @@
-Tuesday, and the holiday break is over: 55 games on the model's board, from noon to 10 PM ET. AAtrain has four tickets: two Southland spreads taken at the opener, the Stonehill/Dartmouth Over and a half-sized first-half Under at Cincinnati. Three totals fit the rule at the opener. Lines as of 11:54 AM ET unless a section says otherwise. Confidence comes in coffee cups, 1 to 3.
+Tuesday, and the holiday break is over: 55 games on the model's board, from noon to 10 PM ET. AAtrain has five tickets: two Southland spreads taken at the opener, the Stonehill/Dartmouth Over and two half-sized first-half Unders, at Cincinnati and at Florida. Three totals fit the rule at the opener. Lines as of 11:54 AM ET unless a section says otherwise. Confidence comes in coffee cups, 1 to 3.
 
-*Updated 5:10 PM ET: added Bethune-Cookman @ Cincinnati 1H Under 70.5. He put it on his card at 4:41 PM, before the 5:00 PM tip; the game had started by the time this update reached it, so no live score here. (Stonehill @ Dartmouth Over 136.5 was added at 2:05 PM, also after its tip.)*
+*Updated 6:10 PM ET: added Long Island @ Florida 1H Under 70.5. He put it on his card at 5:18 PM, before the 6:00 PM tip; the game had started by the time this update reached it, so no live score here. (Bethune-Cookman @ Cincinnati 1H Under 70.5 was added at 4:41 PM and Stonehill @ Dartmouth Over 136.5 at 2:05 PM, both before this run caught them.)*
 
 ## AAtrain's bets
 
@@ -11,6 +11,8 @@ Tuesday, and the holiday break is over: 55 games on the model's board, from noon
 > **AAtrain's bet:** ![Stonehill](cbb-data/logos/284.png) ![Dartmouth](cbb-data/logos/159.png) **Over 136.5 -104** (Novig) · Stonehill at Dartmouth, Tue Dec 29, 2:00 PM ET
 
 > **AAtrain's bet:** ![Bethune-Cookman](cbb-data/logos/2065.png) ![Cincinnati](cbb-data/logos/2132.png) **1H Under 70.5 -106** (Novig) · Bethune-Cookman at Cincinnati, Tue Dec 29, 5:00 PM ET
+
+> **AAtrain's bet:** ![Long Island](cbb-data/logos/112358.png) ![Florida](cbb-data/logos/57.png) **1H Under 70.5 -104** (Novig) · LIU at Florida, Tue Dec 29, 6:00 PM ET
 
 ## The bets, broken down
 
@@ -138,6 +140,37 @@ Sources: [Field Level Media, Cincinnati 73, Marist 55](https://fieldlevelmedia.c
 
 **Verdict:** the model's full-game number leans Under and Cincinnati's home games start slow, but the market went up and there's no first-half model behind it. Half a cup, sized like it.
 
+### 1H Under 70.5, Long Island @ Florida
+
+![Long Island](cbb-data/logos/112358.png) ![Florida](cbb-data/logos/57.png)
+
+Size: 0.54u to win 0.50u, another half-sized ticket. Tower Hill Arena, Gainesville. He added it at 5:18 PM, before the 6:00 PM tip. The game had started when this update got to it. No live score, no hindsight.
+
+**The numbers**
+
+- **Market:** full-game total **145.5** as of 5:40 PM ET. It opened **148.5**, so the market has come down 3. His first-half 70.5 is 2.25 under half of the full-game number.
+- **Model:** full game **149.9**, about 69.5 possessions. That's 1.4 over the opener and 4.4 over the current total. **The model leans Over, not Under.** The site has no first-half model, so nothing backs his exact bet, and the full-game number points the other way.
+- **Side:** Florida -40.5 (opened -38.5), model Florida -33.9.
+- **Who's out:** the site's file lists four for LIU: ![Daquan Davis](headshots/cbb/5101651.jpg) Daquan Davis (15.2 points), ![Jahki Howard](headshots/cbb/4869769.jpg) Jahki Howard (13.1), Vasean Allette and Justin Johnson. For Florida it lists Boogie Fland (6.8 points in 5 games).
+- **Rule check:** 1.4 off the opener, nowhere near the 4-point rule. His call, not a rule play.
+
+**Why it works**
+
+- **LIU is down its two leading scorers.** Davis limped off against Princeton on Dec 12 and missed the next two games. Howard, Allette and Johnson also sat at San Diego State on Dec 22. Davis and Howard are about 28 points a game between them. This matters because what's left is thin: LIU's listed starters average between 3.5 and 6.3 points each.
+- **LIU's road games against real teams stay low.** The Sharks are 2-12. At Notre Dame they lost 80-46 (126 total), at Louisville 73-57 (130), at San Diego State 86-49 (135) and at Seton Hall 67-60 (127). All four finished under 136. A team that scores in the 40s and 50s in places like this gives a first-half Under some room. Florida only needs to keep the game from running away.
+- **Florida's guards may be short.** Fland has missed the last seven games, per Athlon's preview. The site's file has him out again. A 40-point favorite missing a ball handler can still win big without playing fast.
+
+**Tire check**
+
+- **Florida scores in bunches.** The Gators are 11-2, shoot 50.9% from the floor and have scored 82 or more in each of their last four games. In the last one they beat Florida A&M 109-48, a 157-point game where ![Rueben Chinyelu](headshots/cbb/5174971.jpg) Rueben Chinyelu had 23 and 10. Florida can get to 50 by halftime on its own.
+- **The model disagrees.** It has the full game at 149.9, over the market, and it's the model's own number.
+- **Fland's status is unclear.** Athlon's preview said he could return tonight. If he plays, Florida has more offense than the site's file assumes.
+- **Blowout pace.** LIU gives up about 82 a game. A 40-point spread is a game where the favorite's starters can run up a big first half before the bench takes over.
+
+Sources: [Athlon Sports, LIU at Florida game preview](https://athlonsports.com/college-basketball/liu-sharks-at-florida-gators-ncaab-prediction-picks-odds-dec29-2026) · [FOX Sports, LIU schedule and results](https://www.foxsports.com/college-basketball/liu-sharks-team-schedule)
+
+**Verdict:** LIU is missing its two best scorers and has been held to the 40s and 50s on big-conference floors, but Florida's offense is rolling and the model's full-game number leans Over. Half a cup, sized like it.
+
 ## Fits the rule
 
 The rule wants a model total 4+ off the opener, with the line still within half a point of it. Three fit at the opener. Stonehill/Dartmouth is now on his card at 136.5 and is broken down above. The other two aren't on his card, so they're model leans, not plays, and they didn't get a full deep dive.
@@ -152,7 +185,7 @@ The rule wants a model total 4+ off the opener, with the line still within half 
 
 These are model leans only. Big spreads are where the model is least sure.
 
-- **Long Island @ Florida.** Market Florida -41.5, model Florida -33.9. That's 7.6 points to LIU, but the file lists Florida's Boogie Fland out along with four LIU players. Pass.
+- **Long Island @ Florida.** Market Florida -41.5, model Florida -33.9. That's 7.6 points to LIU, but the file lists Florida's Boogie Fland out along with four LIU players. Pass on the side. His first-half Under is broken down above.
 - **Prairie View A&M @ Texas A&M.** Market A&M -36.5, model A&M -30.1. 6.4 points to Prairie View. The file lists A&M's PJ Haggerty out. Model lean, half a cup.
 - **Texas A&M-Corpus Christi @ Houston.** Market Houston -34.5, model Houston -29.4. 5.1 points to the Islanders. Model lean, half a cup.
 - **New Hampshire @ Iowa State.** Market Iowa State -36.5, model Iowa State -31.5. 5.0 points to UNH. Model lean, half a cup.
@@ -168,7 +201,7 @@ These are model leans only. Big spreads are where the model is least sure.
 | **Stonehill @ Dartmouth** (tipped) | 2:00 PM | Dartmouth -6.5 | Dartmouth -7.3 | 136.5 (138.5) | 142.7 |
 | **Houston Christian @ Oklahoma State** | 2:00 PM | Oklahoma State -23.5 | Oklahoma State -22.2 | 156.5 (158.5) | 160.4 |
 | **Bethune-Cookman @ Cincinnati** (tipped; his 1H Under above) | 5:00 PM | Cincinnati -22.5 | Cincinnati -20.4 | 147.5 (145.5) | 143.6 |
-| **Long Island @ Florida** | 6:00 PM | Florida -41.5 | Florida -33.9 | 147.5 (148.5) | 149.9 |
+| **Long Island @ Florida** (tipped; his 1H Under above) | 6:00 PM | Florida -41.5 | Florida -33.9 | 147.5 (148.5) | 149.9 |
 | **Delaware State @ Rutgers** | 6:00 PM | Rutgers -28.5 | Rutgers -27.2 | 149.5 (147.5) | 145.3 |
 | **South Carolina State @ South Carolina** | 6:00 PM | South Carolina -25.5 | South Carolina -23.8 | 140.5 (137.5) | 139.5 |
 | **Coppin State @ UMBC** | 6:00 PM | UMBC -5.5 | UMBC -5.5 | 135.5 (134.5) | 133.0 |
@@ -218,6 +251,6 @@ These are model leans only. Big spreads are where the model is least sure.
 | **Air Force @ Utah** | 10:00 PM | Utah -11.5 | Utah -11.2 | 162.5 (163.5) | 159.1 |
 | **Samford @ Alabama** | 10:00 PM | Alabama -25.5 | Alabama -23.9 | 169.5 (170.5) | 167.2 |
 
-Quick hit: two Southland tickets at the opener, an Over at Dartmouth that the market moved 2 points the other way, and a half-sized first-half Under at Cincinnati. SFA's has already moved 3 points his way. Lamar's has the bigger model edge and the bigger question mark at point guard. Morgan State/Auburn and Princeton/Saint Mary's are the other rule fits, both model leans. ☕
+Quick hit: two Southland tickets at the opener, an Over at Dartmouth that the market moved 2 points the other way, and half-sized first-half Unders at Cincinnati and Florida. SFA's has already moved 3 points his way. Lamar's has the bigger model edge and the bigger question mark at point guard. Morgan State/Auburn and Princeton/Saint Mary's are the other rule fits, both model leans. ☕
 
 Tip-off soon. Hydrate. — Tess
