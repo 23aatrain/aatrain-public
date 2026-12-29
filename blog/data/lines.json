@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T09:55:56Z",
+"updated": "2026-12-29T10:55:14Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -262,7 +262,7 @@
 "total": 140.5,
 "open_total": 140.5,
 "ml_away": -590,
-"ml_home": 425,
+"ml_home": 427,
 "final": null
 },
 {
@@ -293,8 +293,8 @@
 "open_home_spread": 2.5,
 "total": 131.5,
 "open_total": 134.5,
-"ml_away": -123,
-"ml_home": -105,
+"ml_away": -122,
+"ml_home": -100,
 "final": null
 },
 {
@@ -467,7 +467,7 @@
 "home_spread": 7.5,
 "home_spread_odds": -115,
 "open_home_spread": 5.5,
-"total": 148,
+"total": 147.5,
 "open_total": 149.5,
 "ml_away": -295,
 "ml_home": 240,
@@ -609,7 +609,7 @@
 "away": "Siena",
 "home": "Fairfield",
 "home_spread": 3,
-"home_spread_odds": -109,
+"home_spread_odds": -111,
 "open_home_spread": 3.5,
 "total": 168,
 "open_total": 165.5,
@@ -693,7 +693,7 @@
 "open_home_spread": -5.5,
 "total": 138.5,
 "open_total": 139.5,
-"ml_away": 222,
+"ml_away": 220,
 "ml_home": -275,
 "final": null
 },
@@ -805,7 +805,7 @@
 "open_home_spread": -10.5,
 "total": 153.5,
 "open_total": 156.5,
-"ml_away": 345,
+"ml_away": 347,
 "ml_home": -455,
 "final": null
 },
@@ -929,12 +929,12 @@
 "away": "Illinois St",
 "home": "Evansville",
 "home_spread": 6.5,
-"home_spread_odds": -120,
+"home_spread_odds": -110,
 "open_home_spread": 6.5,
 "total": 146.5,
 "open_total": 147.5,
-"ml_away": -300,
-"ml_home": 240,
+"ml_away": -297,
+"ml_home": 237,
 "final": null
 },
 {
@@ -960,8 +960,8 @@
 "status": "scheduled",
 "away": "Morgan State",
 "home": "Auburn",
-"home_spread": -40.5,
-"home_spread_odds": -111,
+"home_spread": -39.5,
+"home_spread_odds": -104,
 "open_home_spread": -39.5,
 "total": 155.5,
 "open_total": 155.5,
