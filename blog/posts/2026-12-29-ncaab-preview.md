@@ -1,6 +1,6 @@
-Tuesday, and the holiday break is over: 55 games on the model's board, from noon to 10 PM ET. AAtrain has three tickets: two Southland spreads taken at the opener, plus the Stonehill/Dartmouth Over. Three totals fit the rule at the opener. Lines as of 11:54 AM ET unless a section says otherwise. Confidence comes in coffee cups, 1 to 3.
+Tuesday, and the holiday break is over: 55 games on the model's board, from noon to 10 PM ET. AAtrain has four tickets: two Southland spreads taken at the opener, the Stonehill/Dartmouth Over and a half-sized first-half Under at Cincinnati. Three totals fit the rule at the opener. Lines as of 11:54 AM ET unless a section says otherwise. Confidence comes in coffee cups, 1 to 3.
 
-*Updated 2:05 PM ET: added Stonehill @ Dartmouth Over 136.5. That game tipped at 2:00 PM, before this update, so no live score here.*
+*Updated 5:10 PM ET: added Bethune-Cookman @ Cincinnati 1H Under 70.5. He put it on his card at 4:41 PM, before the 5:00 PM tip; the game had started by the time this update reached it, so no live score here. (Stonehill @ Dartmouth Over 136.5 was added at 2:05 PM, also after its tip.)*
 
 ## AAtrain's bets
 
@@ -9,6 +9,8 @@ Tuesday, and the holiday break is over: 55 games on the model's board, from noon
 > **AAtrain's bet:** ![Stephen F. Austin](cbb-data/logos/2617.png) **Stephen F. Austin -5.5 -110** (BetMGM) · Northwestern State at Stephen F. Austin, Tue Dec 29, 7:30 PM ET
 
 > **AAtrain's bet:** ![Stonehill](cbb-data/logos/284.png) ![Dartmouth](cbb-data/logos/159.png) **Over 136.5 -104** (Novig) · Stonehill at Dartmouth, Tue Dec 29, 2:00 PM ET
+
+> **AAtrain's bet:** ![Bethune-Cookman](cbb-data/logos/2065.png) ![Cincinnati](cbb-data/logos/2132.png) **1H Under 70.5 -106** (Novig) · Bethune-Cookman at Cincinnati, Tue Dec 29, 5:00 PM ET
 
 ## The bets, broken down
 
@@ -104,6 +106,38 @@ Sources: [ABC News (AP), Dartmouth 89, Sacred Heart 63](https://abcnews.com/Spor
 
 **Verdict:** this is the biggest Over gap on the board, and his number is 6.2 under the model. But Stonehill's road scoring is the reason the market went down. One cup.
 
+### 1H Under 70.5, Bethune-Cookman @ Cincinnati
+
+![Bethune-Cookman](cbb-data/logos/2065.png) ![Cincinnati](cbb-data/logos/2132.png)
+
+Size: 0.53u to win 0.50u, a half-sized ticket. Fifth Third Arena, Cincinnati. He added it at 4:41 PM, before the 5:00 PM tip. The game had started when this update got to it. No live score, no hindsight.
+
+**The numbers**
+
+- **Market:** full-game total **147.5** as of 4:45 PM ET. It opened **145.5**. His first-half number is 70.5.
+- **Model:** full game **143.6**. That's 3.9 under the current total and 1.9 under the opener. The site has no first-half model, so there's no model number for his exact bet. The full-game number leans his way.
+- **Possessions:** about 70.2. Not a rock fight, not a track meet.
+- **Side:** Cincinnati -22.5 (opened -24.5), model Cincinnati -20.4.
+- **Who's out:** the site's file lists Bethune-Cookman's ![Daniel Perez-Rouzan](headshots/cbb/5108148.jpg) Daniel Perez-Rouzan (12.1 points in 7 games). Nobody for Cincinnati.
+- **Rule check:** the model is 1.9 off the opener, under the 4-point rule. This one is his call, not a rule play.
+
+**Why it works**
+
+- **Cincinnati's home games stay low.** The Bearcats are 12-1 with ten straight wins under first-year coach Jerrod Calhoun. In their nine games at Fifth Third Arena, opponents scored 53 to 68 every time except Xavier (81). Those nine averaged about 142 total points, and six of them finished under today's 147.5. This matters because a team that holds visitors in the 50s or 60s keeps the first half down too.
+- ![MJ Collins Jr.](headshots/cbb/5105401.jpg) **Slow starts, late bursts.** Against Marist on Dec 22, Cincinnati led only 28-21 at half (49 points) and then pulled away. MJ Collins Jr. had 18 of his 22 after the break. The Clemson win on Dec 19 was also a second-half pull-away, 63-50. A team that gets its runs late is what a first-half Under wants.
+- **Bethune-Cookman's offense against good defenses.** The Wildcats are 2-11, all but one game away from home. They scored 42 at Virginia, 58 at Iowa and 58 at Texas Tech. Perez-Rouzan, one of their most efficient scorers (58.6% from the floor), is listed out. Fewer scorers means more empty trips in the first 20 minutes.
+
+**Tire check**
+
+- **B-CU's road games aren't all low.** Against Grand Canyon (180 total), Richmond (165), Creighton (153), Marshall (160) and San Diego State (163), the games ran well past 147. It went the other way on Dec 22, too: a 76-73 loss at Florida State, 149 total.
+- **The market went the other way.** The full total moved up 2, from 145.5 to 147.5. Somebody expects points.
+- **No model for halves.** The site's model works on the full game. Turning a full-game lean into a first-half bet is his read, not the model's. Cincinnati's 10 of 16 from three against Marist shows how fast a hot shooting half can break a 70.5.
+- **Blowout math cuts both ways.** A 22-point favorite can race to a 45-25 half. Cincinnati put up 95 on Xavier and 89 on Stetson at home.
+
+Sources: [Field Level Media, Cincinnati 73, Marist 55](https://fieldlevelmedia.com/ncaab/cincinnatis-second-half-burst-subdues-marist/) · [Wikipedia, 2026-27 Cincinnati Bearcats](https://en.wikipedia.org/wiki/2026%E2%80%9327_Cincinnati_Bearcats_men%27s_basketball_team) · [ESPN, Bethune-Cookman schedule](https://africa.espn.com/mens-college-basketball/team/schedule/_/id/2065/bethune-cookman-wildcats)
+
+**Verdict:** the model's full-game number leans Under and Cincinnati's home games start slow, but the market went up and there's no first-half model behind it. Half a cup, sized like it.
+
 ## Fits the rule
 
 The rule wants a model total 4+ off the opener, with the line still within half a point of it. Three fit at the opener. Stonehill/Dartmouth is now on his card at 136.5 and is broken down above. The other two aren't on his card, so they're model leans, not plays, and they didn't get a full deep dive.
@@ -133,7 +167,7 @@ These are model leans only. Big spreads are where the model is least sure.
 | **Harvard @ Bryant** | 2:00 PM | Harvard -1.5 | Harvard -0.9 | 131.5 (134.5) | 127.1 |
 | **Stonehill @ Dartmouth** (tipped) | 2:00 PM | Dartmouth -6.5 | Dartmouth -7.3 | 136.5 (138.5) | 142.7 |
 | **Houston Christian @ Oklahoma State** | 2:00 PM | Oklahoma State -23.5 | Oklahoma State -22.2 | 156.5 (158.5) | 160.4 |
-| **Bethune-Cookman @ Cincinnati** | 5:00 PM | Cincinnati -22.5 | Cincinnati -20.4 | 147.5 (145.5) | 143.6 |
+| **Bethune-Cookman @ Cincinnati** (tipped; his 1H Under above) | 5:00 PM | Cincinnati -22.5 | Cincinnati -20.4 | 147.5 (145.5) | 143.6 |
 | **Long Island @ Florida** | 6:00 PM | Florida -41.5 | Florida -33.9 | 147.5 (148.5) | 149.9 |
 | **Delaware State @ Rutgers** | 6:00 PM | Rutgers -28.5 | Rutgers -27.2 | 149.5 (147.5) | 145.3 |
 | **South Carolina State @ South Carolina** | 6:00 PM | South Carolina -25.5 | South Carolina -23.8 | 140.5 (137.5) | 139.5 |
@@ -184,6 +218,6 @@ These are model leans only. Big spreads are where the model is least sure.
 | **Air Force @ Utah** | 10:00 PM | Utah -11.5 | Utah -11.2 | 162.5 (163.5) | 159.1 |
 | **Samford @ Alabama** | 10:00 PM | Alabama -25.5 | Alabama -23.9 | 169.5 (170.5) | 167.2 |
 
-Quick hit: two Southland tickets at the opener, plus an Over at Dartmouth that the market moved 2 points the other way. SFA's has already moved 3 points his way. Lamar's has the bigger model edge and the bigger question mark at point guard. Morgan State/Auburn and Princeton/Saint Mary's are the other rule fits, both model leans. ☕
+Quick hit: two Southland tickets at the opener, an Over at Dartmouth that the market moved 2 points the other way, and a half-sized first-half Under at Cincinnati. SFA's has already moved 3 points his way. Lamar's has the bigger model edge and the bigger question mark at point guard. Morgan State/Auburn and Princeton/Saint Mary's are the other rule fits, both model leans. ☕
 
 Tip-off soon. Hydrate. — Tess
