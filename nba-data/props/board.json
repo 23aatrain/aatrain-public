@@ -1,5 +1,5 @@
 {
-"updated": "Tue Dec 29, 12:45 PM ET",
+"updated": "Tue Dec 29, 1:57 PM ET",
 "date": "2026-12-29",
 "games": [
 {
@@ -103,14 +103,14 @@
 }
 ],
 "line": 6.5,
-"odds": -114.0,
-"book": "FanDuel",
+"odds": -120.0,
+"book": "theScore Bet",
 "model": {
 "proj": 6.8,
 "min": 23.3,
 "p": 0.492,
 "push": 0.0,
-"ev": -0.077
+"ev": -0.098
 }
 }
 ],
@@ -144,18 +144,18 @@
 }
 ],
 "line": 17.5,
-"odds": -105.0,
-"book": "Caesars",
+"odds": -102.0,
+"book": "FanDuel",
 "model": {
 "proj": 16.6,
 "min": 29.7,
 "p": 0.416,
 "push": 0.0,
-"ev": -0.187
+"ev": -0.176
 }
 }
 ],
-"other_picks": 0
+"other_picks": 1
 },
 {
 "game": "San Antonio Spurs @ Memphis Grizzlies",
@@ -176,6 +176,38 @@
 "started": false,
 "props": [
 {
+"player": "Jared McCain",
+"team": "Oklahoma City Thunder",
+"stat": "Threes",
+"side": "Over",
+"n_experts": 1,
+"status": "paper",
+"why": "",
+"experts": [
+{
+"name": "Austin Pendergrass",
+"src": "Action Network",
+"rec": "144-140-8",
+"units": 21.1,
+"line": 2.5,
+"odds": -156.0,
+"posted": "1:31 PM"
+}
+],
+"line": 2.5,
+"odds": -150.0,
+"book": "Fanatics",
+"model": {
+"proj": 3.3,
+"min": 31.5,
+"p": 0.679,
+"push": 0.0,
+"ev": 0.132
+},
+"logged": "Dec 29 1:37 PM",
+"src": "Action Network"
+},
+{
 "player": "Ryan Rollins",
 "team": "Milwaukee Bucks",
 "stat": "Points",
@@ -195,14 +227,14 @@
 }
 ],
 "line": 13.5,
-"odds": -105.0,
-"book": "BetMGM",
+"odds": -110.0,
+"book": "Fanatics",
 "model": {
 "proj": 15.0,
 "min": 29.6,
 "p": 0.544,
 "push": 0.0,
-"ev": 0.063
+"ev": 0.039
 }
 },
 {
@@ -234,14 +266,14 @@
 }
 ],
 "line": 18.5,
-"odds": -104.0,
+"odds": -106.0,
 "book": "FanDuel",
 "model": {
 "proj": 20.0,
 "min": 31.5,
 "p": 0.532,
 "push": 0.0,
-"ev": 0.044
+"ev": 0.034
 }
 },
 {
@@ -264,14 +296,14 @@
 }
 ],
 "line": 8.5,
-"odds": -122.0,
+"odds": -125.0,
 "book": "FanDuel",
 "model": {
 "proj": 9.4,
 "min": 22.9,
 "p": 0.522,
 "push": 0.0,
-"ev": -0.05
+"ev": -0.06
 }
 },
 {
@@ -305,7 +337,7 @@
 }
 }
 ],
-"other_picks": 2
+"other_picks": 4
 },
 {
 "game": "Miami Heat @ Dallas Mavericks",
@@ -346,7 +378,7 @@
 }
 }
 ],
-"other_picks": 2
+"other_picks": 3
 },
 {
 "game": "Brooklyn Nets @ Portland Trail Blazers",
@@ -376,18 +408,18 @@
 }
 ],
 "line": 20.5,
-"odds": -115.0,
-"book": "Fanatics",
+"odds": -110.0,
+"book": "FanDuel",
 "model": {
 "proj": 20.3,
 "min": 25.9,
 "p": 0.455,
 "push": 0.0,
-"ev": -0.15
+"ev": -0.132
 }
 }
 ],
-"other_picks": 0
+"other_picks": 1
 },
 {
 "game": "Philadelphia 76ers @ Sacramento Kings",
@@ -416,15 +448,15 @@
 "posted": "8:37 AM"
 }
 ],
-"line": 23.5,
-"odds": -122.0,
-"book": "FanDuel",
+"line": 24.5,
+"odds": -145.0,
+"book": "theScore Bet",
 "model": {
 "proj": 24.4,
 "min": 34.6,
-"p": 0.499,
+"p": 0.454,
 "push": 0.0,
-"ev": -0.092
+"ev": -0.233
 }
 },
 {
@@ -447,14 +479,14 @@
 }
 ],
 "line": 2.5,
-"odds": 100.0,
+"odds": -105.0,
 "book": "Fanatics",
 "model": {
 "proj": 2.0,
 "min": 34.6,
 "p": 0.276,
 "push": 0.0,
-"ev": -0.448
+"ev": -0.461
 }
 }
 ],
@@ -488,14 +520,14 @@
 }
 ],
 "line": 10.5,
-"odds": -120.0,
+"odds": -125.0,
 "book": "Fanatics",
 "model": {
 "proj": 10.6,
 "min": 30.4,
 "p": 0.461,
 "push": 0.0,
-"ev": -0.154
+"ev": -0.17
 }
 }
 ],
