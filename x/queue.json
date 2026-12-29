@@ -2,6 +2,17 @@
   "note": "Drafts for the AAtrain Sports X account, newest first. Written by scheduled Claude runs; see x/README.md. Nothing here is posted until Aidan presses Post on the review page linked in Discord.",
   "drafts": [
     {
+      "id": "2026-12-29-bracket",
+      "kind": "bracket",
+      "title": "Bracketology Dec 29: Georgia in, NC State out",
+      "created": "2026-12-29T18:13:27Z",
+      "posts": [
+        "Bracketology, Dec 29 🏀 What changed since yesterday:\n\n1 seeds: Illinois, Houston, Duke, Arizona (no change)\nIn: Georgia, Fairleigh Dickinson\nOut: NC State, Long Island University\n⬆ Baylor 9→8\n\nFull bracket: https://aatrainsports.aatrain.workers.dev/cbb-bracket.html\n#MarchMadness",
+        "The bubble:\n\nLast four in: Virginia Tech, Purdue, Villanova, Georgia\nFirst four out: NC State, Seton Hall, Minnesota, North Carolina\n\nTournament odds:\nKentucky 79% → 72%, even with a win"
+      ],
+      "bets": []
+    },
+    {
       "id": "2026-12-29-am",
       "kind": "recap",
       "title": "Morning recap: CFB 1-1 +0.00u",
