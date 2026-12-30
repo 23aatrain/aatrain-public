@@ -120,11 +120,14 @@ and only the headline facts; the detail lives on the linked page. Upload the PNG
 
 ## Posting (every draft)
 
-Only after Aidan's clear yes in that run's chat. Load the Claude in Chrome tools in one ToolSearch (tabs_context_mcp,
-tabs_create_mcp, navigate, computer, read_page, find, get_page_text, file_upload, browser_batch, tabs_close_mcp) and the
-anthropic-skills:chrome-browser skill. In a new tab open https://x.com/home and check the account is @AAtrainSports; if it is
-signed out or another account, stop and tell him (never type a password or code). At https://x.com/compose/post type post 1 as in
-"Typing into X's composer", attach its picture with file_upload on the composer's hidden file input (origin https://x.com; the file
-must be in the session's starting folder), use "Add post" for each reply, read everything back against the draft, then click
-"Post all" once. Check the profile shows it once; never post twice. If a step fails twice, stop and say what posted. End with
-the link to post 1 and close the tab.
+Only after Aidan's clear yes in that run's chat. Post from the built-in browser (the Claude desktop app's browser pane), not
+Claude in Chrome (Aidan, Dec 30 2026). Load its tools in one ToolSearch (query `mcp__remote-devices__Claude_Browser__`, max_results
+64; if only `enable__mcp__remote-devices__Claude_Browser` is there, call it first) and the anthropic-skills:built-in-browser skill.
+If it can't be reached, stop and tell him; don't switch to Chrome. Open https://x.com/home in a new tab (preview_start) and check
+the account is @AAtrainSports **before typing anything**; if it is signed out or another account, stop and tell him (never type a
+password or code). At https://x.com/compose/post type post 1 as in "Typing into X's composer", use "Add post" for each reply, read
+everything back against the draft, then click "Post all" once ("Post" for a single post). Check the profile shows it once; never
+post twice. If a step fails twice, stop and say what posted. End with the link to post 1 and close the tab.
+
+Pictures: the built-in browser had no file upload tool on Dec 30 2026. If a draft has a picture and there is still none, stop before
+posting and ask him whether to post it without the picture.
