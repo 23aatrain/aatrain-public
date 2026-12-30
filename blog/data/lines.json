@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T08:56:26Z",
+"updated": "2026-12-30T09:52:30Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -1189,9 +1189,9 @@
 "away": "Army",
 "home": "Holy Cross",
 "home_spread": 3.5,
-"home_spread_odds": -110,
+"home_spread_odds": -112,
 "open_home_spread": 2.5,
-"total": 143,
+"total": 143.5,
 "open_total": 141.5,
 "ml_away": -160,
 "ml_home": 135,
@@ -1273,8 +1273,8 @@
 "open_home_spread": -3.5,
 "total": 129.5,
 "open_total": 129.5,
-"ml_away": 164,
-"ml_home": -200,
+"ml_away": 167,
+"ml_home": -205,
 "final": null
 },
 {
@@ -1289,8 +1289,8 @@
 "open_home_spread": -10.5,
 "total": 159.5,
 "open_total": 157.5,
-"ml_away": 375,
-"ml_home": -490,
+"ml_away": 365,
+"ml_home": -483,
 "final": null
 },
 {
@@ -1305,8 +1305,8 @@
 "open_home_spread": 3.5,
 "total": 142.5,
 "open_total": 140.5,
-"ml_away": -150,
-"ml_home": 125,
+"ml_away": -142,
+"ml_home": 118,
 "final": null
 },
 {
@@ -1317,12 +1317,12 @@
 "away": "E Tennessee St",
 "home": "Mercer",
 "home_spread": 1.5,
-"home_spread_odds": -118,
+"home_spread_odds": -120,
 "open_home_spread": 1.5,
 "total": 154.5,
 "open_total": 153.5,
-"ml_away": -110,
-"ml_home": -109,
+"ml_away": -111,
+"ml_home": -108,
 "final": null
 },
 {
@@ -1349,12 +1349,12 @@
 "away": "Furman",
 "home": "VMI",
 "home_spread": 7.5,
-"home_spread_odds": -113,
+"home_spread_odds": -116,
 "open_home_spread": 7.5,
 "total": 153.5,
 "open_total": 152.5,
-"ml_away": -296,
-"ml_home": 237,
+"ml_away": -295,
+"ml_home": 232,
 "final": null
 },
 {
@@ -1369,7 +1369,7 @@
 "open_home_spread": 9.5,
 "total": 174.5,
 "open_total": 174.5,
-"ml_away": -562,
+"ml_away": -548,
 "ml_home": 413,
 "final": null
 },
@@ -1418,7 +1418,7 @@
 "total": 152.5,
 "open_total": 152.5,
 "ml_away": -185,
-"ml_home": 151,
+"ml_home": 150,
 "final": null
 },
 {
@@ -1529,7 +1529,7 @@
 "open_home_spread": -5.5,
 "total": 142.5,
 "open_total": 144.5,
-"ml_away": 230,
+"ml_away": 226,
 "ml_home": -283,
 "final": null
 },
@@ -1546,7 +1546,7 @@
 "total": 144.5,
 "open_total": 144.5,
 "ml_away": 317,
-"ml_home": -395,
+"ml_home": -405,
 "final": null
 },
 {
@@ -1605,7 +1605,7 @@
 "away": "Duke",
 "home": "G Tech",
 "home_spread": 20.5,
-"home_spread_odds": -113,
+"home_spread_odds": -115,
 "open_home_spread": 19.5,
 "total": 154.5,
 "open_total": 155.5,
@@ -1657,8 +1657,8 @@
 "open_home_spread": 1.5,
 "total": 147.5,
 "open_total": 147.5,
-"ml_away": -125,
-"ml_home": 103,
+"ml_away": -124,
+"ml_home": 102,
 "final": null
 },
 {
@@ -1690,7 +1690,7 @@
 "total": 158.5,
 "open_total": 162.5,
 "ml_away": -135,
-"ml_home": 112,
+"ml_home": 110,
 "final": null
 },
 {
@@ -3359,7 +3359,7 @@
 "away": "USC",
 "home": "Ole Miss",
 "home_spread": -3.5,
-"home_spread_odds": -105,
+"home_spread_odds": -108,
 "open_home_spread": 2.5,
 "total": 67.5,
 "open_total": 57.5,
@@ -3523,7 +3523,7 @@
 "open_home_spread": -3.5,
 "total": 43.5,
 "open_total": 48.5,
-"ml_away": 238,
+"ml_away": 239,
 "ml_home": -295,
 "final": null
 },
