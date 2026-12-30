@@ -1,6 +1,6 @@
-Tuesday, and the holiday break is over: 55 games on the model's board, from noon to 10 PM ET. AAtrain has five tickets: two Southland spreads taken at the opener, the Stonehill/Dartmouth Over and two half-sized first-half Unders, at Cincinnati and at Florida. Three totals fit the rule at the opener. Lines as of 11:54 AM ET unless a section says otherwise. Confidence comes in coffee cups, 1 to 3.
+Tuesday, and the holiday break is over: 55 games on the model's board, from noon to 10 PM ET. AAtrain has six tickets: two Southland spreads taken at the opener, the Stonehill/Dartmouth Over and three half-sized first-half Unders, at Cincinnati, at Florida and at Fairfield. Three totals fit the rule at the opener. Lines as of 11:54 AM ET unless a section says otherwise. Confidence comes in coffee cups, 1 to 3.
 
-*Updated 6:10 PM ET: added Long Island @ Florida 1H Under 70.5. He put it on his card at 5:18 PM, before the 6:00 PM tip; the game had started by the time this update reached it, so no live score here. (Bethune-Cookman @ Cincinnati 1H Under 70.5 was added at 4:41 PM and Stonehill @ Dartmouth Over 136.5 at 2:05 PM, both before this run caught them.)*
+*Updated 7:15 PM ET: added Siena @ Fairfield 1H Under 79.5. He put it on his card at 6:36 PM, before the 7:00 PM tip; the game had started by the time this update reached it, so no live score here. (Long Island @ Florida 1H Under 70.5 was added at 5:18 PM, Bethune-Cookman @ Cincinnati 1H Under 70.5 was added at 4:41 PM and Stonehill @ Dartmouth Over 136.5 at 2:05 PM, both before this run caught them.)*
 
 ## AAtrain's bets
 
@@ -13,6 +13,8 @@ Tuesday, and the holiday break is over: 55 games on the model's board, from noon
 > **AAtrain's bet:** ![Bethune-Cookman](cbb-data/logos/2065.png) ![Cincinnati](cbb-data/logos/2132.png) **1H Under 70.5 -106** (Novig) · Bethune-Cookman at Cincinnati, Tue Dec 29, 5:00 PM ET
 
 > **AAtrain's bet:** ![Long Island](cbb-data/logos/112358.png) ![Florida](cbb-data/logos/57.png) **1H Under 70.5 -104** (Novig) · LIU at Florida, Tue Dec 29, 6:00 PM ET
+
+> **AAtrain's bet:** ![Siena](cbb-data/logos/2561.png) ![Fairfield](cbb-data/logos/2217.png) **1H Under 79.5 -101** (Novig) · Siena at Fairfield, Tue Dec 29, 7:00 PM ET
 
 ## The bets, broken down
 
@@ -171,6 +173,37 @@ Sources: [Athlon Sports, LIU at Florida game preview](https://athlonsports.com/c
 
 **Verdict:** LIU is missing its two best scorers and has been held to the 40s and 50s on big-conference floors, but Florida's offense is rolling and the model's full-game number leans Over. Half a cup, sized like it.
 
+### 1H Under 79.5, Siena @ Fairfield
+
+![Siena](cbb-data/logos/2561.png) ![Fairfield](cbb-data/logos/2217.png)
+
+Size: 0.51u to win 0.50u, a third half-sized ticket. Leo D. Mahoney Arena, Fairfield, Conn. He added it at 6:36 PM, before the 7:00 PM tip. The game had started when this update got to it. No live score, no hindsight.
+
+**The numbers**
+
+- **Market:** full-game total **167.5** as of this update. It opened **165.5**, so it has gone up 2. His first-half 79.5 is 4.25 under half of the full-game number (83.75).
+- **Model:** full game **162.7**, about 74.6 possessions. That's 2.8 under the opener and 4.8 under the current total. Half of the model's number is about 81.4, so the full-game read leans his way. The site has no first-half model, so nothing prices his exact bet.
+- **Side:** Siena -3.5 (opened -3.5), model Siena -1.2.
+- **Who's out:** nobody listed for either team in the site's file.
+- **Rule check:** 2.8 off the opener, under the 4-point rule. His call, not a rule play.
+
+**Why it works**
+
+- ![Declan Wucherpfennig](headshots/cbb/5311735.jpg) **Fairfield's home games run low.** The Stags are 9-4 and 6-1 at home. Their six home games against D-I teams averaged about 135 total points: 123 against NJIT, 117 against Central Connecticut, 134 against Navy, 138 against Le Moyne. Visitors have scored between 46 and 79 there. This matters because a 79.5 first half needs a 160-type game, and Fairfield's floor hasn't produced one against D-I competition. Declan Wucherpfennig (17.6 points, 10 rebounds) had 15 and 10 in the 70-66 win at New Hampshire on Dec 22.
+- **Fairfield scores slowly.** Peyton Smith (9.4) and Tony Williams (10.5) are the next options after Wucherpfennig, and the starters shoot 34.6% to 40.5% outside of those two. A team that grinds out 60s and 70s keeps its half of the scoreboard down.
+- **Rust on one side.** Siena hasn't played since a 102-82 loss at Colgate on Dec 20, nine days ago. Fairfield last played Dec 22. Long layoffs over the holidays tend to show up as cold shooting early, which is the half a first-half Under cares about.
+
+**Tire check**
+
+- ![Tim Ibukunoluwa](headshots/cbb/5455089.jpg) **Siena games are track meets.** The Saints average about 87 points and give up about 85. All nine of their road games went over 150, and they averaged about 176 total. Freshman Tim Ibukunoluwa (21.5 points, 10.2 rebounds) has scored in double figures in every game, and ![Pace Prosser](headshots/cbb/5455090.jpg) Pace Prosser hands out 7.3 assists a game. At UAlbany on Dec 12, Siena led 50-23 at half. That's a 73-point first half, and Siena scored 50 of them by itself.
+- **The market went the other way.** The total climbed from 165.5 to 167.5. Somebody expects points.
+- **The schedule flatters Fairfield's defense.** Its strength of schedule ranks 353rd on the site's file. Siena's offense is better than most of what has visited Fairfield.
+- **No first-half model.** Turning a full-game lean of 4.8 points into a first-half Under is his read, not the model's.
+
+Sources: [ABC News (AP), Fairfield 70, New Hampshire 66](https://abcnews.com/Sports/wireStory/fairfield-secures-70-66-win-new-hampshire-139129302) · [Basketball Australia, Ibukunoluwa at UAlbany](https://www.basketball.com.au/news/aussies-ncaam-tim-ibukunoluwa-siena-december-13-2026) · [BVM Sports, Siena's watchlist pair](https://bvmsports.com/2026/12/11/sienas-ibukunoluwa-prosser-named-to-midseason-all-america-watchlist/)
+
+**Verdict:** the model leans Under and Fairfield's home floor has stayed low, but Siena's road games have all been shootouts and the market moved up. Half a cup, sized like it.
+
 ## Fits the rule
 
 The rule wants a model total 4+ off the opener, with the line still within half a point of it. Three fit at the opener. Stonehill/Dartmouth is now on his card at 136.5 and is broken down above. The other two aren't on his card, so they're model leans, not plays, and they didn't get a full deep dive.
@@ -213,7 +246,7 @@ These are model leans only. Big spreads are where the model is least sure.
 | **Norfolk State @ Tennessee** | 7:00 PM | Tennessee -30.5 | Tennessee -31.7 | 140.5 (143.5) | 139.0 |
 | **Fairleigh Dickinson @ Villanova** | 7:00 PM | Villanova -27.5 | Villanova -24.7 | 145.5 (144.5) | 140.9 |
 | **Quinnipiac @ Rider** | 7:00 PM | Quinnipiac -6.5 | Quinnipiac -3.3 | 140.5 (143.5) | 144.9 |
-| **Siena @ Fairfield** | 7:00 PM | Siena -3.5 | Siena -1.2 | 167.5 (165.5) | 162.7 |
+| **Siena @ Fairfield** (tipped; his 1H Under above) | 7:00 PM | Siena -3.5 | Siena -1.2 | 167.5 (165.5) | 162.7 |
 | **Northern Iowa @ Belmont** | 7:00 PM | Belmont -6.5 | Belmont -7.2 | 144.5 (144.5) | 142.4 |
 | **Drake @ Indiana State** | 7:00 PM | Drake -3.5 | Drake -1.9 | 140.5 (140.5) | 140.7 |
 | **Iona @ Merrimack** | 7:00 PM | Merrimack -4.5 | Merrimack -5.5 | 127.5 (128.5) | 127.8 |
@@ -251,6 +284,6 @@ These are model leans only. Big spreads are where the model is least sure.
 | **Air Force @ Utah** | 10:00 PM | Utah -11.5 | Utah -11.2 | 162.5 (163.5) | 159.1 |
 | **Samford @ Alabama** | 10:00 PM | Alabama -25.5 | Alabama -23.9 | 169.5 (170.5) | 167.2 |
 
-Quick hit: two Southland tickets at the opener, an Over at Dartmouth that the market moved 2 points the other way, and half-sized first-half Unders at Cincinnati and Florida. SFA's has already moved 3 points his way. Lamar's has the bigger model edge and the bigger question mark at point guard. Morgan State/Auburn and Princeton/Saint Mary's are the other rule fits, both model leans. ☕
+Quick hit: two Southland tickets at the opener, an Over at Dartmouth that the market moved 2 points the other way, and half-sized first-half Unders at Cincinnati, Florida and Fairfield. SFA's has already moved 3 points his way. Lamar's has the bigger model edge and the bigger question mark at point guard. Morgan State/Auburn and Princeton/Saint Mary's are the other rule fits, both model leans. ☕
 
 Tip-off soon. Hydrate. — Tess
