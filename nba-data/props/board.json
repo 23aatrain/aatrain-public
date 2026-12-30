@@ -1,5 +1,5 @@
 {
-"updated": "Tue Dec 29, 9:07 PM ET",
+"updated": "Tue Dec 29, 9:49 PM ET",
 "date": "2026-12-29",
 "games": [
 {
@@ -788,6 +788,36 @@
 }
 },
 {
+"player": "Trey Murphy III",
+"team": "Brooklyn Nets",
+"stat": "Points",
+"side": "Over",
+"n_experts": 1,
+"status": "model disagrees",
+"why": "The model\u2019s EV is 10% or less at the best price open now.",
+"experts": [
+{
+"name": "Brian Condon",
+"src": "Action Network",
+"rec": "366-310-14",
+"units": 8.5,
+"line": 15.5,
+"odds": -110.0,
+"posted": "9:20 PM"
+}
+],
+"line": 15.5,
+"odds": -110.0,
+"book": "Caesars",
+"model": {
+"proj": 16.6,
+"min": 32.2,
+"p": 0.517,
+"push": 0.0,
+"ev": -0.013
+}
+},
+{
 "player": "Donovan Clingan",
 "team": "Portland Trail Blazers",
 "stat": "Pts+Reb",
@@ -807,14 +837,14 @@
 }
 ],
 "line": 20.5,
-"odds": -105.0,
-"book": "Fanatics",
+"odds": -108.0,
+"book": "FanDuel",
 "model": {
 "proj": 20.3,
 "min": 25.9,
 "p": 0.455,
 "push": 0.0,
-"ev": -0.112
+"ev": -0.124
 }
 },
 {
@@ -867,14 +897,14 @@
 }
 ],
 "line": 14.5,
-"odds": -110.0,
+"odds": -115.0,
 "book": "BetMGM",
 "model": {
 "proj": 17.3,
 "min": 35.5,
 "p": 0.384,
 "push": 0.0,
-"ev": -0.267
+"ev": -0.283
 }
 },
 {
@@ -908,7 +938,7 @@
 }
 }
 ],
-"other_picks": 2
+"other_picks": 3
 },
 {
 "game": "Philadelphia 76ers @ Sacramento Kings",
@@ -919,33 +949,33 @@
 "started": false,
 "props": [
 {
-"player": "VJ Edgecombe",
-"team": "Philadelphia 76ers",
-"stat": "Steals",
-"side": "Under",
+"player": "De'Andre Hunter",
+"team": "Sacramento Kings",
+"stat": "Points",
+"side": "Over",
 "n_experts": 1,
 "status": "model disagrees",
 "why": "The model\u2019s EV is 10% or less at the best price open now.",
 "experts": [
 {
-"name": "Topper",
+"name": "Brian Condon",
 "src": "Action Network",
-"rec": "1583-1491-74",
-"units": 89.8,
-"line": 1.5,
-"odds": 102.0,
-"posted": "3:21 PM"
+"rec": "366-310-14",
+"units": 8.5,
+"line": 12.5,
+"odds": -130.0,
+"posted": "9:21 PM"
 }
 ],
-"line": 1.5,
-"odds": -112.0,
-"book": "FanDuel",
+"line": 12.5,
+"odds": -120.0,
+"book": "BetMGM",
 "model": {
-"proj": 1.7,
-"min": 33.2,
-"p": 0.542,
+"proj": 13.9,
+"min": 31.7,
+"p": 0.541,
 "push": 0.0,
-"ev": 0.027
+"ev": -0.008
 }
 },
 {
@@ -968,14 +998,14 @@
 }
 ],
 "line": 31.5,
-"odds": -110.0,
+"odds": -115.0,
 "book": "Fanatics",
 "model": {
 "proj": 31.8,
 "min": 35.4,
 "p": 0.476,
 "push": 0.0,
-"ev": -0.091
+"ev": -0.11
 }
 },
 {
@@ -998,14 +1028,44 @@
 }
 ],
 "line": 2.5,
-"odds": -115.0,
-"book": "BetMGM",
+"odds": -108.0,
+"book": "FanDuel",
 "model": {
 "proj": 2.0,
 "min": 34.6,
 "p": 0.276,
 "push": 0.0,
-"ev": -0.484
+"ev": -0.468
+}
+},
+{
+"player": "VJ Edgecombe",
+"team": "Philadelphia 76ers",
+"stat": "Steals",
+"side": "Under",
+"n_experts": 1,
+"status": "no price",
+"why": "Not open within 1 of the analyst\u2019s line, at -150 or better, at your books right now.",
+"experts": [
+{
+"name": "Topper",
+"src": "Action Network",
+"rec": "1583-1491-74",
+"units": 89.8,
+"line": 1.5,
+"odds": 102.0,
+"posted": "3:21 PM"
+}
+],
+"line": 1.5,
+"odds": 102.0,
+"book": "",
+"model": {
+"proj": 1.7,
+"min": 33.2,
+"p": 0.542,
+"push": 0.0,
+"ev": 0.096
 }
 },
 {
@@ -1131,14 +1191,44 @@
 }
 ],
 "line": 5.5,
-"odds": 120.0,
-"book": "theScore Bet",
+"odds": 132.0,
+"book": "FanDuel",
 "model": {
 "proj": 5.5,
 "min": 29.2,
 "p": 0.43,
 "push": 0.0,
-"ev": -0.054
+"ev": -0.002
+}
+},
+{
+"player": "Walker Kessler",
+"team": "Los Angeles Lakers",
+"stat": "Points",
+"side": "Over",
+"n_experts": 1,
+"status": "model disagrees",
+"why": "The model\u2019s EV is 10% or less at the best price open now.",
+"experts": [
+{
+"name": "Brian Condon",
+"src": "Action Network",
+"rec": "366-310-14",
+"units": 8.5,
+"line": 10.5,
+"odds": -120.0,
+"posted": "9:22 PM"
+}
+],
+"line": 10.5,
+"odds": 100.0,
+"book": "theScore Bet",
+"model": {
+"proj": 10.4,
+"min": 30.4,
+"p": 0.452,
+"push": 0.0,
+"ev": -0.095
 }
 },
 {
@@ -1161,14 +1251,14 @@
 }
 ],
 "line": 15.5,
-"odds": -110.0,
-"book": "Fanatics",
+"odds": -115.0,
+"book": "BetMGM",
 "model": {
 "proj": 15.8,
 "min": 31.1,
 "p": 0.472,
 "push": 0.0,
-"ev": -0.1
+"ev": -0.118
 }
 },
 {
