@@ -2,6 +2,25 @@
   "note": "Drafts for the AAtrain Sports X account, newest first. Written by scheduled Claude runs; see x/README.md. Nothing here is posted until Aidan presses Post on the review page linked in Discord.",
   "drafts": [
     {
+      "id": "2026-12-30-ref",
+      "kind": "ref",
+      "title": "You're the Ref: NFL, snap straight to the guard",
+      "created": "2026-12-30T23:13:00Z",
+      "posts": [
+        "You're the Ref 🏈 #NFL\n\nBlue has the ball at Red's 30. The quarterback, #12, stands back in the shotgun.\n\nThe center snapped the ball straight to the guard next to him, who ran for 10 yards. What's the call?\n\nToday's other five: https://aatrainsports.aatrain.workers.dev/games.html"
+      ],
+      "bets": [],
+      "ref": {
+        "day": 43,
+        "id": "nfl-snap-to-guard-on-the-line",
+        "choices": [
+          "Legal: first down",
+          "Illegal snap: 5 yards",
+          "Illegal touch: lose down"
+        ]
+      }
+    },
+    {
       "id": "2026-12-29-bracket",
       "kind": "bracket",
       "title": "Bracketology Dec 29: Georgia in, NC State out",
