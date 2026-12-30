@@ -10,17 +10,24 @@ to the main site carry over. A change that no longer matches the main site's cod
 import glob, json, os, re, shutil, sys, unicodedata
 
 SRC, OUT = sys.argv[1], sys.argv[2]
+# Paper tests stay on the main site only (Aidan, Dec 30 2026: "remove paper tests from my public GitHub site"; this ended the
+# Dec 23 2026 exception for the CBB and WCBB ones). Whole pages that are paper tests become a redirect, so old links still work.
+PAPER_PAGES = {'wcbb-bets.html': 'wcbb-grades.html', 'nba-props.html': 'nba-bets.html', 'skeptic.html': 'index.html'}
+PAPER_SCRIPTS = {'cbb-spreads-v2.js', 'cbb-halves.js', 'nba-v2.js', 'nba-1h.js'}
 SKIP_TOP = {'.git', 'x', '.github', 'tools', 'README.md', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'about.html', 'og-card.png', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'maker.html', 'golf-data', 'golfers',   # golf data and photos load live from the main site (public.js)
-            'experts.json', 'experts.js', 'blog-requests', 'blog-it.js', 'blog-drafts', 'blog-editor.html'}
+            *PAPER_PAGES, *PAPER_SCRIPTS, 'experts.json', 'experts.js', 'blog-requests', 'blog-it.js', 'blog-drafts', 'blog-editor.html'}
 OWN = {'x', 'public.js', 'public-names.js', 'index.html', 'tracker.html', 'blog.html', 'post.html', 'about.html', 'og-card.png', 'blog', 'wrangler.jsonc', 'worker', '.assetsignore', 'tools', '.github', '.git', 'README.md', '.nojekyll'}   # this repo's own files
-SKIP_FILES = ['nfl-data/expert_props_log.csv']
+SKIP_FILES = ['nfl-data/expert_props_log.csv', 'cbb-data/paper_overs.json', 'cbb-data/paper_totals.json', 'cbb-data/paper_spreads.json', 'nba-data/props']
 SITE = 'https://aatrainsports.aatrain.workers.dev/'
 
 EDITS = {
     'site-nav.js': [
         (re.compile(r",?\s*\{ href: 'blog-editor\.html'[^}]*\}"), ''),   # private blog editor (Dec 9 2026)
         (re.compile(r",?\s*\{ href: 'maker\.html'[^}]*\}"), ''),
-        ("desc: 'Future edges, totals and injury plays'", "desc: 'Model totals, plus spread and half paper tests'"),
+        ("desc: 'Future edges, totals and injury plays'", "desc: 'Upcoming games with model lines, total edges and the backtest'"),
+        (re.compile(r"\n\s*\{ href: 'wcbb-bets\.html'[^}]*\},"), ''),   # paper tests
+        (re.compile(r",\s*\{ href: 'nba-props\.html'[^}]*\}"), ''),
+        (re.compile(r"\n  // Skeptic check: a paper test.*?\}\); \}\);", re.S), ''),
         ("desc: 'Best price across your books, Novig and Kalshi'", "desc: 'Best price across the books you pick, Novig and Kalshi'"),
         ("desc: 'Your graded NFL bets by week'", "desc: \"AAtrain's graded NFL bets by week\""),
         ("desc: 'Your graded CFB bets by week'", "desc: \"AAtrain's graded CFB bets by week\""),
@@ -61,36 +68,30 @@ EDITS['cfb-week.html'] += [
     ("const AN_BOOKS = [69, 75, 49, 2988];", "const AN_BOOKS = window.publicBooks ? Object.keys(window.publicBooks()).map(Number) : [69, 75, 49, 2988];   // the visitor's books"),
     ("the most common line at FanDuel, BetMGM, Caesars and Fanatics, the same one the Line Shop shows", "the most common line at the books you picked in the Line Shop"),
 ]
-# Paper tests are not shown on the public site (Dec 18 2026); public.js hides the sections themselves
-EDITS['arb.html'] = [("Everything on this page, the paper test included, uses", "Everything on this page uses")]
-EDITS['cbb-grades.html'].append((" The live record is under Tracked totals below.", ""))
-# AAtrain's model picks, the CBB spread trackers and the CBB half trackers are public since Dec 23 2026 (Aidan), labeled as paper tests
+# Paper tests are not shown on the public site (see PAPER_PAGES). Sections other code still writes to are hidden with .pub-paper
+# (public.js), which also hides the rest by id in case the main site's markup changes and a pattern here stops matching.
+EDITS['arb.html'] = [
+    ("Everything on this page, the paper test included, uses", "Everything on this page uses"),
+    ('<section class="card"><h2>Paper test</h2>', '<section class="card pub-paper"><h2>Log</h2>'),
+]
+EDITS['nba-grades.html'] = [
+    (re.compile(r'<!-- Paper tests[^>]*-->\s*<section class="band" id="v2t"[^>]*></section>\s*'), ''),
+    (re.compile(r'<script src="nba-(?:v2|1h)\.js"></script>\s*'), ''),
+]
+EDITS['nhl-grades.html'] = [
+    (re.compile(r'<div data-pfold="b2b"><h2([^>]*)>Paper test: [^<]*</h2>'), r'<div class="pub-paper"><h2\1>Back-to-backs</h2>'),
+    (re.compile(r'(<div class="mut" id="b2bnote"[^>]*>).*?</div>', re.S), r'\1</div>'),
+]
 EDITS['cbb-grades.html'] += [
-    ("<h2>Future edges</h2>", "<h2>AAtrain’s model picks (paper test)</h2>"),
-    ("<b>It's still being proven:</b>", "<b>These are a paper test, not AAtrain's bets.</b> The rule is still being proven:"),
-    ("Bets already on your card stay listed until tip.", "Bets on AAtrain's card stay listed until tip."),
-    (" while this page is open, and new picks are sent to Discord.</p>", " while this page is open, at the sportsbooks you picked in the Line Shop.</p>"),
-    ("a Future edges pick needs", "an AAtrain’s model pick needs"),
+    (" The live record is under Tracked totals below.", ""),
+    ("<div><h2>Future edges</h2>", '<div class="pub-paper"><h2>Model picks</h2>'),
+    (re.compile(r'<div id="injwatch"[^>]*></div>'), ''),
+    (re.compile(r'<div id="h1unders">.*?<div id="papertotals"[^>]*></div>', re.S), ''),
+    (re.compile(r'<p class="mut" id="units-note">.*?</p>', re.S), ''),
+    (re.compile(r"<span>; a Future edges pick needs[^<]*</span>"), ''),
+    (re.compile(r'<script src="cbb-(?:spreads-v2|halves)\.js"></script>\s*'), ''),
+    (", and the paper-overs tracker still uses them", ""),
     ("connect this device in the Line Shop to add</span>", "–</span>"),
-]
-EDITS['wcbb-bets.html'] = [   # WCBB totals paper test: public since Dec 23 2026 (Aidan)
-    ("<b>Your books.</b>", "<b>AAtrain’s books.</b>"),
-    ("No playable number at your books right now", "No playable number at AAtrain’s books right now"),
-    ("main:'At your books'", "main:'At AAtrain’s books'"),
-    ("Paper only: these aren't bets yet.", "This is a paper test: AAtrain isn't betting these yet."),
-]
-EDITS['cbb-spreads-v2.js'] = [
-    ("tag: 'Discord + Future edges'", "tag: 'Best in backtest'"),
-    ("The rule Future edges used until Dec 23 2026 (its opener half), tracked for comparison. It isn’t your bet record: that’s on the CBB bet card and Bet history.", "The older rule, tracked for comparison. It isn’t AAtrain’s bet record: that’s on the CBB bet card and Bet history."),
-    ("one of your books or Novig", "one of AAtrain’s sportsbooks or Novig"),
-    ("main: 'At your books'", "main: 'At AAtrain’s books'"),
-    ("Spread trackers (paper tracked)", "Spread trackers (paper tests, not bets)"),
-]
-EDITS['cbb-halves.js'] = [
-    (re.compile(r"<br><br><b>Discord:</b> a play is sent in the last 45 minutes before tip when ([^.]*?) and the number is bettable\. Those went"), r"<br><br>Plays where \1 in the last 45 minutes before tip went"),
-    ("main:'At your books'", "main:'At AAtrain’s books'"),
-    (" Moving-cutoff plays go to Discord near tip when bettable.", ""),
-    ("1st and 2nd half totals (paper tracked)", "1st and 2nd half totals (paper tests, not bets)"),
 ]
 EDITS['cfb-week.html'] += [
     (", <b>SportsLine</b> theirs (green when they agree)", ''),
@@ -202,12 +203,11 @@ META = {
     'cfp-sim.html': ('College Football Playoff Simulator and Odds', 'College Football Playoff bracket odds simulated from model team grades.'),
     'cfb-history.html': ('College Football Betting Record', "AAtrain's graded college football bets from Week 11 of 2026 on, with record, units and ROI."),
     'cbb.html': ('College Basketball Bets, Live Bet Card', "AAtrain's college basketball bets tracked live in units, with scores and results."),
-    'cbb-bets.html': ('College Basketball Totals and Model Picks', 'College basketball totals from the model compared with the market, plus labeled paper tests of spreads and halves.'),
+    'cbb-bets.html': ('College Basketball Model Lines and Total Edges', 'Upcoming college basketball games with model spreads and totals compared with the market.'),
     'cbb-grades.html': ('College Basketball Team Grades and Model Lines', 'Every Division I men\'s team graded by a model, with upcoming games, projected lines and team profiles.'),
     'cbb-players.html': ('College Basketball Player Grades', 'Division I men\'s basketball players ranked at their position.'),
     'cbb-bracket.html': ('Bracketology: Projected NCAA Tournament Field', 'A model-projected NCAA tournament field, updated every morning.'),
     'cbb-history.html': ('College Basketball Betting Record', "AAtrain's graded college basketball bets, with record, units, ROI and closing line value."),
-    'wcbb-bets.html': ("Women's College Basketball Totals", "Women's college basketball over/unders on paper: model numbers against opening totals."),
     'wcbb-grades.html': ("Women's College Basketball Team Grades", "Every Division I women's basketball team graded by a model, with team profiles."),
     'wcbb-players.html': ("Women's College Basketball Player Grades", "Division I women's basketball players ranked at their position."),
     'nba-bets.html': ('NBA Potential Bets and Model Lines', 'Upcoming NBA games with model lines against the market, the backtest and how it works.'),
@@ -260,7 +260,13 @@ def main():
         s, d = os.path.join(SRC, name), os.path.join(OUT, name)
         shutil.copytree(s, d, symlinks=True) if os.path.isdir(s) else shutil.copy2(s, d)
     for f in SKIP_FILES:                  # data that names analysts: pages read it live from the main site anyway
-        if os.path.exists(os.path.join(OUT, f)): os.remove(os.path.join(OUT, f))
+        p = os.path.join(OUT, f)
+        if os.path.isdir(p): shutil.rmtree(p)
+        elif os.path.exists(p): os.remove(p)
+    for f, to in PAPER_PAGES.items():
+        with open(os.path.join(OUT, f), 'w', encoding='utf-8') as fh:
+            fh.write(f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>AAtrain Sports</title><meta name="robots" content="noindex">'
+                     f'<meta http-equiv="refresh" content="0;url={to}"></head><body><a href="{to}">This page has moved</a></body></html>\n')
     open(os.path.join(OUT, '.nojekyll'), 'w').close()
     with open(os.path.join(OUT, 'public-names.js'), 'w', encoding='utf-8') as fh:
         fh.write('// Generated by tools/build_public.py: analyst names the pages may show, so public.js can hide them.\n')
@@ -282,7 +288,7 @@ def main():
             if not n: warn.append(f'{f}: no match for {str(getattr(old, "pattern", old))[:70]!r}')
         open(p, 'w', encoding='utf-8').write(t)
     for f in os.listdir(OUT):
-        if not (f.endswith('.html') or f.endswith('.js')) or f in OWN or f == 'public-names.js': continue
+        if not (f.endswith('.html') or f.endswith('.js')) or f in OWN or f in PAPER_PAGES or f == 'public-names.js': continue
         p = os.path.join(OUT, f); t = open(p, encoding='utf-8').read()
         t = strip_owner_comments(t)
         t = re.sub(r"\bAidan's\b", "AAtrain's", t)

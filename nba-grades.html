@@ -124,9 +124,6 @@ html[data-view=bets] #slate{padding-top:8px}
 </div>
 </div></section>
 
-<!-- Paper tests (Dec 16 2026): drawn by nba-v2.js, Potential bets view only -->
-<section class="band" id="v2t" style="padding-top:0"></section>
-
 <section class="band" id="grades" style="padding-top:0"><div class="wrap">
 <h2>Every NBA team, graded 1–100</h2>
 <p class="mut">Model lines for upcoming games are on <a href="nba-bets.html" style="color:var(--or)">Potential bets</a>. Grade = 50 + points better than an average NBA team on a neutral floor. The gap between two grades is the model's spread before home court. Off and Def are points scored and allowed per 100 possessions, adjusted for opponents and home court (rank in the league). Tap a team for its profile.</p>
@@ -325,6 +322,4 @@ function renderHow(){
 }
 boot().catch(e=>{$('asof').textContent='Could not load the grades: '+e.message});
 </script>
-<script src="nba-v2.js"></script>
-<script src="nba-1h.js"></script>
 </body></html>

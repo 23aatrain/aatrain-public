@@ -26,21 +26,19 @@
       { href: 'cfb-history.html', label: 'Bet history', desc: "AAtrain's graded CFB bets by week" } ] },
     { id: 'cbb', label: 'College BB', icon: '\ud83c\udfc0', pages: [
       { href: 'cbb.html', label: 'Bet card', desc: 'Live CBB bets' },
-      { href: 'cbb-bets.html', label: 'Potential bets', desc: 'Model totals, plus spread and half paper tests' },
+      { href: 'cbb-bets.html', label: 'Potential bets', desc: 'Upcoming games with model lines, total edges and the backtest' },
       { href: 'cbb-grades.html', label: 'Team grades', desc: 'Upcoming games, all D1 grades and team profiles' },
       { href: 'cbb-players.html', label: 'Player grades', desc: 'Every D1 player ranked at his position' },
       { href: 'cbb-bracket.html', label: 'Bracketology', desc: "The model's projected NCAA tournament field, updated every morning" },
       { href: 'cbb-history.html', label: 'Bet history', desc: "AAtrain's graded CBB bets by day" } ] },
     { id: 'wcbb', label: 'Women\'s BB', icon: '\ud83c\udfc0', pages: [
-      { href: 'wcbb-bets.html', label: 'Potential bets', desc: 'Over/unders on paper: model vs opening totals' },
       { href: 'wcbb-grades.html', label: 'Team grades', desc: 'All D1 women\'s teams graded, with team profiles' },
       { href: 'wcbb-players.html', label: 'Player grades', desc: 'Every D1 player ranked at her position' } ] },
     { id: 'nba', label: 'NBA', icon: '\u26f9\ufe0f', pages: [
       { href: 'nba-bets.html', label: 'Potential bets', desc: 'Upcoming games with model lines, backtest and how it works' },
       { href: 'nba-grades.html', label: 'Team grades', desc: 'Model grades, upcoming games and team profiles' },
       { href: 'nba-players.html', label: 'Player grades', desc: 'Every rotation player ranked at his position' },
-      { href: 'nba-sim.html', label: 'Playoff sim', desc: 'Seeds, play-in and title odds from the model' },
-      { href: 'nba-props.html', label: 'Props (paper)', desc: 'Action Network and SportsLine props checked by the model at live prices; paper test, no bets' } ] },
+      { href: 'nba-sim.html', label: 'Playoff sim', desc: 'Seeds, play-in and title odds from the model' } ] },
     { id: 'nhl', label: 'NHL', icon: '\ud83c\udfd2', pages: [
       { href: 'nhl-bets.html', label: 'Potential bets', desc: 'Upcoming games with model lines, backtest and how it works' },
       { href: 'nhl-grades.html', label: 'Team grades', desc: 'Model grades, goalies, upcoming games and team profiles' },
@@ -61,9 +59,6 @@
       { href: 'games.html', label: "Atrain's Games", desc: "You're the Ref and Call the Play" },
       { href: 'games.html#history/', label: 'Past games', menu: false, desc: "Play any earlier day of You're the Ref or Call the Play" } ] }
   ];
-  // Skeptic check: a paper test, so it's listed on the main site only, never on the public or one-book copies (they copy this file).
-  if (location.pathname.indexOf('/prop-card/') === 0) SITE.forEach(function (s) { if (s.id === 'tools') s.pages.splice(3, 0,
-    { href: 'skeptic.html', label: 'Skeptic check', desc: 'Paper test: argues against every bet, then checks if the ones it flags do worse' }); });
   window.PROP_SITE = SITE;
   // Inside a frame (the Edge Sheet shown in ufc.html's Edge sheet tab): the parent page already has the menu.
   var framed = false; try { framed = window.self !== window.top; } catch (e) { framed = true; }
