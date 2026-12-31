@@ -2,6 +2,89 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2026-12-31-ncaab-preview",
+   "title": "New Year's Eve hoops: four totals fit the rule, Cornell–Gonzaga has the biggest gaps",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "preview",
+   "date": "2026-12-31",
+   "published": "2026-12-31T17:28:31Z",
+   "summary": "41 games, no AAtrain CBB tickets yet; four totals fit the rule as model leans, led by Louisiana Tech–Coastal Carolina Under 136.5.",
+   "games": [
+    "Louisiana Tech @ Coastal Carolina",
+    "Eastern Kentucky @ West Florida",
+    "Southeast Missouri State @ Eastern Illinois",
+    "Middle Tennessee @ Jacksonville State",
+    "Cornell @ Gonzaga",
+    "Western Kentucky @ Kennesaw State",
+    "Marquette @ Creighton"
+   ],
+   "aatrain_bets": [],
+   "day_bets": []
+  },
+  {
+   "slug": "2026-12-31-ncaab-recap",
+   "title": "Tuesday's six tickets: Lamar covers, two first-half Unders cash, 3-3 for -0.65u",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "recap",
+   "date": "2026-12-31",
+   "published": "2026-12-31T17:28:31Z",
+   "summary": "AAtrain went 3-3 (-0.65u) on Tuesday's college hoops card; Lamar +18.5 and two first-half Unders won, SFA lost outright and Siena/Fairfield lost by half a point.",
+   "games": [
+    "Lamar @ Boise State",
+    "Northwestern State @ Stephen F. Austin",
+    "Stonehill @ Dartmouth",
+    "Bethune-Cookman @ Cincinnati",
+    "LIU @ Florida",
+    "Siena @ Fairfield"
+   ],
+   "aatrain_bets": [
+    "Lamar +18.5 -110",
+    "Stephen F. Austin -5.5 -110",
+    "Stonehill/Dartmouth Over 136.5 -104",
+    "Bethune-Cookman/Cincinnati 1H Under 70.5 -106",
+    "LIU/Florida 1H Under 70.5 -104",
+    "Siena/Fairfield 1H Under 79.5 -101"
+   ]
+  },
+  {
+   "slug": "2026-12-31-ncaaf-recap",
+   "title": "Auburn rolls, Utah's late touchdown cashes the Over: 2-0, +2.22u",
+   "writer": "penny",
+   "sport": "ncaaf",
+   "kind": "recap",
+   "date": "2026-12-31",
+   "published": "2026-12-31T17:28:31Z",
+   "summary": "Both of AAtrain's Wednesday bowl tickets won: the Auburn first-half/moneyline parlay in a 61-17 Gator Bowl rout and Miami/Utah Over 51.5 on a touchdown with 3:57 left.",
+   "games": [
+    "Louisville @ Auburn",
+    "Miami @ Utah"
+   ],
+   "aatrain_bets": [
+    "Parlay: 1H Auburn TT Over 16.5 + Auburn ML -125",
+    "Miami/Utah Over 51.5 -113"
+   ]
+  },
+  {
+   "slug": "2026-12-31-all-edges",
+   "title": "The week's edges: Bills and Jets spreads, three teaser legs, bowl gaps for information only",
+   "writer": "desk",
+   "sport": "all",
+   "kind": "edges",
+   "date": "2026-12-31",
+   "published": "2026-12-31T17:28:31Z",
+   "summary": "No open AAtrain bets; the NFL board flags BUF -15.5, NYJ +4.5 and ATL, TEN and NE teaser legs, the bowl gaps are information only, and four CBB totals fit the rule.",
+   "games": [
+    "BUF @ MIA",
+    "MIN @ NYJ",
+    "NO @ ATL",
+    "PIT @ TEN",
+    "DEN @ NE"
+   ],
+   "aatrain_bets": []
+  },
+  {
    "slug": "2026-12-30-ncaab-preview",
    "title": "Wednesday CBB: Western Carolina at the opener, plus Temple/Rice and Colgate/Bucknell Overs",
    "writer": "tess",
