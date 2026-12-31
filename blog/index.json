@@ -3,13 +3,13 @@
  "posts": [
   {
    "slug": "2026-12-31-ncaab-preview",
-   "title": "New Year's Eve hoops: four totals fit the rule, Cornell–Gonzaga has the biggest gaps",
+   "title": "New Year's Eve hoops: AAtrain's on Eastern Kentucky–West Florida Over 147.5, and four totals fit the rule",
    "writer": "tess",
    "sport": "ncaab",
    "kind": "preview",
    "date": "2026-12-31",
    "published": "2026-12-31T17:28:31Z",
-   "summary": "41 games, no AAtrain CBB tickets yet; four totals fit the rule as model leans, led by Louisiana Tech–Coastal Carolina Under 136.5.",
+   "summary": "AAtrain is on Eastern Kentucky–West Florida Over 147.5 with the model at 154.4; Louisiana Tech–Coastal Carolina Under 136.5 leads three other totals that fit the rule as model leans.",
    "games": [
     "Louisiana Tech @ Coastal Carolina",
     "Eastern Kentucky @ West Florida",
@@ -19,8 +19,13 @@
     "Western Kentucky @ Kennesaw State",
     "Marquette @ Creighton"
    ],
-   "aatrain_bets": [],
-   "day_bets": []
+   "aatrain_bets": [
+    "Eastern Kentucky/West Florida Over 147.5 -108"
+   ],
+   "day_bets": [
+    "eastern kentucky at west florida|over|147.5|total"
+   ],
+   "updated": "2026-12-31T19:05:57Z"
   },
   {
    "slug": "2026-12-31-ncaab-recap",
