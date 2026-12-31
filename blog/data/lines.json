@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T10:51:48Z",
+"updated": "2026-12-31T11:47:05Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -1027,13 +1027,13 @@
 "status": "scheduled",
 "away": "Arkansas St",
 "home": "JMU",
-"home_spread": -2.5,
-"home_spread_odds": -118,
+"home_spread": -3.5,
+"home_spread_odds": -103,
 "open_home_spread": -3.5,
 "total": 162.5,
 "open_total": 160.5,
 "ml_away": 127,
-"ml_home": -151,
+"ml_home": -155,
 "final": null
 },
 {
@@ -1144,8 +1144,8 @@
 "open_home_spread": -15.5,
 "total": 143.5,
 "open_total": 144.5,
-"ml_away": 924,
-"ml_home": -1649,
+"ml_away": 936,
+"ml_home": -1694,
 "final": null
 },
 {
@@ -1172,7 +1172,7 @@
 "away": "North Florida",
 "home": "Ab Christian",
 "home_spread": -6.5,
-"home_spread_odds": -115,
+"home_spread_odds": -111,
 "open_home_spread": -5.5,
 "total": 162.5,
 "open_total": 162.5,
@@ -1193,7 +1193,7 @@
 "total": 145.5,
 "open_total": 147,
 "ml_away": 310,
-"ml_home": -400,
+"ml_home": -397,
 "final": null
 },
 {
@@ -1224,8 +1224,8 @@
 "open_home_spread": -6,
 "total": 152.5,
 "open_total": 154.5,
-"ml_away": 197,
-"ml_home": -248,
+"ml_away": 192,
+"ml_home": -235,
 "final": null
 },
 {
@@ -4583,7 +4583,7 @@
 "away": "Florida",
 "home": "Nebraska",
 "home_spread": 2.5,
-"home_spread_odds": -110,
+"home_spread_odds": -109,
 "open_home_spread": 2.5,
 "total": 47.5,
 "open_total": 46.5,
@@ -4620,7 +4620,7 @@
 "total": 68.5,
 "open_total": 57.5,
 "ml_away": 150,
-"ml_home": -180,
+"ml_home": -185,
 "final": null
 },
 {
@@ -4695,12 +4695,12 @@
 "away": "Oklahoma",
 "home": "Wisconsin",
 "home_spread": 2.5,
-"home_spread_odds": -107,
+"home_spread_odds": -105,
 "open_home_spread": 5.5,
 "total": 38.5,
 "open_total": 36.5,
-"ml_away": -140,
-"ml_home": 116,
+"ml_away": -145,
+"ml_home": 120,
 "final": null
 },
 {
