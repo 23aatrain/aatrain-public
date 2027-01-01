@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T08:54:54Z",
+"updated": "2027-01-01T09:52:46Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -807,13 +807,13 @@
 "status": "scheduled",
 "away": "Merrimack",
 "home": "Manhattan",
-"home_spread": 3.5,
-"home_spread_odds": -105,
+"home_spread": 4,
+"home_spread_odds": -111,
 "open_home_spread": 3.5,
 "total": 133.5,
 "open_total": 135.5,
-"ml_away": -171,
-"ml_home": 140,
+"ml_away": -174,
+"ml_home": 145,
 "final": null
 },
 {
@@ -924,7 +924,7 @@
 "open_home_spread": -15.5,
 "total": 153.5,
 "open_total": 151.5,
-"ml_away": 974,
+"ml_away": 1000,
 "ml_home": -2000,
 "final": null
 },
@@ -956,7 +956,7 @@
 "open_home_spread": 1.5,
 "total": 136.5,
 "open_total": 136.5,
-"ml_away": -112,
+"ml_away": -113,
 "ml_home": -107,
 "final": null
 },
@@ -967,13 +967,13 @@
 "status": "scheduled",
 "away": "Charleston So",
 "home": "Longwood",
-"home_spread": -5.5,
-"home_spread_odds": -110,
+"home_spread": -3.5,
+"home_spread_odds": -120,
 "open_home_spread": -5.5,
 "total": 163.5,
 "open_total": 165.5,
-"ml_away": 180,
-"ml_home": -220,
+"ml_away": 138,
+"ml_home": -163,
 "final": null
 },
 {
@@ -4359,7 +4359,7 @@
 "away": "Memphis",
 "home": "LA Tech",
 "home_spread": 10.5,
-"home_spread_odds": -116,
+"home_spread_odds": -115,
 "open_home_spread": -3.5,
 "total": 54.5,
 "open_total": 58.5,
