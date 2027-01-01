@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T05:02:04Z",
+"updated": "2027-01-01T05:59:04Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -808,12 +808,12 @@
 "away": "Merrimack",
 "home": "Manhattan",
 "home_spread": 3.5,
-"home_spread_odds": -109,
+"home_spread_odds": -106,
 "open_home_spread": 3.5,
 "total": 134.5,
 "open_total": 135.5,
-"ml_away": -165,
-"ml_home": 135,
+"ml_away": -167,
+"ml_home": 140,
 "final": null
 },
 {
@@ -824,12 +824,12 @@
 "away": "Niagara",
 "home": "Sacred Heart",
 "home_spread": -4.5,
-"home_spread_odds": -110,
+"home_spread_odds": -116,
 "open_home_spread": -3.5,
-"total": 154.5,
+"total": 154,
 "open_total": 153.5,
-"ml_away": 162,
-"ml_home": -194,
+"ml_away": 164,
+"ml_home": -200,
 "final": null
 },
 {
@@ -840,7 +840,7 @@
 "away": "Canisius",
 "home": "Marist",
 "home_spread": -11.5,
-"home_spread_odds": -110,
+"home_spread_odds": -115,
 "open_home_spread": -10.5,
 "total": 131.5,
 "open_total": 133.5,
@@ -890,7 +890,7 @@
 "home_spread": -5.5,
 "home_spread_odds": -110,
 "open_home_spread": -5.5,
-"total": 156.5,
+"total": 157.5,
 "open_total": 156.5,
 "ml_away": 182,
 "ml_home": -223,
@@ -920,7 +920,7 @@
 "away": "Drake",
 "home": "Murray State",
 "home_spread": -16.5,
-"home_spread_odds": -108,
+"home_spread_odds": -106,
 "open_home_spread": -15.5,
 "total": 153.5,
 "open_total": 151.5,
@@ -984,12 +984,12 @@
 "away": "Fairfield",
 "home": "Rider",
 "home_spread": 9.5,
-"home_spread_odds": -110,
+"home_spread_odds": -114,
 "open_home_spread": 9.5,
 "total": 140.5,
 "open_total": 140.5,
-"ml_away": -462,
-"ml_home": 346,
+"ml_away": -473,
+"ml_home": 358,
 "final": null
 },
 {
@@ -4297,10 +4297,10 @@
 "home_spread": -10.5,
 "home_spread_odds": -105,
 "open_home_spread": -10.5,
-"total": 43.5,
+"total": 44.5,
 "open_total": 43.5,
 "ml_away": 320,
-"ml_home": -400,
+"ml_home": -425,
 "final": null
 },
 {
@@ -4526,8 +4526,8 @@
 "open_home_spread": 7.5,
 "total": 44.5,
 "open_total": 47.5,
-"ml_away": -1640,
-"ml_home": 975,
+"ml_away": -1800,
+"ml_home": 980,
 "final": null
 },
 {
@@ -4559,7 +4559,7 @@
 "total": 40.5,
 "open_total": 48.5,
 "ml_away": -200,
-"ml_home": 165,
+"ml_home": 166,
 "final": null
 },
 {
@@ -4570,7 +4570,7 @@
 "away": "Seahawks",
 "home": "Panthers",
 "home_spread": 3.5,
-"home_spread_odds": -108,
+"home_spread_odds": -109,
 "open_home_spread": 5.5,
 "total": 45.5,
 "open_total": 42.5,
