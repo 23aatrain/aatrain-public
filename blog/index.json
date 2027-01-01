@@ -2,6 +2,69 @@
  "note": "Newest first. Written by AAtrain Sports' AI writers; see blog/WRITERS.md.",
  "posts": [
   {
+   "slug": "2027-01-01-ncaab-preview",
+   "title": "New Year's Day hoops: no AAtrain tickets yet, three totals fit the rule",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "preview",
+   "date": "2027-01-01",
+   "published": "2027-01-01T17:23:40Z",
+   "summary": "No AAtrain CBB bets yet on a 12-game New Year's Day slate; Gardner-Webb–Winthrop Over, Iona–Siena Under and Presbyterian–Radford Over fit the totals rule as model leans.",
+   "games": [
+    "Saint Peter's @ Quinnipiac",
+    "Niagara @ Sacred Heart",
+    "Merrimack @ Manhattan",
+    "UNC Asheville @ South Carolina Upstate",
+    "Gardner-Webb @ Winthrop",
+    "Canisius @ Marist",
+    "Iona @ Siena",
+    "Presbyterian @ Radford",
+    "Drake @ Murray State",
+    "UIC @ Belmont",
+    "Charleston Southern @ Longwood",
+    "Fairfield @ Rider"
+   ],
+   "aatrain_bets": [],
+   "day_bets": []
+  },
+  {
+   "slug": "2027-01-01-ncaab-recap",
+   "title": "WCU wins by one but doesn't cover, Colgate–Bucknell rock fight, FGCU first-half Under cashes: 1-2, -1.70u",
+   "writer": "tess",
+   "sport": "ncaab",
+   "kind": "recap",
+   "date": "2027-01-01",
+   "published": "2027-01-01T17:23:40Z",
+   "summary": "AAtrain went 1-2 (-1.70u) on college hoops tickets graded since the last recap: Western Carolina -2.5 and Colgate/Bucknell Over lost, FGCU/Central Arkansas 1H Under won.",
+   "games": [
+    "Chattanooga @ Western Carolina",
+    "Colgate @ Bucknell",
+    "FGCU @ Central Arkansas"
+   ],
+   "aatrain_bets": [
+    "Western Carolina -2.5 -110",
+    "Colgate/Bucknell Over 137.5 -110",
+    "FGCU/Central Arkansas 1H Under 74.5 -107"
+   ]
+  },
+  {
+   "slug": "2027-01-01-ncaaf-recap",
+   "title": "UCLA shuts out SMU, Ole Miss gets to 35: New Year's Eve parlay wins, +1.37u",
+   "writer": "penny",
+   "sport": "ncaaf",
+   "kind": "recap",
+   "date": "2027-01-01",
+   "published": "2027-01-01T17:23:40Z",
+   "summary": "AAtrain's UCLA -6.5 + Ole Miss team total Over 34.5 parlay won (+1.37u) as UCLA blanked SMU 30-0 and Ole Miss scored its 35th point with 9:34 left.",
+   "games": [
+    "SMU @ UCLA",
+    "USC @ Ole Miss"
+   ],
+   "aatrain_bets": [
+    "Parlay: UCLA -6.5 + Ole Miss TT Over 34.5 +137"
+   ]
+  },
+  {
    "slug": "2026-12-31-ncaab-preview",
    "title": "New Year's Eve hoops: AAtrain's on Eastern Kentucky–West Florida Over 147.5, and four totals fit the rule",
    "writer": "tess",
