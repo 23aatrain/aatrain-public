@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T11:45:49Z",
+"updated": "2027-01-01T12:56:34Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -808,7 +808,7 @@
 "away": "Merrimack",
 "home": "Manhattan",
 "home_spread": 4.5,
-"home_spread_odds": -116,
+"home_spread_odds": -117,
 "open_home_spread": 3.5,
 "total": 133.5,
 "open_total": 135.5,
@@ -828,8 +828,8 @@
 "open_home_spread": -3.5,
 "total": 153.5,
 "open_total": 153.5,
-"ml_away": 170,
-"ml_home": -210,
+"ml_away": 180,
+"ml_home": -220,
 "final": null
 },
 {
@@ -908,7 +908,7 @@
 "open_home_spread": -7.5,
 "total": 162.5,
 "open_total": 162.5,
-"ml_away": 290,
+"ml_away": 297,
 "ml_home": -375,
 "final": null
 },
@@ -920,7 +920,7 @@
 "away": "Drake",
 "home": "Murray State",
 "home_spread": -16.5,
-"home_spread_odds": -105,
+"home_spread_odds": -106,
 "open_home_spread": -15.5,
 "total": 153.5,
 "open_total": 151.5,
@@ -936,12 +936,12 @@
 "away": "Presbyterian",
 "home": "Radford",
 "home_spread": -1.5,
-"home_spread_odds": -114,
+"home_spread_odds": -110,
 "open_home_spread": -1.5,
 "total": 139.5,
 "open_total": 139.5,
-"ml_away": 110,
-"ml_home": -134,
+"ml_away": 101,
+"ml_home": -120,
 "final": null
 },
 {
@@ -968,7 +968,7 @@
 "away": "Charleston So",
 "home": "Longwood",
 "home_spread": -3.5,
-"home_spread_odds": -105,
+"home_spread_odds": -110,
 "open_home_spread": -5.5,
 "total": 161.5,
 "open_total": 165.5,
@@ -4297,10 +4297,10 @@
 "home_spread": -10.5,
 "home_spread_odds": -105,
 "open_home_spread": -10.5,
-"total": 43.5,
+"total": 44.5,
 "open_total": 43.5,
 "ml_away": 320,
-"ml_home": -425,
+"ml_home": -410,
 "final": null
 },
 {
@@ -4331,7 +4331,7 @@
 "open_home_spread": 3.5,
 "total": 43.5,
 "open_total": 51.5,
-"ml_away": -175,
+"ml_away": -176,
 "ml_home": 145,
 "final": null
 },
@@ -4490,7 +4490,7 @@
 "away": "Giants",
 "home": "Cowboys",
 "home_spread": -2.5,
-"home_spread_odds": -121,
+"home_spread_odds": -115,
 "open_home_spread": -4.5,
 "total": 53.5,
 "open_total": 49.5,
