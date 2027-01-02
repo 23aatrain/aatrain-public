@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T07:56:18Z",
+"updated": "2027-01-02T08:47:44Z",
 "note": "Consensus (book 15) and opening (book 30) lines from Action Network's public feed. Home spread: negative = home favored.",
 "games": [
 {
@@ -238,12 +238,12 @@
 "away": "New Hampshire",
 "home": "UMass Lowell",
 "home_spread": -5.5,
-"home_spread_odds": -108,
+"home_spread_odds": -110,
 "open_home_spread": -10.5,
 "total": 138.5,
 "open_total": 138.5,
-"ml_away": 195,
-"ml_home": -237,
+"ml_away": 185,
+"ml_home": -222,
 "final": null
 },
 {
@@ -288,7 +288,7 @@
 "home_spread": -7.5,
 "home_spread_odds": -109,
 "open_home_spread": -7.5,
-"total": 141.5,
+"total": 140.5,
 "open_total": 140.5,
 "ml_away": 254,
 "ml_home": -317,
@@ -302,12 +302,12 @@
 "away": "Rutgers",
 "home": "Purdue",
 "home_spread": -8.5,
-"home_spread_odds": -110,
+"home_spread_odds": -115,
 "open_home_spread": -7.5,
 "total": 149.5,
 "open_total": 149.5,
 "ml_away": 302,
-"ml_home": -380,
+"ml_home": -385,
 "final": null
 },
 {
@@ -560,7 +560,7 @@
 "home_spread": -2,
 "home_spread_odds": -109,
 "open_home_spread": -1.5,
-"total": 140.5,
+"total": 139.5,
 "open_total": 140.5,
 "ml_away": 106,
 "ml_home": -128,
@@ -576,7 +576,7 @@
 "home_spread": -8.5,
 "home_spread_odds": -111,
 "open_home_spread": -8.5,
-"total": 146.5,
+"total": 147.5,
 "open_total": 146.5,
 "ml_away": 300,
 "ml_home": -375,
@@ -674,7 +674,7 @@
 "open_home_spread": -8.5,
 "total": 143.5,
 "open_total": 145.5,
-"ml_away": 320,
+"ml_away": 321,
 "ml_home": -418,
 "final": null
 },
@@ -702,7 +702,7 @@
 "away": "Central Conn",
 "home": "Chicago St",
 "home_spread": -1.5,
-"home_spread_odds": -105,
+"home_spread_odds": 101,
 "open_home_spread": -1.5,
 "total": 125.5,
 "open_total": 128.5,
@@ -848,7 +848,7 @@
 "home_spread": -1.5,
 "home_spread_odds": -110,
 "open_home_spread": -1.5,
-"total": 157.5,
+"total": 156.5,
 "open_total": 158.5,
 "ml_away": 105,
 "ml_home": -125,
@@ -867,7 +867,7 @@
 "total": 135.5,
 "open_total": 135,
 "ml_away": -118,
-"ml_home": -102,
+"ml_home": -100,
 "final": null
 },
 {
@@ -990,12 +990,12 @@
 "away": "Washington",
 "home": "Michigan",
 "home_spread": -12.5,
-"home_spread_odds": -109,
+"home_spread_odds": -115,
 "open_home_spread": -13.5,
 "total": 161.5,
 "open_total": 162.5,
-"ml_away": 572,
-"ml_home": -847,
+"ml_away": 600,
+"ml_home": -900,
 "final": null
 },
 {
@@ -1139,7 +1139,7 @@
 "total": 158.5,
 "open_total": 160.5,
 "ml_away": 125,
-"ml_home": -154,
+"ml_home": -153,
 "final": null
 },
 {
@@ -1186,8 +1186,8 @@
 "open_home_spread": -12.5,
 "total": 149.5,
 "open_total": 149.5,
-"ml_away": 617,
-"ml_home": -948,
+"ml_away": 600,
+"ml_home": -900,
 "final": null
 },
 {
@@ -1202,7 +1202,7 @@
 "open_home_spread": -3,
 "total": 163.5,
 "open_total": 165.5,
-"ml_away": 119,
+"ml_away": 120,
 "ml_home": -145,
 "final": null
 },
@@ -1214,7 +1214,7 @@
 "away": "Michigan St",
 "home": "Nebraska",
 "home_spread": -3.5,
-"home_spread_odds": -119,
+"home_spread_odds": -117,
 "open_home_spread": -2.5,
 "total": 149.5,
 "open_total": 150.5,
@@ -1330,8 +1330,8 @@
 "open_home_spread": 5.5,
 "total": 152.5,
 "open_total": 154.5,
-"ml_away": -222,
-"ml_home": 184,
+"ml_away": -225,
+"ml_home": 185,
 "final": null
 },
 {
@@ -1408,7 +1408,7 @@
 "home_spread": -3.5,
 "home_spread_odds": -105,
 "open_home_spread": -3.5,
-"total": 134.5,
+"total": 135.5,
 "open_total": 136.5,
 "ml_away": 135,
 "ml_home": -160,
@@ -1422,12 +1422,12 @@
 "away": "Missouri St",
 "home": "N. Mexico St",
 "home_spread": -10.5,
-"home_spread_odds": -114,
+"home_spread_odds": -110,
 "open_home_spread": -9.5,
 "total": 136.5,
 "open_total": 135.5,
-"ml_away": 450,
-"ml_home": -625,
+"ml_away": 425,
+"ml_home": -600,
 "final": null
 },
 {
@@ -1507,7 +1507,7 @@
 "total": 136.5,
 "open_total": 137.5,
 "ml_away": 280,
-"ml_home": -355,
+"ml_home": -350,
 "final": null
 },
 {
@@ -1517,13 +1517,13 @@
 "status": "scheduled",
 "away": "Southern Indiana",
 "home": "SE Missouri",
-"home_spread": -8.5,
+"home_spread": -7.5,
 "home_spread_odds": -110,
 "open_home_spread": -8.5,
 "total": 146.5,
 "open_total": 147.5,
-"ml_away": 305,
-"ml_home": -400,
+"ml_away": 280,
+"ml_home": -355,
 "final": null
 },
 {
@@ -1536,7 +1536,7 @@
 "home_spread": -7.5,
 "home_spread_odds": -115,
 "open_home_spread": -7.5,
-"total": 140.5,
+"total": 141.5,
 "open_total": 139.5,
 "ml_away": 275,
 "ml_home": -350,
@@ -2030,12 +2030,12 @@
 "away": "Santa Clara",
 "home": "Pacific",
 "home_spread": 7.5,
-"home_spread_odds": -114,
+"home_spread_odds": -110,
 "open_home_spread": 5.5,
 "total": 153.5,
 "open_total": 151.5,
-"ml_away": -300,
-"ml_home": 240,
+"ml_away": -301,
+"ml_home": 242,
 "final": null
 },
 {
@@ -2082,7 +2082,7 @@
 "open_home_spread": -2.5,
 "total": 142.5,
 "open_total": 141.5,
-"ml_away": 180,
+"ml_away": 182,
 "ml_home": -220,
 "final": null
 },
@@ -2163,7 +2163,7 @@
 "total": 162.5,
 "open_total": 162.5,
 "ml_away": 360,
-"ml_home": -464,
+"ml_home": -470,
 "final": null
 },
 {
@@ -2211,7 +2211,7 @@
 "total": 147.5,
 "open_total": 146.5,
 "ml_away": -700,
-"ml_home": 490,
+"ml_home": 500,
 "final": null
 },
 {
@@ -2253,13 +2253,13 @@
 "status": "scheduled",
 "away": "Illinois",
 "home": "Wisconsin",
-"home_spread": 14.5,
-"home_spread_odds": -115,
+"home_spread": 13.5,
+"home_spread_odds": -105,
 "open_home_spread": 15.5,
 "total": 166.5,
 "open_total": 168.5,
 "ml_away": -1148,
-"ml_home": 750,
+"ml_home": 737,
 "final": null
 },
 {
@@ -2291,7 +2291,7 @@
 "total": 154.5,
 "open_total": 155.5,
 "ml_away": 617,
-"ml_home": -900,
+"ml_home": -948,
 "final": null
 },
 {
@@ -2334,12 +2334,12 @@
 "away": "Auburn",
 "home": "Texas A&M",
 "home_spread": -4.5,
-"home_spread_odds": -110,
+"home_spread_odds": -109,
 "open_home_spread": -4.5,
 "total": 163.5,
 "open_total": 165.5,
-"ml_away": 155,
-"ml_home": -189,
+"ml_away": 153,
+"ml_home": -185,
 "final": null
 },
 {
@@ -2398,12 +2398,12 @@
 "away": "CS Bakersfield",
 "home": "Sac State",
 "home_spread": -2.5,
-"home_spread_odds": -108,
+"home_spread_odds": -110,
 "open_home_spread": -2.5,
 "total": 155.5,
 "open_total": 153.5,
 "ml_away": 110,
-"ml_home": -134,
+"ml_home": -135,
 "final": null
 },
 {
@@ -4171,7 +4171,7 @@
 "total": 38.5,
 "open_total": 45.5,
 "ml_away": 975,
-"ml_home": -1620,
+"ml_home": -1640,
 "final": null
 },
 {
